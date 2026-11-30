@@ -43,10 +43,23 @@
   ],
   "Barcelona": [
    [
+    "De Jong",
+    "MED",
+    "duda",
+    "Molestias sin determinar.",
+    false,
+    null,
+    3,
+    298,
+    0,
+    0,
+    null
+   ],
+   [
     "Balde",
     "DEF",
-    "lesionado",
-    "Esguince leve en el tobillo derecho. Retorno estimado: Principios de Diciembre.",
+    "duda",
+    "Esguince leve en el tobillo derecho.",
     false,
     null,
     0,
@@ -58,8 +71,8 @@
    [
     "Marc Bernal",
     "MED",
-    "lesionado",
-    "Molestias sin determinar. Retorno estimado: Principios de Diciembre.",
+    "duda",
+    "Molestias sin determinar.",
     false,
     null,
     5,
@@ -236,7 +249,7 @@
     "Rice",
     "MED",
     "duda",
-    "Unspecified injury - 75% chance of playing",
+    "Leg injury - 75% chance of playing",
     true,
     75,
     11,
@@ -384,19 +397,6 @@
   ],
   "Manchester United": [
    [
-    "Šeško",
-    "DEL",
-    "lesionado",
-    "Shin injury - Unknown return date",
-    true,
-    0,
-    0,
-    76,
-    1,
-    0,
-    null
-   ],
-   [
     "Rashford",
     "MED",
     "lesionado",
@@ -406,6 +406,19 @@
     4,
     352,
     0,
+    0,
+    null
+   ],
+   [
+    "Šeško",
+    "DEL",
+    "lesionado",
+    "Shin injury - Unknown return date",
+    true,
+    0,
+    0,
+    76,
+    1,
     0,
     null
    ],
@@ -447,11 +460,11 @@
    "ka": 2
   },
   "Barcelona": {
-   "n": 13,
-   "g": 48,
-   "mg": 15,
+   "n": 14,
+   "g": 53,
+   "mg": 18,
    "kg": 1,
-   "ma": 9,
+   "ma": 11,
    "ka": 1
   },
   "Atlético Madrid": {
@@ -463,10 +476,10 @@
    "ka": 2
   },
   "Villarreal": {
-   "n": 13,
-   "g": 18,
-   "mg": 3,
-   "kg": 2,
+   "n": 14,
+   "g": 20,
+   "mg": 5,
+   "kg": 1,
    "ma": 5,
    "ka": 1
   },
@@ -480,9 +493,9 @@
   },
   "Arsenal": {
    "n": 12,
-   "g": 17,
-   "mg": 3,
-   "kg": 3,
+   "g": 19,
+   "mg": 4,
+   "kg": 1,
    "ma": 5,
    "ka": 1
   },
@@ -504,11 +517,11 @@
   },
   "Manchester City": {
    "n": 12,
-   "g": 22,
-   "mg": 9,
+   "g": 24,
+   "mg": 10,
    "kg": 1,
-   "ma": 4,
-   "ka": 2
+   "ma": 5,
+   "ka": 1
   },
   "Manchester United": {
    "n": 12,
@@ -519,8 +532,65 @@
    "ka": 1
   }
  },
- "avail_gen": "2026-11-29",
- "news": {},
- "news_gen": {},
- "news_ts": {}
+ "avail_gen": "2026-11-30",
+ "news": {
+  "AEK Athens": [],
+  "AS Roma": [],
+  "Aston Villa": [],
+  "Barcelona": [],
+  "Bayern Munich": [],
+  "Club Brugge": [],
+  "Feyenoord Rotterdam": [],
+  "Galatasaray": [],
+  "Manchester City": [],
+  "Manchester United": [],
+  "Napoli": [],
+  "Paris Saint-Germain": [],
+  "RB Leipzig": [],
+  "Sabah FK": [],
+  "Slavia Prague": [],
+  "Sporting CP": [],
+  "Viking FK": [],
+  "Villarreal": []
+ },
+ "news_gen": {
+  "AEK Athens": null,
+  "AS Roma": null,
+  "Aston Villa": null,
+  "Barcelona": null,
+  "Bayern Munich": null,
+  "Club Brugge": null,
+  "Feyenoord Rotterdam": null,
+  "Galatasaray": null,
+  "Manchester City": null,
+  "Manchester United": null,
+  "Napoli": null,
+  "Paris Saint-Germain": null,
+  "RB Leipzig": null,
+  "Sabah FK": null,
+  "Slavia Prague": null,
+  "Sporting CP": null,
+  "Viking FK": null,
+  "Villarreal": null
+ },
+ "news_ts": {
+  "AEK Athens": null,
+  "AS Roma": null,
+  "Aston Villa": null,
+  "Barcelona": null,
+  "Bayern Munich": null,
+  "Club Brugge": null,
+  "Feyenoord Rotterdam": null,
+  "Galatasaray": null,
+  "Manchester City": null,
+  "Manchester United": null,
+  "Napoli": null,
+  "Paris Saint-Germain": null,
+  "RB Leipzig": null,
+  "Sabah FK": null,
+  "Slavia Prague": null,
+  "Sporting CP": null,
+  "Viking FK": null,
+  "Villarreal": null
+ }
 }

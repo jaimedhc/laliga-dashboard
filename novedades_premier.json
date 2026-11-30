@@ -18,7 +18,7 @@
     "Rice",
     "MED",
     "duda",
-    "Unspecified injury - 75% chance of playing",
+    "Leg injury - 75% chance of playing",
     true,
     75,
     11,
@@ -272,10 +272,10 @@
    [
     "Tzimas",
     "DEL",
-    "lesionado",
-    "Knee injury - Unknown return date",
+    "duda",
+    "Lack of match fitness - 25% chance of playing",
     false,
-    0,
+    25,
     0,
     0,
     0,
@@ -286,7 +286,7 @@
     "Vuskovic",
     "DEF",
     "duda",
-    "Unspecified injury - 75% chance of playing",
+    "Ankle injury - 75% chance of playing",
     false,
     75,
     12,
@@ -307,6 +307,19 @@
     0,
     0,
     0
+   ],
+   [
+    "Wieffer",
+    "DEF",
+    "duda",
+    "Ankle injury - 75% chance of playing",
+    false,
+    75,
+    2,
+    259,
+    0,
+    0,
+    1
    ],
    [
     "Yohanna",
@@ -581,10 +594,10 @@
    [
     "Bobb",
     "MED",
-    "duda",
-    "Groin injury - 25% chance of playing",
+    "lesionado",
+    "Groin injury - Unknown return date",
     true,
-    25,
+    0,
     11,
     805,
     1,
@@ -693,6 +706,19 @@
     75,
     0,
     0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Coyle",
+    "DEF",
+    "duda",
+    "Thigh injury - 75% chance of playing",
+    false,
+    75,
+    11,
+    811,
     0,
     0,
     0
@@ -849,19 +875,6 @@
   ],
   "Man United": [
    [
-    "Šeško",
-    "DEL",
-    "lesionado",
-    "Shin injury - Unknown return date",
-    true,
-    0,
-    0,
-    76,
-    1,
-    0,
-    0
-   ],
-   [
     "Rashford",
     "MED",
     "lesionado",
@@ -871,6 +884,19 @@
     4,
     352,
     0,
+    0,
+    0
+   ],
+   [
+    "Šeško",
+    "DEL",
+    "lesionado",
+    "Shin injury - Unknown return date",
+    true,
+    0,
+    0,
+    76,
+    1,
     0,
     0
    ],
@@ -1091,6 +1117,19 @@
   ],
   "Sunderland": [
    [
+    "E.Le Fée",
+    "MED",
+    "duda",
+    "Knee injury - 25% chance of playing",
+    true,
+    25,
+    12,
+    1021,
+    3,
+    1,
+    1
+   ],
+   [
     "Brobbey",
     "DEL",
     "lesionado",
@@ -1173,9 +1212,9 @@
  "tm": {
   "Arsenal": {
    "n": 12,
-   "g": 17,
-   "mg": 3,
-   "kg": 3,
+   "g": 19,
+   "mg": 4,
+   "kg": 1,
    "ma": 5,
    "ka": 1
   },
@@ -1285,11 +1324,11 @@
   },
   "Man City": {
    "n": 12,
-   "g": 22,
-   "mg": 9,
+   "g": 24,
+   "mg": 10,
    "kg": 1,
-   "ma": 4,
-   "ka": 2
+   "ma": 5,
+   "ka": 1
   },
   "Man United": {
    "n": 12,
@@ -1332,7 +1371,7 @@
    "ka": 8
   }
  },
- "avail_gen": "2026-11-29",
+ "avail_gen": "2026-11-30",
  "news": {
   "Arsenal": [
    [

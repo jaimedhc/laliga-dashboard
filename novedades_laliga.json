@@ -629,19 +629,6 @@
     1
    ],
    [
-    "Abqar",
-    "DEF",
-    "duda",
-    "Molestias en su rodilla izquierda.",
-    false,
-    null,
-    1,
-    202,
-    0,
-    0,
-    0
-   ],
-   [
     "Juanmi",
     "DEL",
     "lesionado",
@@ -650,19 +637,6 @@
     null,
     0,
     0,
-    0,
-    0,
-    0
-   ],
-   [
-    "Boselli",
-    "DEF",
-    "duda",
-    "Lesión en la pierna izquierda.",
-    false,
-    null,
-    3,
-    335,
     0,
     0,
     0
@@ -680,13 +654,26 @@
     844,
     8,
     5,
-    1
+    0
+   ],
+   [
+    "De Jong",
+    "MED",
+    "duda",
+    "Molestias sin determinar.",
+    false,
+    null,
+    3,
+    298,
+    0,
+    0,
+    2
    ],
    [
     "Balde",
     "DEF",
-    "lesionado",
-    "Esguince leve en el tobillo derecho. Retorno estimado: Principios de Diciembre.",
+    "duda",
+    "Esguince leve en el tobillo derecho.",
     false,
     null,
     0,
@@ -698,15 +685,15 @@
    [
     "Marc Bernal",
     "MED",
-    "lesionado",
-    "Molestias sin determinar. Retorno estimado: Principios de Diciembre.",
+    "duda",
+    "Molestias sin determinar.",
     false,
     null,
     5,
     520,
     0,
     2,
-    2
+    0
    ],
    [
     "Roony",
@@ -767,8 +754,8 @@
    [
     "Miguel Román",
     "MED",
-    "lesionado",
-    "Cuerpo libre articular en su rodilla derecha. Retorno estimado: Principios de Diciembre.",
+    "duda",
+    "Cuerpo libre articular en su rodilla derecha.",
     false,
     null,
     6,
@@ -780,8 +767,8 @@
    [
     "Faye",
     "DEF",
-    "lesionado",
-    "Enfermedad. Retorno estimado: Principios de Diciembre.",
+    "duda",
+    "Enfermedad.",
     false,
     null,
     1,
@@ -789,19 +776,6 @@
     0,
     0,
     0
-   ],
-   [
-    "Lago",
-    "DEF",
-    "sancionado",
-    "Acumulación de tarjetas amarillas..",
-    false,
-    null,
-    11,
-    1035,
-    0,
-    0,
-    1
    ],
    [
     "Hugo González",
@@ -905,17 +879,30 @@
     "",
     true,
     null,
-    9,
-    866,
+    10,
+    937,
     0,
     1,
     1
    ],
    [
+    "Quagliata",
+    "DEF",
+    "apercibido",
+    "",
+    false,
+    null,
+    13,
+    1110,
+    0,
+    0,
+    1
+   ],
+   [
     "Bright Ede",
     "DEF",
-    "lesionado",
-    "Lesión muscular en el bíceps femoral de la pierna derecha. Retorno estimado: Principios de Diciembre.",
+    "duda",
+    "Lesión muscular en el bíceps femoral de la pierna derecha.",
     false,
     null,
     5,
@@ -946,8 +933,8 @@
     "",
     false,
     null,
-    9,
-    797,
+    10,
+    858,
     0,
     0,
     1
@@ -962,6 +949,19 @@
     6,
     512,
     1,
+    0,
+    0
+   ],
+   [
+    "Zubeldia",
+    "DEF",
+    "lesionado",
+    "Enfermedad. Retorno estimado: Principios de Diciembre.",
+    false,
+    null,
+    6,
+    623,
+    0,
     0,
     0
    ],
@@ -1074,14 +1074,14 @@
     0
    ],
    [
-    "Veiga",
-    "DEF",
+    "Comesaña",
+    "MED",
     "apercibido",
     "",
-    false,
+    true,
     null,
-    12,
-    1080,
+    10,
+    753,
     0,
     1,
     1
@@ -1098,19 +1098,6 @@
     0,
     2,
     0
-   ],
-   [
-    "Pau Navarro",
-    "DEF",
-    "sancionado",
-    "Doble tarjeta amarilla.",
-    false,
-    null,
-    6,
-    522,
-    0,
-    0,
-    1
    ],
    [
     "Foyth",
@@ -1268,10 +1255,10 @@
     "",
     true,
     null,
-    13,
-    1152,
+    14,
+    1242,
     1,
-    0,
+    1,
     1
    ],
    [
@@ -1281,10 +1268,10 @@
     "",
     true,
     null,
-    13,
-    1146,
+    14,
+    1236,
     0,
-    0,
+    1,
     1
    ],
    [
@@ -1359,9 +1346,9 @@
    "ka": 1
   },
   "Sevilla": {
-   "n": 13,
-   "g": 18,
-   "mg": 3,
+   "n": 14,
+   "g": 22,
+   "mg": 4,
    "kg": 1,
    "ma": 3,
    "ka": 1
@@ -1383,10 +1370,10 @@
    "ka": 1
   },
   "Villarreal": {
-   "n": 13,
-   "g": 18,
-   "mg": 3,
-   "kg": 2,
+   "n": 14,
+   "g": 20,
+   "mg": 5,
+   "kg": 1,
    "ma": 5,
    "ka": 1
   },
@@ -1407,9 +1394,9 @@
    "ka": 1
   },
   "La Coruna": {
-   "n": 13,
-   "g": 13,
-   "mg": 5,
+   "n": 14,
+   "g": 14,
+   "mg": 6,
    "kg": 1,
    "ma": 2,
    "ka": 3
@@ -1463,20 +1450,20 @@
    "ka": 2
   },
   "Sociedad": {
-   "n": 13,
-   "g": 23,
-   "mg": 4,
-   "kg": 2,
-   "ma": 3,
-   "ka": 2
+   "n": 14,
+   "g": 25,
+   "mg": 5,
+   "kg": 1,
+   "ma": 4,
+   "ka": 1
   },
   "Celta": {
-   "n": 13,
-   "g": 11,
+   "n": 14,
+   "g": 12,
    "mg": 3,
-   "kg": 1,
+   "kg": 2,
    "ma": 2,
-   "ka": 3
+   "ka": 4
   },
   "Osasuna": {
    "n": 14,
@@ -1487,11 +1474,11 @@
    "ka": 1
   },
   "Barcelona": {
-   "n": 13,
-   "g": 48,
-   "mg": 15,
+   "n": 14,
+   "g": 53,
+   "mg": 18,
    "kg": 1,
-   "ma": 9,
+   "ma": 11,
    "ka": 1
   },
   "Ath Bilbao": {
@@ -1503,7 +1490,7 @@
    "ka": 2
   }
  },
- "avail_gen": "2026-11-29",
+ "avail_gen": "2026-11-30",
  "news": {
   "Alaves": [
    [
