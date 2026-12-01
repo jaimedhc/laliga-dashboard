@@ -772,8 +772,9 @@ def pending_list(cal, played_keys, fx, over, ofmap, tsmap=None, fx_src=3):
             date_, tm = ofmap[(h, a)]
             src = 1
         o = over.get(model.mkey(h, a))
-        if o:
-            date_, tm, src = o, "", 2
+        if o:  # corrección a mano: "AAAA-MM-DD" o "AAAA-MM-DD HH:MM" (hora española)
+            date_, tm = (str(o).split(" ", 1) + [""])[:2]
+            src = 2
         t = (tsmap or {}).get((h, a))
         if t:
             date_, tm, src = t[0], t[1], 4

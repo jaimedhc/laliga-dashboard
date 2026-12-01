@@ -88,8 +88,9 @@ en cuanto football-data publica el partido, y muestra lo que le daba el modelo a
 ## Corregir una fecha
 
 Si un partido se aplaza o cambia de día y football-data todavía no lo refleja, añade una línea a
-`fechas.json` (LaLiga) o `fechas_premier.json` (Premier) con el formato `"Local|Visitante": "AAAA-MM-DD"`,
-usando los nombres de equipo del CSV (por ejemplo `"Levante|Ath Bilbao": "2026-10-21"`).
+`fechas.json` (LaLiga) o `fechas_premier.json` (Premier) con el formato `"Local|Visitante": "AAAA-MM-DD"`, o
+`"AAAA-MM-DD HH:MM"` si se sabe la hora (española), usando los nombres de equipo del CSV (por ejemplo
+`"Levante|Ath Bilbao": "2026-10-21"` o `"Barcelona|Ath Madrid": "2026-12-02 21:30"`).
 
 ## Probar en local
 
