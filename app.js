@@ -847,14 +847,20 @@ function hitsCards(rows) {
       `<td>${h.s ? `${mark(h.s[0])} ${r.fs[0]}-${r.fs[1]} <small>${pc(h.s[1])}</small>` : '–'}</td>` +
       `<td>${h.u ? `${mark(h.u[0])} ${h.u[2] ? 'Más' : 'Menos'} <small>${pc(h.u[1])}</small>` : '–'}</td>` +
       `<td>${h.b ? `${mark(h.b[0])} ${h.b[2] ? 'Sí' : 'No'} <small>${pc(h.b[1])}</small>` : '–'}</td></tr>`; });
-  const rest = rj.map(r => { const g = Object.values(r.rg || {});
-    return `<tr><td class="l">${nm(r.h)} – ${nm(r.a)}</td>${RGK.map(([k]) => { const x = (r.rg || {})[k]; if (!x) return '<td>–</td>';
-      return `<td>${mark(inR(x))} <b>${k === 'xg' ? f1(x[3]) : f0(x[3])}</b><br><small>${f1(x[1])}–${f1(x[2])}</small></td>`; }).join('')}<td><b>${g.filter(inR).length}</b> de ${g.length}</td></tr>`; });
+  /* cada partido: fila del total y, debajo, una por equipo (q[5] local, q[6] visitante) */
+  const rgCell = (k, x) => !x ? '<td>–</td>' : `<td>${mark(inR(x))} <b>${k === 'xg' ? f1(x[3]) : f0(x[3])}</b><br><small>prev. <b>${f1(x[0])}</b> · ${f1(x[1])}–${f1(x[2])}</small></td>`;
+  const rgRow = (r, s) => { const g = RGK.map(([k]) => { const x = (r.rg || {})[k]; return x ? (s < 0 ? x : x[5 + s]) : null; });
+    const lab = s < 0 ? `<b>${nm(r.h)} – ${nm(r.a)}</b><br><small>total del partido</small>` : `<span class="tsi">${nm(s ? r.a : r.h)}</span><br><small>${s ? 'visitante' : 'local'}${r.tsr ? '*' : ''}</small>`;
+    const v = g.filter(Boolean);
+    return `<tr class="${s < 0 ? 'tsm' : 'tst'}"><td class="l">${lab}</td>${RGK.map(([k], n) => rgCell(k, g[n])).join('')}<td>${v.length ? `<b>${v.filter(inR).length}</b> de ${v.length}` : '–'}</td></tr>`; };
+  const rest = rj.flatMap(r => [rgRow(r, -1), ...(Object.values(r.rg || {}).some(x => x[5]) ? [rgRow(r, 0), rgRow(r, 1)] : [])]);
+  const anyR = rj.some(r => r.tsr);
   const c2 = `<section class="card" id="hj-card"><div class="th"><h2 style="margin:0">Detalle de la jornada ${jSel}</h2><label class="mu" style="font-size:14px">Jornada <select id="hj-sel" aria-label="Jornada">${js.map(j => `<option value="${j}" ${j === jSel ? 'selected' : ''}>${j}</option>`).join('')}</select></label></div>` +
     `<p class="story" style="margin:0 0 10px">${cap(sumTxt(q))}.</p>` +
     `<h3>Resultados</h3>` + tbl([['Partido', 'l'], 'Resultado', 'Ganador previsto', 'Marcador previsto', 'Más/menos 2,5', 'Ambos marcan'], rres, 'num et') +
-    `<h3>Totales del partido: real y rango previsto</h3>` + tbl([['Partido', 'l'], ...RGK.map(([, l]) => l), 'Dentro del rango'], rest, 'num et') +
-    note('Cada total muestra el valor real y, debajo, el rango que daba la página antes del partido: la media ± una desviación típica de un partido, la tabla «Estadísticas esperadas» de Predicciones. No es el rango de la media del análisis de partido, que es mucho más estrecho porque mide cuánto puede equivocarse la media, no un partido concreto. Entre paréntesis, la probabilidad que el modelo daba a lo que predijo.') + '</section>';
+    `<h3>Totales del partido y por equipo: real, previsto y rango</h3>` + tbl([['Partido', 'l'], ...RGK.map(([, l]) => l), 'Dentro del rango'], rest, 'num et tsg') +
+    note('En cada casilla, el valor real en grande y, debajo, el <b>previsto</b> (la media que daba el modelo) y el rango que daba la página antes del partido: la media ± una desviación típica de un partido, la tabla «Estadísticas esperadas» de Predicciones. La primera fila de cada partido es el total; las dos de debajo, cada equipo. El rango de cada equipo es más estrecho que el del total en números, pero proporcionalmente más ancho: un equipo solo varía más que la suma de los dos. No es el rango de la media del análisis de partido, que es mucho más estrecho porque mide cuánto puede equivocarse la media, no un partido concreto. En la tabla de Resultados, la cifra pequeña es la probabilidad que el modelo daba a lo que predijo.' +
+      (anyR ? ' <b>*</b> Predicción guardada antes de que se guardara por equipo: el total es el original y se reparte entre los dos equipos en la proporción de la prueba retrospectiva (que solo usa partidos anteriores); los goles por equipo sí son los originales.' : '')) + '</section>';
   return c1 + c2;
 }
 function renderHist() {

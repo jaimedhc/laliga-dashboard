@@ -998,7 +998,7 @@ def build_payload(key, L, played, teams, pend, fx, table, gm, sms, E, cross, sim
     rows = [{**{k: r[k] for k in ("j", "d", "hg", "ag", "o", "bf", "made", "o25", "tot", "st", "fs", "bbp", "rg")},
              "h": ti[r["h"]], "a": ti[r["a"]], "p": r["p"], "pc": r.get("pc"),
              "mk": [round(x, 4) for x in r["mk"]] if r["mk"] else None,
-             "bet": r.get("bet"), "betc": r.get("betc")} for r in ev["rows"]]
+             "bet": r.get("bet"), "betc": r.get("betc"), **({"tsr": 1} if r.get("tsr") else {})} for r in ev["rows"]]
     LOG = {"n": ev["n"], "nreal": ev["nreal"], "all": rdict(ev["all"]), "real": rdict(ev["real"]), "comb": rdict(ev.get("comb")),
            "calib": ev["calib"], "by_j": [rdict(a) for a in ev["by_j"]], "bets": ev.get("bets"), "betsc": ev.get("betsc"),
            "stats": ev["stats"], "rows": rows}

@@ -778,8 +778,13 @@ def walk_forward_stats(played, teams, min_train=30, step=8, rows=None, market=Fa
                         ok_ = dm is not None and k in mkf
                         rows.append((k, stat_pred(p, i, j, 1)[0], side[k][0], m[k][0], market_stat(mkf[k], 1, dm) if ok_ else None))
                         rows.append((k, stat_pred(p, j, i, 0)[0], side[k][1], m[k][1], market_stat(mkf[k], 0, dm) if ok_ else None))
+            pt = {}
+            for k, p in models.items():
+                if p:
+                    a_, b_ = stat_pred(p, i, j, 1), stat_pred(p, j, i, 0)
+                    pt[k] = [a_[0], b_[0], math.sqrt(a_[1]), math.sqrt(b_[1])]
             out[mkey(m["h"], m["a"])] = {"pred": {k: t[0] for k, t in tt.items()}, "sd": {k: math.sqrt(t[1]) for k, t in tt.items()},
-                                         "base": base}
+                                         "base": base, "pt": pt}
     return out
 
 
@@ -855,9 +860,33 @@ def score_for(pr, p):
     return [c[0], c[1], round(c[2], 4)]
 
 
-def make_entry(pr, st, base, j, d, made, bf, mk=None, mo=None, pc=None, ref=None, sd=None):
+def entry_ts(pr, ts):
+    """Por equipo: [media local, media visitante, desviación típica local, visitante] de cada estadística y de los goles."""
+    out = {k: [round(x, 2) for x in v] for k, v in (ts or {}).items() if v}
+    if pr.get("V") and pr.get("e"):
+        out["g"] = [round(pr["e"][0], 2), round(pr["e"][1], 2), round(math.sqrt(pr["V"][0]), 2), round(math.sqrt(pr["V"][1]), 2)]
+    return out
+
+
+def split_ts(e, pr, pt):
+    """Reparto por equipo para predicciones guardadas antes de que se guardara por equipo: el total guardado se reparte
+    entre local y visitante en la proporción de la prueba retrospectiva (que solo usa partidos anteriores)."""
+    out = {}
+    for k, tot in (e.get("st") or {}).items():
+        w = (pt or {}).get(k)
+        if not w or w[0] + w[1] <= 0:
+            continue
+        f = tot / (w[0] + w[1])
+        out[k] = [w[0] * f, w[1] * f, w[2] * math.sqrt(f), w[3] * math.sqrt(f)]
+    o = entry_ts(pr, out)
+    if e.get("e") and "g" in o:  # los goles por equipo sí se guardaban
+        o["g"][0], o["g"][1] = round(e["e"][0], 2), round(e["e"][1], 2)
+    return o
+
+
+def make_entry(pr, st, base, j, d, made, bf, mk=None, mo=None, pc=None, ref=None, sd=None, ts=None):
     r4 = lambda x: round(x, 4)
-    return {"j": j, "date": d, "made": made, "bf": bf, "v": VERSION,
+    return {"ts": entry_ts(pr, ts), "j": j, "date": d, "made": made, "bf": bf, "v": VERSION,
             "p": [r4(x) for x in pr["p"]], "e": [round(x, 3) for x in pr["e"]],
             "o25": r4(pr["ou"][2]), "bb": r4(pr["bb"]),
             "fs": [pr["fs"][0], pr["fs"][1], r4(pr["fs"][2])], "sd": entry_sd(pr, sd),
@@ -878,7 +907,8 @@ def update_log(log, played, pending, gm, sms, wf_goals, wf_stats, today, horizon
         k = mkey(m["h"], m["a"])
         ws = wf_stats.get(k, {})
         if k not in E:
-            E[k] = make_entry(pr, ws.get("pred"), ws.get("base"), m.get("j"), m["date"], m["date"], True, sd=ws.get("sd"))
+            E[k] = make_entry(pr, ws.get("pred"), ws.get("base"), m.get("j"), m["date"], m["date"], True, sd=ws.get("sd"),
+                              ts=ws.get("pt"))
         else:
             # entradas de versiones anteriores, sin rango ni marcador: se completan con la prueba retrospectiva,
             # que solo usa partidos anteriores; la media y las probabilidades guardadas no se tocan
@@ -887,6 +917,11 @@ def update_log(log, played, pending, gm, sms, wf_goals, wf_stats, today, horizon
                 e["sd"] = entry_sd(pr, ws.get("sd"))
             if "fs" not in e:
                 e["fs"] = score_for(pr, e["p"])
+            if "ts" not in e:
+                if e.get("bf"):
+                    e["ts"] = entry_ts(pr, ws.get("pt"))
+                else:
+                    e["ts"], e["tsr"] = split_ts(e, pr, ws.get("pt")), True
     lim = (date.fromisoformat(today) + timedelta(days=horizon)).isoformat()
     base = {k: mean(sum(m[k]) for m in played if m.get(k) is not None) for k, _ in STATS}
     for f in pending:
@@ -894,19 +929,27 @@ def update_log(log, played, pending, gm, sms, wf_goals, wf_stats, today, horizon
             continue
         i, j = gm["ix"][f["h"]], gm["ix"][f["a"]]
         pr = predict_goals(gm, f["h"], f["a"])
-        tt = {k: stat_total(p, i, j, market_gap(f.get("odds"))) for k, p in sms.items() if p}
+        dmk = market_gap(f.get("odds"))
+        tt = {k: stat_total(p, i, j, dmk) for k, p in sms.items() if p}
         st = {k: t[0] for k, t in tt.items()}
         sd = {k: math.sqrt(t[1]) for k, t in tt.items()}
+        ts = {}
+        for k, p in sms.items():
+            if p:
+                a_, b_ = stat_pred(p, i, j, 1, dmk), stat_pred(p, j, i, 0, dmk)
+                ts[k] = [a_[0], b_[0], math.sqrt(a_[1]), math.sqrt(b_[1])]
         rf = (reff or {}).get(mkey(f["h"], f["a"])) or {}
         for k, v in rf.items():
             if k in st:
                 st[k] *= v
                 sd[k] *= math.sqrt(v)  # el árbitro multiplica la media y la varianza
+            if k in ts:
+                ts[k] = [ts[k][0] * v, ts[k][1] * v, ts[k][2] * math.sqrt(v), ts[k][3] * math.sqrt(v)]
         mo = implied(f.get("ou"))
         mk = implied(f.get("odds"))
         pc = pool(pr["p"], mk, blend) if (mk and blend is not None) else None
         E[mkey(f["h"], f["a"])] = make_entry(pr, st, base, f["j"], f["date"], today, False, mk, mo[0] if mo else None,
-                                             pc, f.get("ref"), sd)
+                                             pc, f.get("ref"), sd, ts)
     log["version"] = VERSION
     log["updated"] = today
     return log
@@ -970,6 +1013,12 @@ def ranges_eval(e, m):
             continue
         lo, hi = range_of(means[k], sd[k])
         out[k] = [round(means[k], 2), lo, hi, round(obs, 2), round(coverage(means[k], sd[k], lo, hi, k == "xg"), 3)]
+        t = (e.get("ts") or {}).get(k)
+        if t and (k == "g" or m.get(k) is not None):  # por equipo: [media, desde, hasta, real, probabilidad] del local y del visitante
+            ob = [m["hg"], m["ag"]] if k == "g" else m[k]
+            for s in (0, 1):
+                a, b = range_of(t[s], t[2 + s])
+                out[k].append([round(t[s], 2), a, b, round(ob[s], 2), round(coverage(t[s], t[2 + s], a, b, k == "xg"), 3)])
     return out
 
 
@@ -984,7 +1033,7 @@ def evaluate_log(log, played):
         r = {"h": m["h"], "a": m["a"], "j": m.get("j"), "d": m["date"], "hg": m["hg"], "ag": m["ag"], "o": o,
              "p": e["p"], "mk": implied(m.get("odds")), "bf": e.get("bf", False), "made": e.get("made"),
              "o25": e.get("o25"), "tot": m["hg"] + m["ag"], "st": {}, "pc": e.get("pc"),
-             "fs": e.get("fs"), "bbp": e.get("bb"), "rg": ranges_eval(e, m)}
+             "fs": e.get("fs"), "bbp": e.get("bb"), "rg": ranges_eval(e, m), "tsr": e.get("tsr")}
         for k, v in (e.get("st") or {}).items():
             obs = m.get(k)
             if obs is not None:
