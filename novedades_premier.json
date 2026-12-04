@@ -649,9 +649,9 @@
     "Stroud",
     "MED",
     "duda",
-    "Calf injury - 50% chance of playing",
+    "Calf injury - 25% chance of playing",
     true,
-    50,
+    25,
     10,
     700,
     0,
@@ -685,6 +685,19 @@
     0
    ],
    [
+    "Giles",
+    "DEF",
+    "duda",
+    "Thigh injury - 75% chance of playing",
+    false,
+    75,
+    8,
+    779,
+    0,
+    1,
+    1
+   ],
+   [
     "Hughes",
     "DEF",
     "duda",
@@ -709,6 +722,19 @@
     0,
     0,
     0
+   ],
+   [
+    "Norton-Cuffy",
+    "DEF",
+    "duda",
+    "Knee injury - 75% chance of playing",
+    false,
+    75,
+    2,
+    278,
+    0,
+    0,
+    1
    ]
   ],
   "Leeds": [
@@ -1089,19 +1115,6 @@
     0
    ],
    [
-    "Bergvall",
-    "MED",
-    "duda",
-    "Illness - 75% chance of playing",
-    false,
-    75,
-    2,
-    169,
-    0,
-    0,
-    0
-   ],
-   [
     "Mudryk",
     "MED",
     "lesionado",
@@ -1110,19 +1123,6 @@
     0,
     0,
     16,
-    0,
-    0,
-    0
-   ],
-   [
-    "Tosin",
-    "DEF",
-    "duda",
-    "Calf injury - 75% chance of playing",
-    false,
-    75,
-    1,
-    75,
     0,
     0,
     0
@@ -1322,9 +1322,9 @@
    "ka": 2
   },
   "Fulham": {
-   "n": 12,
-   "g": 10,
-   "mg": 3,
+   "n": 13,
+   "g": 11,
+   "mg": 4,
    "kg": 1,
    "ma": 2,
    "ka": 2
@@ -1394,8 +1394,8 @@
    "ka": 1
   },
   "Tottenham": {
-   "n": 12,
-   "g": 13,
+   "n": 13,
+   "g": 14,
    "mg": 3,
    "kg": 1,
    "ma": 3,
@@ -1410,166 +1410,184 @@
    "ka": 9
   }
  },
- "avail_gen": "2026-12-03",
+ "avail_gen": "2026-12-04",
  "news": {
   "Arsenal": [
    [
-    "Preview: Brentford vs Manchester City - prediction, team news, lineups",
+    "Arsenal predicted XI vs Tottenham: five changes made amid calls on Saliba and Rice",
+    "3 Added Minutes",
+    "2026-12-04T10:25",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFZ4N0lNUUFZQUFvcGNWdDM5a0VMZmJPeTZPUTI5T3h0QTRsUWkxZnIzZWpSUUN6bDAxTXhqaWI2bWI3NjZlS0RjQ0p0bEVzMnN2eVlTVkU1YWp3VGVwdFFkRjVJdWs5cGtlOTNEd1htQlRoYjdnbVpxbmQ5LTVxd3VTdlRYV3JVbkI1dGtSV084VDFOQVBvQWN4dVpNNUVsQ0xSdGVwRXRJUjlMcVdKMjNqZzJJOXEySzRZ?oc=5"
+   ],
+   [
+    "Arsenal XI vs Tottenham: Confirmed team news and predicted lineup",
+    "London Evening Standard",
+    "2026-12-04T09:56",
+    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMTNTRXE4dVF3c29wcFMxZUlsdWU3a3RlbGxndDJKUHF4SlFRQTBDVHViXzBjMWt6WEdDaXhQMXZxaHlLMFdPcGRWZFdLOExuaVJjbi1QVkFuWlFLRGFOeW0zMHQyU3o5Q2pJaHJVMFFYQXBZQm53Z3E1aXVpQndUWTFxTlo1M2NOZ05vWmVXamI2c3ZyT2Y0Y0lqT2xIVWxCUUhhVENJVWZHRHhOWDJzR0I4V1lFcXVvWDB4S2JkOWdtc1FLTVNNQjYteWZNNGgtalR3STlYNzNTVDBQRXJ4ZEIwSHhVTDZva1g4UFdn?oc=5"
+   ],
+   [
+    "Arsenal showing 'concrete interest' in Ben White alternative as bargain asking price now emerges",
     "Sports Mole",
-    "2026-12-03T17:30",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUlRKZFlIVGpXREo2T18zR0ZiMk13Z3hVYTlZbk5JTm56YVo0SG5uS2I1Ri1CTXg2R1dzM2RmdnVEeGs0MTFsTXZsTnlkQ040bHIxVXBFelFVSUtYbk1GdHVrU0NOWmFpMEtjei1yYWRXSTZub05VV0ViUUpGQ3hUdGlDRVRJRXd1ZklnOWZqX0NHVGswRXlhVGtDLW05cUJ4eGtBQ2VhTnRsQXFrbWFnMzdHbXFzVmlQREE?oc=5"
+    "2026-12-04T09:01",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTHctU3NVVkxyYV9vSUh6WFNOY25IQkxiS01CalZEckQ2NGhpWDJ0ZGMxZXZQWmpFbUU0dWZOaTAyYXBrdllzTTVlbkZtZUFBd2JWVlJuMTdCU19yS192dHl2U0lYV25pUjRyVFNVUnRnZDVnOFlJOXZFYVhqZEhlc04tQ0xKUkFrYkdzbDVLQzVTRnBNcWFvSHFtZ0pxek9iNGNmUnFEOFM2Mmx3R21OQlE0NTlvWXZ6djR6Q1lCS3lQbWJCSm16MUlnNVNsZ1h1dTRLSlhtNGZxeDNUU29tNw?oc=5"
    ],
    [
-    "Pro Ref Admits VAR Error Over Gyökeres Handball",
-    "Read Arsenal",
-    "2026-12-03T16:00",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNclBKaVVCT2czNUlyZUs0R2o1Nlhxc1Bvb1ZUNGdDbjBldGVVbk5TMWZ3aEdiWmhaYzhZdXk2QnowbVVwMjVXV0dBNDlUX29BbHY0VWtWMkllSUtXQXIyWTRxMW9CVmVOSW1PajF3U1FSeUhiVzJiVHNKaGtyMERvMksyek9tdw?oc=5"
+    "Line-ups FK Decic Tuzi vs Arsenal Tivat: team news and injuries | Prva CFL",
+    "懂球帝",
+    "2026-12-04T05:46",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RSWlTbGNySWJ4S2tiMG1yd3lhbEFPMERUYlpJdHo3enFpRnNzd3hqMEllT0UyYlYtT2kwUWp2d2ExY0VsQ0h6Tm54LUNBeHEwWmZna0FR?oc=5"
    ],
    [
-    "Como star in constant contact with Arsenal as Real Madrid doubt emerges",
-    "now.arsenal",
-    "2026-12-03T15:29",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXBxZVFLYU5kM3RvdnhyY1d0OWdnY21jUnpJY3Qwc1lVcnFxRi1RVHlTcWp2cjZOc3paZVo3MVp2UmQ0SlJfMkRWX0d4X0s3OEs3QmRBS21aZ1BSd2V0cllzSVdxU1IxcU8zRWg4TTZHX1VzS3B5VVpMMmotS2NudEpmbTRwSW44Zjg3TURTNmNQRDBPWXljUGV5cWl2dV9mV2Z5OTdESnQ1azlUVGxXcjlSNA?oc=5"
+    "James Maddison Injury Update: ‘Nothing Bad’, Start Him vs Arsenal (3 December)",
+    "The False 9",
+    "2026-12-03T23:49",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa1JsUnNxM3BmcTJGYk4zN3BlZzBIb0g5WGQ1QnVCVS0wUnNHLWpTaUs5eUVNeDdZTGt0bFFjVkZhUDRjNkRTdVNmZkZac1dkcGdfZlgzTDlNcGtXWHllX1I4RFJLZGdKeHpFQVZ3andLUnJnUFZDSW5CaGI4R2FIRi1XZTlObV8xVVozcUxSbjV0UG45X0JZNm5n?oc=5"
    ],
    [
-    "Hunt Arsenal Recalls Climbing Stick Aiders Due to Risk of Serious Injury or Death from Fall Hazard",
-    "CPSC.gov",
-    "2026-12-03T15:02",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxObXQyTFJCa2g2aFU2X1ZpUHJXMXNFNDNJS21VT2Z5OEtlTUFwdUthLUt1ZTFodTJWVG1lOVlkb1o0UGllR292RnVjSUJRMVNtb3ZRVC1WQU9uT1JTODItM1pqQmU3cHh3Mnh0dzBwX3Fzb2ZUQXpIOE84bzl5Q3NfUThYamtKX0N0bmtPZWQyaGxxX1NaRGpqOTNKaG9pYXg0NmhNYnJPZ0ROd0tWZDgwZ1RQV2d6VmpoQnhzU1NkS1k3LWxZdGkzaXVQUHk?oc=5"
-   ],
-   [
-    "Piero Hincapie on Inter's list as Arsenal eye Stankovic",
-    "Arsenal Core",
-    "2026-12-03T14:51",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yN0xLXzctRFJYM3pEVkhUWVVDdEc0TWhhQk9QcDBOMmk2WFV3U1F1cHVrZlR4c216ZTZrRUM4UVJLbk1WeUVmXzNXcWdhQ0NJdGZSMzZENDk0UXBQSml5bVp0cnAxX19fX1cxSjNWbG9OMU85VjVDNQ?oc=5"
-   ],
-   [
-    "Arsenal's Dropped Points Leave Arteta With Questions to Answer",
-    "Read Arsenal",
-    "2026-12-03T14:27",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd1d2ZVljN0FfTzNsbFJfbE50QUxkMUJ4dDJLTlBiN0ZFUHd1RGF2NzFoUFlMMkVCTmlTYmdlQ1VoM3gxckNtZmVaSVdLc2dReHNDWUsta2l0RExBbVpDUG9LRmhfZ1ZFTHhlZkRyV2FRTEZocjJHd3k3RFdHTmpqV3p0MEdOdw?oc=5"
+    "Tottenham Hotspur injury, suspension list and return dates vs. Arsenal: James Maddison latest",
+    "Sports Mole",
+    "2026-12-03T22:56",
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUGJBUmFXZWdCVWJPWW93eUdXU19qaEFxNjd1cnQtNUxJYWEtaWpRZUpxZnU0d0ZFeWE1SVFvclNkZlFEM0o0RnM3cWs4WXhpZ2ZpN3lzbi1UM3dXVEotU3pScVB0R3FNSjJCU21GSDBOX0ttMXlNVmppWFhtUVVKUVJ3OTJTMXFBdS1fcl9aX3NtR1Bqay1xVVdJS1B3ODQtWXk3QXFZdXN3TVlGaUFKMUNOYzZCM3N3QV9aWWloT0Z1endoU3Y5TnZHWjFyZFZpMDlHSXVMYzVwZDgtMEJIVXUxS1FUSnNHM2t0RUY3ZG40Zw?oc=5"
    ]
   ],
   "Aston Villa": [
+   [
+    "Aston Villa News Today: Madjo Winner, Emery Praise and Moyes Reaction (Friday 4 December)",
+    "The False 9",
+    "2026-12-04T06:57",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE81UENUQ0hIQmF1N084cWhSOFM4V1JGem42SkxsYUhhNzBMWEd1WXJLQzhOamNmRGpGdXBjOFJneURkYWJUemEtbm8wRWpKZDc4eEx3bzFyTjM3RWs0MVNudl9WZmo5OXJlaXJtamt4ZXU3ZV9Qb0MwTVMwR1UtUQ?oc=5"
+   ],
+   [
+    "Aston Villa vs Crystal Palace Lineups and Team News: Kamara Doubt, Buendía In",
+    "The False 9",
+    "2026-12-04T06:48",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbW1fd0RPM0lac3JpY0daWWdwLTJBWHZ4bUZEYXBGX1lCTHE3R2dxTV9QVDNyVDVnWXFsNWxfSmNHNHJ4ajJwcDV5R2xMc0ozX2N0NkRGVVhSb21nRHRhcjZwUUdnanlna3RORV85X21JQVM5RnBpa1VCSUxlRGt4TGdhUGJmOHl1MG5pV3R4aEowRjZjS3lxb3VZcnhrcFNfbktzUw?oc=5"
+   ],
+   [
+    "Aston Villa vs Crystal Palace Preview: Team News & Prediction",
+    "The Stats Zone",
+    "2026-12-04T02:04",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX2gxUzRPZ2Nqai1oWE9lTW5ZOU42NWdhY1o3Zzd6d0Jlc2l5THNSbDZKaVo0SUE0NXRwSDY0LTRlWW8xZXVoWWtDaE1BS3JvWklFTl9fQ0hfbGc2U1g5QWxvRWJqUDcwcHBPSXljQWlzRnB3TU5vZlRtOTZKVHYtWmhxRmFyVjZsUUg0SEFtWG1oNFdUa2VVUE5R?oc=5"
+   ],
+   [
+    "Aston Villa vs Crystal Palace: Injury News & Updates",
+    "Dave.Sport",
+    "2026-12-03T21:27",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCQnRKcmxkY1h1SG5ubGM2Vm9xeDR1TDVfdGhtTXJyUkxaMVdHWHBfdTZDd3hLR2JMLTVtM2pGZGJ1bENCOHM3OU5UajZsS2xSbFlSWlYxUjhVVEk5ZkJjaWtnczY3SVNMRVdUZzdBR0M0dEk4?oc=5"
+   ],
+   [
+    "Aston Villa vs PSG Prediction, Correct Score & Betting Tips | UEFA Champions League",
+    "懂球帝",
+    "2026-12-03T19:53",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuY1ZKLUdyNWhvOUhpcWl4X2Qtb2MwNTBJM3pIa0RUWFFKbXprZk1jUFhJZnVhMUE1WVFBSDZndzBIM2toU0lNME1tYjIxLWVwaFpYODEzRDQ3dw?oc=5"
+   ],
    [
     "Aston Villa Team News vs Crystal Palace: Boubacar Kamara, Aaron Wan-Bissaka, Matteo Ruggeri",
     "The Sports Bank",
     "2026-12-03T18:53",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN0RsOGs3TkRSOTRhem13UzFpQVUzd0stNUszS0RqWWR4Ukx0WllPdEYweUdJZkNSYlNOdlJxcnVXVTVFMktUVVFhSEFOeUlLLUVQS0ZtU0lselk3el9xNWlTVHg0c3UxQzE1cWJJUTc1TTltSThTY3pONDl6YnN2Z0pkNG0?oc=5"
-   ],
-   [
-    "PREVIEW | Aston Villa vs Crystal Palace: team news, lineups, predictions (Premier League 05/12)",
-    "Yahoo Sports",
-    "2026-12-03T15:00",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYjZqZTRjZmQyRmEwdmotNmJXYXloMmE0U1pibWZBdUM1NC1TQTlySkZ6LWlNMm1JWHRxMGUwZkYxbnU1dS1na3lFQjNCZGZhTC1WdHZPUkxkenYxeE5qcXRrQVc5azN1RW1KNDE3TWhZTnhpemwyZkV4ZVhzNDBEQ2owMHpVcEUtazFaRlhvWQ?oc=5"
-   ],
-   [
-    "Alysson Earns Aston Villa Recognition After Impressive November",
-    "Read Aston Villa",
-    "2026-12-03T15:00",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWU5qN3JveDl5Y2Fra2prekRTTHBXTndOeHk0c1Y0VUc4WlJuY0dKYUhYUlBvTGZGeHVhaE5CVDh2WEx3WXFVR3lEUDlEZ3FIa3JTaFRaTE91bkdBWUQ1ci1UMi1LSDlyOGVQeWZQOW15NHd0S1k5NklIeWdmQUtBZDQ0Rjc?oc=5"
-   ],
-   [
-    "Taylor Harwood-Bellis Gives Aston Villa a New Midfield Option",
-    "Read Aston Villa",
-    "2026-12-03T14:05",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUnRoR085Nnk3V0IzUzNiOVY4V0MxNnVpLVA0WGludEJvYzk0M3pjTHRYT193R2M5aEREM0pjaVhMTnZsaVZyOXBOcGNFc0lTMTNWOTc2N3JOcjRFNjd6TDFyekhKZGE2Q3pxd3c0dnVZZVRYNHVUZlQ4ZklkRXVxVTQ1TFI3TnYw?oc=5"
-   ],
-   [
-    "Aston Villa vs Crystal Palace Preview: Team News & Prediction",
-    "The Stats Zone",
-    "2026-12-03T13:59",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX2gxUzRPZ2Nqai1oWE9lTW5ZOU42NWdhY1o3Zzd6d0Jlc2l5THNSbDZKaVo0SUE0NXRwSDY0LTRlWW8xZXVoWWtDaE1BS3JvWklFTl9fQ0hfbGc2U1g5QWxvRWJqUDcwcHBPSXljQWlzRnB3TU5vZlRtOTZKVHYtWmhxRmFyVjZsUUg0SEFtWG1oNFdUa2VVUE5R?oc=5"
-   ],
-   [
-    "Boubacar Kamara injury scare exposes Aston Villa’s reliance on their midfield anchor",
-    "Read Aston Villa",
-    "2026-12-03T13:30",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVNFNPTnBsQXdvcmZtMWFLYnAtOHBzZHEyNDMwbmtURm5BcWpUMDFCSFJHMHBrWGZ6RjNYM1B0ZVkyYVZDRHpXYjN3NXM5elNOREQwNU9qeUpodE9nTXlxV2ktNFJjcDVRbERsZVl1VzBnUXpJLTNVMTgxck90Zw?oc=5"
    ]
   ],
   "Bournemouth": [
    [
-    "Josh Eccles' Premier League ambition driving him through injury woe",
-    "Bournemouth Echo",
-    "2026-12-03T18:00",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNjhyeDVDQkdwN2dZV0l3cDhIeEhvcjFUS3RlRjlobC1FcWZzZDQzcmt4WjR6em4teGFUeFdnRDlUVWVfWXAzQ1ktLTF1dFlkTTY2QkJlNXZTY0VWTk55U0JrYkg1d3gta1lMTVl4d2sxRmIyWEJOVTVhc05HTE1DdlNYaDBoMUpEZm05c2RTZUhVZjREVk42YmxhUTZzcFU2NTVDMVBn?oc=5"
+    "Bournemouth vs Hull City: Preview, h2h as Ajayi faces Evanilson",
+    "Soccernet.ng",
+    "2026-12-04T09:15",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcnFpSlRwUUwwRDZyVFVxNTNGdjB3NFVqTUlhSkJRbzBES3E0cE5UVTI4UUFkcXZBSnptSnN0RW9YdkdnRVVZekFHOS16UzZKRGZVUWFSWV9QZlJFQ0lvWTVaeTVIUk9qOGw0Yi1FRnk4bDNteGg0c2RyVXlhR3RHc21nUnlnakE?oc=5"
    ],
    [
-    "Eccles using injury absence to experience life on the road as Sky Blues fan",
-    "Bournemouth Echo",
-    "2026-12-03T17:51",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeExYRnVxTTRRMlhQM0ZTYWdoaU0wa0RMVC0zXzlScmJHMlZRaDVSX1VvQkNmdWw2SkxUa2FOcEdzZmtvSlM5anVLNElOQXEyUWRwMXd5dk40aWZIXzlsZlRWdmE3THRqQ0pWaC1EZHRUeXgxeGE1N1EzTzdNZV9YdjdKVWJwcll4R0JPaHNqNnZZMTlqcjlRMkFKNXdFSVhQTmljU0F3?oc=5"
+    "Bournemouth News Today: Run Ends, Kluivert Fit and Hull Next (4 December)",
+    "The False 9",
+    "2026-12-04T07:53",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwd1ctb2lKd29CcVZWd2JYZlZ1VUpFT09RWFhmbl83ZTJldklsZHo4NjlDOXB3MGdIMzQxaXhIZWNlOXlDMXBaenpDZFBIdDFjaE5JSVR6SGtfOHU0a2VTT3EwczBhVU9YU0VKZ0NBeVRuemY1ZXVUV0g3enpOdw?oc=5"
    ],
    [
-    "Jakirovic on team news, covering McBurnie and 'excellent' Bournemouth",
-    "AOL.com",
-    "2026-12-03T17:48",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdGNQOUljZFFRT1dCeTJ6U3BMeDFHVHl2WWFFLVhzRmhEc3RheVdrc0Q0T2RJUXhxNUZOUDFoNkVsc3lxWHk4Rmxkd1lxRzQ5RUhKYWZmVFBuWENvZ0tGd0NrdTlzNWIwUWNCblQ5dl9uUks5R3lmUXdVTzFHYzVTaEVha2tKWUdN?oc=5"
+    "Bournemouth vs Hull City Lineups and Team News: McBurnie Banned, Stroud Out",
+    "The False 9",
+    "2026-12-04T07:51",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxQSXlMN3g4YmN2WEFhdXNQTFJYU01Va0xfczVJb3hpU0ZIQ2VBd1RwSXMtbWlrTDZPOUFhYWdJNkN2cmRVQXlUQ1YxSFVqVUVJWEJ5SE4xXzlLaWJuV2Jnb2UzYzJ0YzdBSXJYVFdKNXNPLXVyenVidlFZVWxFRnI2c0N5dXhZaW0tUnJNdEcxbVNEUVZRZlhZcnNoQ2RNQQ?oc=5"
    ],
    [
-    "Haji Wright eyes Thierry Henry inspiration as Coventry return edges closer",
-    "Bournemouth Echo",
-    "2026-12-03T17:23",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLWRaVWRLeTdkY25UbGIxeWp0VTA5SzRsX3J3Z1hsYVU3eG9BeXV6RElMWGttUHhsS2N4c3VoOEVwMERrQWZ6eDdDakZJRV82Rm9KQ0ZvTy00bWs2R0xHRnQzNWpicndHTDd6U3AxTENKd0ktMzlYVUVYWlF0WTA4WERTSWRmbUNNS3pSV2FFWEdMN0o5UVk4dkViYldXLVNFT3JURGctRW5UQVF5dFhNTg?oc=5"
+    "Bournemouth vs. Hull City: Head-to-head record and past meetings ahead of Premier League clash",
+    "Sports Mole",
+    "2026-12-04T06:50",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV3FpRUNMa25Dd3JGSXhxbjFocDIwb0lhbGxBMThCZGxJd2NrRW5VakV5bV92WjdlZXlmNWFYaE41Wm5yT2NYaW8tZFVPWW5EQlFTb1U5R3RnUDkzQnFnOVpSWVFValdQaXZPckIyNk5NVWNsRDhBZWNEckY4QW9nZ2ZYV3VUcUVKZ3hWaEZqZVRTSnZIWHgtRTFsQ0VCSTM3MFFIdG9rRTdjMF9tcHMwQndBeHY3WGQtNDkzcENQdV9ZczY1STBoX0JhTUJZeFh6R0hJ?oc=5"
    ],
    [
-    "PREVIEW | Bournemouth vs Hull City: team news, lineups, predictions (Premier League 05/12)",
-    "Yahoo Sports",
-    "2026-12-03T15:10",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSEF5dHk0S1FWd2NXR0labG9TNlNDOS1aUEpwWFp0ckZ6Q0wxMEVhR0laSFlzZXZtOU5WODQteUpvdGxwYmtVWGczSGhOSzRQdFRxb1JpN2lkcndOWG4zeVoydnMtOVU0OXZWa0RqTURucUwwRkhIMWxlQmFFdmVDMDV2SzVZcF9kTDI1bDdkNU5pQQ?oc=5"
+    "Line-ups Bournemouth vs Viktoria Plzen: team news and injuries | UEFA Europa League",
+    "懂球帝",
+    "2026-12-04T05:49",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hczM2Um9abFg2X3diWTkyRjR6OGxYa2Rob1U4ZzFYOUwwQWthRXlXa2RiZFF5NVN1Y0t0ejFFRWU1eVdha1gtSXZtSmFIbUpUNV96WDRn?oc=5"
    ],
    [
     "Bournemouth vs Hull Preview: Team News & Prediction",
     "The Stats Zone",
-    "2026-12-03T13:54",
+    "2026-12-04T01:59",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOGtuUXpaSjNvOWl5QmRBWm5BMF9IbmotVUJKcVplNFRXUm93b1JncHRpQVhWQlk5cVN3MldYNlM0SUJ4ei1IdWloM05CdjlXa21RVzR4V2V0Y1Q3el9ESnpUa3B1RTd0Qkc3cmtNY3hILVJ0ZUU1Yjl2ckJjMjR4eHFyYkVMR2dTVnFCVQ?oc=5"
    ]
   ],
   "Brentford": [
    [
-    "Brentford vs Man City Preview: Team News & Prediction",
-    "The Stats Zone",
-    "2026-12-03T18:53",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSi1mQXFqdzZJbU1sM0tNRG9pelNfeW9URHJSckVvZkxGV0gxZWVMTzJ5aV94TzgwLUsxb3lwV3NFMHR3aWpMWEZVbTdXWmgwOXVDNTZYZ1RLWHAtZlluYXpTSzg4LTk4c1A5czNmSXV6LTR1N1J0YWVDc1V1eU5xMUpWYkd0ZTdUTG5ET1UtZw?oc=5"
+    "Brentford vs Man City Lineups: Thiago Back, Anderson Doubt",
+    "The False 9",
+    "2026-12-04T08:50",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNVBUQzNERjdwLS1zZmNUNVFzcWUweGliV0hTb3BYTmJrdjlfM0pQTmdVbGxhd2xMbWd5MDRDRzJrUE5BMGl3MU1YVGQ4RXI1UFF6V05hN25VMndKaFZYQ1NuUlJHSFR5VTZTTERFRWpSeFlqN1IzUHAtZUF2SjZLLWVVNzVFVm5YbDRYVlkweW1XdVUwME13bjVB?oc=5"
    ],
    [
-    "Man City predicted lineup vs. Brentford: Will Semenyo, Cherki start for Maresca?",
-    "Sports Mole",
-    "2026-12-03T17:35",
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSlpaUHdjWTJRZEpSbVprSFdNSEdKZTZxdjNuVEhvTFl4T2x0eGZzdm5wUFVRaTY0eEJxMC1JY3pHM1liRU9qZXFGZUE0OHozRFo3VWdrTDEycGVDUzZfYmFvY090S1ZrenBFemtqMzlRYjkwbHBOZXZOUW0zcjNXMWF2amdVTU1tZV9mWkNGYnhzMEJtcmxrdVV0TkxsMVpCdkwyT2N6ZHFWZGpiMmRQODI1YUI3cmRKSkJrdzVEcnFUZDFMblpXUjExZkxfWFlnb1JkWm52SXc?oc=5"
+    "Brentford News Today: Ouattara Leveller, Wilson Absence, Awards (4 December)",
+    "The False 9",
+    "2026-12-04T07:55",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vUDVSdFhsYzE3WWxHc054b1QtRF9qX3lHQkJOaktUU1JQdlR0WDJONndtTmx5MkllT2FrRUNrZDQ3ZFhhM1hrUnZrd1BZMTFPdk5ycEVmODlrbjlEdl9rb0FYeEphNmIzNEU4OFJISGZiQlNLWVU2bmpNNA?oc=5"
    ],
    [
-    "Preview: Brentford vs Manchester City - prediction, team news, lineups",
-    "Sports Mole",
-    "2026-12-03T17:30",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUlRKZFlIVGpXREo2T18zR0ZiMk13Z3hVYTlZbk5JTm56YVo0SG5uS2I1Ri1CTXg2R1dzM2RmdnVEeGs0MTFsTXZsTnlkQ040bHIxVXBFelFVSUtYbk1GdHVrU0NOWmFpMEtjei1yYWRXSTZub05VV0ViUUpGQ3hUdGlDRVRJRXd1ZklnOWZqX0NHVGswRXlhVGtDLW05cUJ4eGtBQ2VhTnRsQXFrbWFnMzdHbXFzVmlQREE?oc=5"
+    "Man City vs. Brentford tracker: Injury updates, prediction, storylines, and more",
+    "LiveScore",
+    "2026-12-04T07:48",
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdW96YVJJZjRqZjB6T3NuYkwwbGdhOC1nVkdMVnpLTkswMUE1LUM5MHJEbDFYQVdSRVFVdkFHTmpEZHdJa25qU0NoS1pUVHllVy1Hc0QxSWZRdkJ2b2U3RUxuWWpydWo4blRVVm5lblJmV2xwNnZXQUhWbkdXZWI4NHhHc2JIVFN4cHl0T1ZXVnNPX21LSmFzX3R6WVFJUERWUkNVbWRPU1poWU1vTXZTR3VCWkUwcC0zTTNJNVh2Q2V4dU5jMklMVzU5cF8wdHVueVgtb2RpQUN6aFVCa1Nfb29SQlE?oc=5"
+   ],
+   [
+    "Brentford vs Man City Prediction, Lineups & Team News",
+    "RotoWire",
+    "2026-12-04T07:03",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTJYOHB1cmwxSkNhUGNVVjhISk1JRURzdU9Qak92Vl8wNnl1VU9Wc3R2UzJBOTVZd251QmFwN2NZaVh4V2Q1UnpZMWRySmZJYUFtSWFENHgtOHYtQ3VWMEg4ekNSUVlMVnlWWkwyMWxXclZacUpjYUpMcGJqekJmMjN4QkdYMjVBaG1qNWNNUHBUWkQ0dkJKZjgya0xDVWxEOW1xQVh2U29pX0E?oc=5"
    ],
    [
     "Man City XI vs Brentford: Predicted lineup and confirmed team news",
     "London Evening Standard",
-    "2026-12-03T16:45",
+    "2026-12-04T02:38",
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPT3doT0ZUOUc2dk5XaTZNS0Rmb0l1Y1QwOTJaMTdWVVhZNjFlQzdlZ2I0YzJFYmlNY2lkb0dsWXlCWExtNWRlcm40ZVpZV0k1NHNndVhCZVhKeDUwUEpBdWs5UXVEblpNUDMyWnpNQUQ5VjBYZlFPQ3RjeUd4Zl9HaC1kZWM4N1hsUEtvVGtvNGJtSUlGVHd1NXNaeHRxODdrcFFKaWtVeDFNUTEyOE02UjNicXJrZ0VDalhmVEJfbWpYT2JoVVh5V3ZXdm9EejNwT2tfYmtiaXlHV29mcnRDZ2t3OHRKZw?oc=5"
    ],
    [
-    "Brentford vs Manchester City Preview, prediction, injury news & lineups | Premier League 2026-27",
-    "Khel Now",
-    "2026-12-03T15:10",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDhwcWxYbTVqUHBxRnFveGdFX0FXVmUxOVhESldfNFp1YXVHbTk3Nk9oXzRsU3Jfbno1OG9BZjJrY2UwSklVb3UzdFgzN1RhRXVacUlXbmZraFhwVHFRTHdhUGNRUFhHT2NPY3JlYy1XQVZydkZ5ajR2LVJLbGtSSDl3TnZNRlhaaFg0QkRpTDY?oc=5"
-   ],
-   [
-    "William Saliba injury update after Brentford draw",
-    "Daily Cannon",
-    "2026-12-03T12:31",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GODNvaG9ybWg0VExkUW9ZNUo2bDBCMlhHRjAzNTRzOHBpa0cxVHA1OVJnOFVSNW12WVc4OHBvNGJOSktvN216bzZWOWxMdUkwQ3pLQ29tcnZfVHBaak13U0p6dVJzaVZSTm1WeFlaNzk?oc=5"
+    "Brentford vs Man City Preview: Team News & Prediction",
+    "The Stats Zone",
+    "2026-12-04T00:53",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSi1mQXFqdzZJbU1sM0tNRG9pelNfeW9URHJSckVvZkxGV0gxZWVMTzJ5aV94TzgwLUsxb3lwV3NFMHR3aWpMWEZVbTdXWmgwOXVDNTZYZ1RLWHAtZlluYXpTSzg4LTk4c1A5czNmSXV6LTR1N1J0YWVDc1V1eU5xMUpWYkd0ZTdUTG5ET1UtZw?oc=5"
    ]
   ],
   "Brighton": [
    [
+    "Bournemouth News Today: Run Ends, Kluivert Fit and Hull Next (4 December)",
+    "The False 9",
+    "2026-12-04T07:53",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwd1ctb2lKd29CcVZWd2JYZlZ1VUpFT09RWFhmbl83ZTJldklsZHo4NjlDOXB3MGdIMzQxaXhIZWNlOXlDMXBaenpDZFBIdDFjaE5JSVR6SGtfOHU0a2VTT3EwczBhVU9YU0VKZ0NBeVRuemY1ZXVUV0g3enpOdw?oc=5"
+   ],
+   [
+    "Preview: Bournemouth vs Hull City - prediction, team news, lineups",
+    "Sports Mole",
+    "2026-12-04T00:50",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcFc0WFpQcEFnc3pQblBiVHhjMnFpZHFUTkF2OEx2eWhMdUVGX1RET0FNcGctNXJDU2NJUm1KY1N6MEJQcEp1UlB2bTBaQmRxblhCdTJsbnNCNXNiUWZ6bS1NRHBjMEVmbDhRaVhvMERhWDk0aVRHSWF6N0RsODBEY2haRDJadmxCaDZORUMtMDhJUHFyLWE1VWxNR3JISnV3RkFXbUpVSDU5M3RycGkwa1ZqSHpTblU1WnBURm13M0lnOFNYTFJFUTN4YVJydzVMU0kw?oc=5"
+   ],
+   [
     "Nottingham Forest vs Brighton Preview: Team News & Prediction",
     "The Stats Zone",
-    "2026-12-03T18:48",
+    "2026-12-04T00:48",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNam5Bd25OLXptcGV6OTdJalU1VGx2cUtIYU12SHRuUjNmQXdIVU9DcEg3QVBxZS1sSnhOMmFCTkRiNFdwNEtUSWxzM1E3T0t2STh5RXM5ZFgyWGtaaHh0MzFPUHVWMjRISVU4M0RhNmhGemFnWTZlMjJYX0RwQjVKUExYYXpEME4yQkRtbXltRlVKajFXRlpwUmVR?oc=5"
+   ],
+   [
+    "Nottingham Forest vs Brighton predictions: 10-1 Bet Builder tip, team news and odds",
+    "Racing Post",
+    "2026-12-03T19:54",
+    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQM3NNb25VdXg2M0E0VDZCcVNmRmtGNVNpQ3NGVENrVUN4RzJZVV9DODROSVNjNWRCVGNvdGJobFgzQ2VuRGVNQ19GQ3Z4M1lYNVVHSmFTMHN5cEprb09jRkxVcjFzNnpsRGRiYjR1SmU3Z2g3SmdCMnZVUnF1XzdjVmc5NjE4THd0N2Y0WC1GS0dqbl9zR0oyWkNvOVVpMWlyaUxpSHZHU2JPZEQ5WFVLQVBBZ3VwbXQzd0h3VHVMRVV2U3ZMcERUVDZ0aGV3RVgwUUZxSEljQ2h4TnpoLU5iN3I4TEJaMjl6Z0pRR0J3?oc=5"
    ],
    [
     "PREVIEW | Nottingham Forest vs Brighton & Hove Albion: team news, lineups, predictions (Premier League 05/12)",
@@ -1578,643 +1596,625 @@
     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbTFqc2FnOG9LbjNvRlVIei15Qldrb2taTGJOcV95Z09IaGNvdUxJV3ZUa0hkNEw5MlNzT1I4R1RfYUxOV0luNURtSUJOOUZRMTQxamlGSFk2aGVuVHVmN3lLM0JmUEtwSEcyYzIyWk5yZG5icExhallfRDVwOS1fQ1Bia2JESElZTk9RNVE0bWR0NFdrOHpmMmJPMmttV01tc2dGTHlqNW5QM2dQSzRzTktBZkRud0hOZFIweFJHV29sYmxMNEZjdzJIdkdvRzJvNXhZcktPY0xYZnNh?oc=5"
    ],
    [
-    "Nottingham Forest vs Brighton predictions: 10-1 Bet Builder tip, team news and odds",
-    "Racing Post",
-    "2026-12-03T18:00",
-    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQM3NNb25VdXg2M0E0VDZCcVNmRmtGNVNpQ3NGVENrVUN4RzJZVV9DODROSVNjNWRCVGNvdGJobFgzQ2VuRGVNQ19GQ3Z4M1lYNVVHSmFTMHN5cEprb09jRkxVcjFzNnpsRGRiYjR1SmU3Z2g3SmdCMnZVUnF1XzdjVmc5NjE4THd0N2Y0WC1GS0dqbl9zR0oyWkNvOVVpMWlyaUxpSHZHU2JPZEQ5WFVLQVBBZ3VwbXQzd0h3VHVMRVV2U3ZMcERUVDZ0aGV3RVgwUUZxSEljQ2h4TnpoLU5iN3I4TEJaMjl6Z0pRR0J3?oc=5"
-   ],
-   [
-    "Zadok Yohanna: Why Brighton star could consider January exit",
-    "Afrik-Foot",
-    "2026-12-03T15:51",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOTGEtdnp6UVRaSmVYblBRTmdUSnRCMHVLQTYtLXdIa0RUWDZtbTVDVXpRS1h0T3BDUDcwUGl4U3VVUVo1NUFaSVVKS0YyYnBfNlBDbkpUYWRlUXhFMkUyWndscUlKZw?oc=5"
-   ],
-   [
-    "Preview: Nottingham Forest vs Brighton & Hove Albion - prediction, team news, lineups",
-    "Sports Mole",
-    "2026-12-03T14:46",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNellfN0Rfam1fQ0o1dVY5SzAzU3g1VHhOSnBibXdTRnAyUmJFYjRpOWlGeW1ELV93S3FkS2U4ZHZHaF9BSnpfbS1Nc01iQWs2SE5VX2RGNGNGMHBOOHVQNFFCTTBOM3hHcEo3c3FuU0hEQkd6Nkp2SXk3Q0lubHZEVnVWcWNfWS1LVXpuWFB4dnhDbDAwYTItMWQ4NF85QTJoRy1oalVaZ1VydElOaENRaF9kMmRySWwtdlVBajRBRkF5enlfdGFMVQ?oc=5"
-   ],
-   [
-    "Bournemouth vs Brighton Prediction, Betting Tips, Lineups & Odds | 02 Dec 2026",
-    "Sportsgambler",
-    "2026-12-03T08:59",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZUFhMnJNd2N1OWdCVnZQVm5iWXRGQU5YLTd2eDZNLTF3LWpSV25aem1uQk96M0otTUsyVjRIN0tsWDFRd0NMNGdMWnB5WTZ6djFzeHdSQmo4TGtteUVjdDZ6OXZaaldEcHlSZFcwV05Td0hhdzRxSFg0Y0RLTHVqMWgxb3hOTTd0SzBQLUdxN3BBOE8tSHExSk1USDRGTHNWU1BGWjIwUmZKcFNVWFZzdg?oc=5"
+    "Brighton and Hove Albion Videos, Player & Match Highlights",
+    "Premier League",
+    "2026-12-03T16:17",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XblpDWV9JOHRKZUJ0M29FckkxckEzY2ZlRndMazRkZUg5MTFhZDVseTlxd0p2bXhJb2wwZmdkQ2RWOVhpTEZuTm04VGtjTUhvX0Z0QVdwb3ByczhVN3AtcnR5RmJsWVU?oc=5"
    ]
   ],
   "Chelsea": [
    [
+    "Chelsea v Liverpool: How to watch, TV and team news",
+    "Read Chelsea",
+    "2026-12-04T10:36",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMVBKLXVBM0kxb0pzUDdEUFVCeUVwcmZaZ0VqcmtOSVNpSEN3ZnY0eFJvWHJUZE5JdnJXN24wRTZzS3dwdFczLXE1dzAzMXlKRnY2S3RXQ0ZzcmxocVBwOElaRDVhQnBUOFdaemdNbTBFd2U2dmtYSlBXYXg5YmtNUkxrRnVSc0k?oc=5"
+   ],
+   [
+    "Chelsea vs Liverpool injury news as 7 ruled out and 3 doubts",
+    "The Pride of London",
+    "2026-12-04T07:45",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE41QzNERXl2OTVQenNubGFEa0REODVma2RvNWxXcEJqME5ZWXFINFFuQVdTM244WHlsbDVydjdxQUpkRDlPaF9pMUVIUXlLUWJ5REVzc1N1MC1BVnZpUnROY09ILUIxck1VSmgzQ2tjR1B2LVVCYlhTS21uSXFLZw?oc=5"
+   ],
+   [
+    "Chelsea XI vs Liverpool: Confirmed team news and predicted lineup",
+    "London Evening Standard",
+    "2026-12-04T01:44",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcVdvRnd3anhkSkRCZzd1ellGZ1Z5WlQzZTNNQTRhejl2SS1aYlZ2aHYxck82OUptZHRFMGhLdG5xa2ZaMTNSX2Y4ZWwzU0xqVjBYYUlqRXZRNk5DdDhHUVZoOWF2MllCSHRZZmdYMnh1TTBXTl9RdmREQy05akk1Y0hyaVVEVTJ1RjZzdEZlN2ZZTWpzLUdFbWxTMWppdUFvbEd4RGZpTmtkbFFLR1ptTXlrOTlYZDVLZUI5OUlFV3pVNTl0UElHQ2lfdUxuNGh2R3c4TF9ENm9RTk1oSF9rQ2dxMFlmaWti?oc=5"
+   ],
+   [
     "Liverpool XI vs Chelsea: Confirmed team news and predicted lineup",
     "London Evening Standard",
-    "2026-12-03T18:44",
+    "2026-12-04T00:56",
     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdVJpY2tuWjN3U2RFWlN2cEUxc0xIRTdvSEd5eVhCUFZZUkRCemI5TUpnSWV3aTZuRVlBTGlzaF9wUEFvZU5id0o1X3ZnbzMwRFpMMzlsRVdyaVd5NkhubGJTdjd0TzJraHgtMzJEOU83a1RMb1c0cUFSbS1OZVh4MWhTUjBEYlROV3czbHRuejU4M1JGYVJuWHRUZlRGQl8tVXZyU2FRS1JEUzFhZDFyMWc2QmsyRWw4UEM5OWJpTTRGY2lNcXoyTndoOWwtQ2stWkI1Tmh0UEFZc0NwTGJDbHN3aHl2WEpZ?oc=5"
    ],
    [
-    "'The Football Part': Xabi Alonso Points Out Positives For Chelsea Aside From Two Late Goals vs Crystal Palace",
-    "roundtable.io",
-    "2026-12-03T18:41",
-    "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTFRUdVI3dE4wTno3NEY5LXcxOVFFdTFmU0QyS29rbUJOc1ZXWFNSRThubm5uLUlFRWpRWkY3VG9DZGFKT0ptUy1mdDZFeG5lS0lPcnVNQlpFU2tGTlBydjFUSGs2Y2xfbHQ1b0FHOUhSeFNydXpLQm5RRGo3ME16b1pkS0drU3YtUWVWeVFsbFRtT2JldGVmc2lHWlVKNHBESklKTlJEY1U3djlNS2I2cFdYQlJqQlF2dkN5by1lbVlPbGllRnZhalRaMG5uX2hzNENWWUhoQnctcVdmZllqTk5UWDgwWGVONmMySXdFQkhteHZDYWlNXzRMb1VBME0?oc=5"
+    "Chelsea vs Liverpool Lineups and Team News: Estêvão Over Rogers, Pedro Doubt",
+    "The False 9",
+    "2026-12-04T00:52",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRUFqNG9vbXFCd0Y0STJ2NFNJZjJ0b0FiWkxjZU5uYWFTZEFFUmVYQlJHNm1kRFJ1X0lGQ3BlbjIzRkFOQWhnTmd3S05iV2FTaEptTHlZemc2YnR3VjQybDVzVzRqeWdPTHpMdjVYS1lDczFacDFhWHFidFdJSXpWNFIwX0U3SGtKNHloQkNNejJucjlUMmVFYw?oc=5"
    ],
    [
     "Chelsea vs Liverpool Preview: Team News & Prediction",
     "The Stats Zone",
-    "2026-12-03T18:28",
+    "2026-12-04T00:31",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOWpDZlVScS1lWGNCbXlPUGo3XzdFX3N2M1llZ2tzUlo5TUlGYXM5bm5EREdqbk1pYlh3YzhOTlViSXBIOFFsWUZ4ZG1fRG10OWlXLUdkc3l1TFBCVTJyOTN4QTI2UFozRXM0RW51LWtpUVU0amVualRfMVhQRjhVYU41eGd1MFZ5dlVGN0lB?oc=5"
-   ],
-   [
-    "Chelsea vs Liverpool predictions: 5-1 Bet Builder tip, team news and odds",
-    "Racing Post",
-    "2026-12-03T18:00",
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTDFFTWpublAwaEw0U0hoTVdzM0Z3SlRWZjRPZXROOFN2Rk4zQnlxMkd1bHFPcnFfWWotVHotd3hJcERCd01Ga1lDWDBRWnF2d3FyV0EtV2FmNGpLRk5HUlB6VnJubEw0RWVCUHhZSWVIVDRQWi1VWktmS2xuM1ctNlZ3MEN1U0pMYXpPR0V2LTliVWtZdGtZY2x2NWE2TXlHRlhOSW9nU3J5bkRueV9LTVlOV2JyVEhyaWhhWnVtS1k2VE4yTzJydVpvMnR3TXhwZmF0dW11UUxQLWNDWk1ZV1ZB?oc=5"
-   ],
-   [
-    "Chelsea XI vs Liverpool: Confirmed team news and predicted lineup",
-    "London Evening Standard",
-    "2026-12-03T17:05",
-    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcVdvRnd3anhkSkRCZzd1ellGZ1Z5WlQzZTNNQTRhejl2SS1aYlZ2aHYxck82OUptZHRFMGhLdG5xa2ZaMTNSX2Y4ZWwzU0xqVjBYYUlqRXZRNk5DdDhHUVZoOWF2MllCSHRZZmdYMnh1TTBXTl9RdmREQy05akk1Y0hyaVVEVTJ1RjZzdEZlN2ZZTWpzLUdFbWxTMWppdUFvbEd4RGZpTmtkbFFLR1ptTXlrOTlYZDVLZUI5OUlFV3pVNTl0UElHQ2lfdUxuNGh2R3c4TF9ENm9RTk1oSF9rQ2dxMFlmaWti?oc=5"
-   ],
-   [
-    "Liverpool at Chelsea Team News: Joao Pedro, Cody Gakpo, Ryan Gravenberch",
-    "The Sports Bank",
-    "2026-12-03T16:53",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BZVNQX21xYmdtUzVyR1BxZzFzQW15a3JlaTJINHVxSGZadHViVzVXcDR2U2tNajZ2cU9MZWNEbmRhaGRLWWJlLW5JT3hxTXUwVHNVZmlwa05sOE9LdW1GYWJwVl8tZUFJaG52WWVZUzEyMVFMdzZiN3hPQQ?oc=5"
    ]
   ],
   "Coventry": [
    [
-    "Josh Eccles' Premier League ambition driving him through injury woe",
-    "Ealing Times",
-    "2026-12-03T18:00",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3BZY0ZMMHg2eUd4TUEzeDhJcGpvU3p3VTh0M2hlR0M4MWp1eHBGa2RsX3llcW9BQTR0ZGEtQzV3ZUlTcE1yRWhFaUk5T1hsVWlFLXRNNTg3TEZqZTRsVndwaXRrVEY5dUtiWWdSbW1kZ1luY3R0bk9KTi1pTENEMUpxRV9EZkV4T1VobGtQUGs1NXEzUmx4cEU4ZW5UWFpZ?oc=5"
+    "Coventry City News Today: Yirenkyi, Wright and Rudoni Chances (4 December)",
+    "The False 9",
+    "2026-12-04T07:56",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hWmlndmlVa3pSMFgzVENSdW4zMzd3NzBPRzc2aS0tY3M1N0JreFd0czlTdmtGTU9OdFhYOXNNZE5taW11cGpDOTFKTFJaV1VZbnN5NzFWRlYyTmhxU0xaUEFFUHFZOWVNa1Q4dXR5Z1hxeFBhZEs5cDVB?oc=5"
    ],
    [
-    "Man United Team News vs Coventry City: Mazraoui, Maguire",
-    "The Sports Bank",
-    "2026-12-03T17:58",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXeThBelI1Mi00d2QzU3VLNEVjV2pocE1LWTE4Y29ESmkwcEtmSERHYVlVV0tjMzcwQXlfeHVESmxCUWxaUENxSWxXc1hHbEFyUjFBeW1RMUlEU1VPelhiVGV5cVZZb2toZ1lkc0hKZlFkQW5BNDE3YlhQd0RWM0U?oc=5"
+    "Four changes Mauricio Pochettino must make vs Coventry City to rescue Man United from their PL nightmare",
+    "Man Utd News",
+    "2026-12-04T07:43",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVG90bkVnVFJTTEtxYzRRNDR5aGdvbkhnczk0QmJrdENTNHc1RlJYSlNDSXJwTTdCalhON00xVFN1MnhETkJGbDQ5S3hUZTl0a0lkNnZlZFR2bnF3LWZuMjc4eWVwcGJzOHd5bl9Yd3FqaWhjVlZ6V2g4QmJHb3llV1lkMXZEd0pxLWFudTRMN1JlSnNXLWY4OWZ0dHV1ek5rWEhCdENON3AxU3I3Tm5kQ0c5ZDFqeXJuRUZwYXQwZmRtODNZbHB30gHMAUFVX3lxTFBqWmdpMjJpenRDR1N2SzJrN1lhblM3ZWJXalJBRV8tSkVhOVI3dkVIR1FheUc0WlplUTJWeU9HdDM0YVFJUnVkSlVqVmhES24tNm04Y281VTNCNk00WUNUWHdLNWNxcUJpS2dxSGRvRmMwLUw4Sy1OOEZQSW1zd1hITFlaY091OUFfTTgyZmdZalJsZUYwMlJDZUpVOE9TTDNkdEJpcnpBeXNvWVp3U0IwMUk5WmpUay1FUHVPSTFKVl9Oal9RZXhFeThMMw?oc=5"
    ],
    [
-    "Awoniyi's strike against Crystal Palace nominated for Coventry City's Goal of the Month",
-    "AllNigeriaSoccer",
-    "2026-12-03T17:54",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSnEzV3hCSVp1TjF4M2Z3UEZUbm9CQ0szZDh6WkdGeEFjcTdoendnOXpuOW9kbVdHaGo5VUFoVnR6aDRSNVp5M3A5R2JSVXh3ZnMwdjdwZlY4ZmFlenNZUE1na21iVkJYQXI3N0N3WG5PQ3RGQU5PV1ZReS1hZE9ac240SzFLSkZ3YkZTemhWQTQ0WUtHNC0wN3A0N3pPUzdIc0FWdUVMVDk1cjlyTkZQTkg2Z0RjM1YzOFE?oc=5"
-   ],
-   [
-    "Eccles using injury absence to experience life on the road as Sky Blues fan",
-    "Islington Gazette",
-    "2026-12-03T17:51",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQblg2OVUyMlRYRGlXa3Q3a0EwdTZQOVdsNGsweG9famNWSHFGUUMtRGVTMGNaeW1KVnRmN0NhMDF2cTA4ejdpMllSNTVmbm5XMWZza1J4enZZRDRORktETVNXLUJOQjFWdDJwRGQ4ZmV1Y1lxdnE0RlM1SGw3QjMtTTVwaE1HQVFybEd5SHo2eVNrLXNlbS04eTIyV2Vua2o4WXZjbjdUdw?oc=5"
+    "Manchester United vs Coventry City Lineups and Team News: Maguire Back, Cunha In",
+    "The False 9",
+    "2026-12-04T05:47",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZzBvcFZLcTJxU2NHZlhpRkc3aFpuZGJHQ05vazMxdzdkVUtVcmdRMEJVRU10eEk1dGJaMjVyT01yckhaMUZWWUNSTW05dW1DcDVicVFyVlFKLTJUaHhEeGxsdTdFejFpNjR5MURpalAtQXNsZFE2T0tmWUZORjRBaGJyWklQQjQyVzZqbHVOSEU0UTlRWElz?oc=5"
    ],
    [
     "Man Utd vs Coventry Preview: Team News & Prediction",
     "The Stats Zone",
-    "2026-12-03T17:28",
+    "2026-12-04T05:14",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnNUTk9Db3VaMHFKMUpuTmJVaVV1QjBHRTRlRFdpcVhPakJzc1RScXlXdlNpT0lIMUtuWFZVSGdlTlB5RFNVS3hjLTJ1VXdxeER4TDlBWUQtSHFvS1JDV0JDc2lGTWNvV2hLMmE0ZjE4RUtXUTAteEhZOUZROXBmdVVzd25ucGNDc3hqeg?oc=5"
    ],
    [
-    "Haji Wright eyes Thierry Henry inspiration as Coventry return edges closer",
-    "Bridport News",
-    "2026-12-03T17:23",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSTBSRU4xSjZsbTh6bm0yNm83cGY3NkRvZkxqZzNZNjktaTItVFhFTExBVFhSbnBZYkwxaURvdTlYaHJZdjd2ZWh4REFoekNTQnpsQmd1Q0J0QW5uWExnQWpiQ3VQZ21mMEZ0al84bmtibHlIdXhOck9QcXJWRVhfeUgxRUpISERFd2NnWExnR0Q4UnRfNm1iVHQzNnhnZWItdDlOM0FWb1BiLVJP?oc=5"
+    "Man Utd vs Coventry: Injury News & Updates",
+    "Dave.Sport",
+    "2026-12-03T21:34",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zdHV1dHNfLTFPUURSR0R1X1drMWdwekt6S1FrcUNGelIyNlNxdTBjVnMtcmN2V0diZ2hReVhhWWhmbzBLNTI0dktoNXJ0MkEzd1BWcERzRVNVRUVzNW5XX1JlNzB6bzA?oc=5"
+   ],
+   [
+    "Manchester United vs Coventry City prediction: team news, lineups, expert analysis",
+    "RatingBet",
+    "2026-12-03T21:30",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYXRsT0ZJeEpHSGx0MkJpWC1DVEdRYzN2VUZ6UjBUWlZyQUYzU0NZNHJiSWFfQUVIcnkyOGRkZ2JyVEZIVVlnRXMyemp3b0VWbldwc3VXbnozSTk2bjI2dkYtRy00dnozZERldUFBMkZLLVhzLWhiVmpzR3FmdE1OY1Z1Y0txUVdDR0N1ak9neHlnb2FPWGJnaFNtRnRUXy1MZWpKdGNDZWxfSnFDVzBPQ0hUVGw?oc=5"
    ]
   ],
   "Crystal Palace": [
    [
-    "Frank on team news, one of 'toughest defeats' and having 'belief'",
-    "Yahoo Sports",
-    "2026-12-03T18:53",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU2hLd0pKLVNjVDdpNFBXWGkzdzJSb3JPczVyQW01UzdJem9PLUFGRi1fLWRwQUpRekZUdUFsVFZCWUtyVWZpczR4bkZwYW1IcFVwTFp0a25kRk0taVB3U2tBWFctZGxuZmJQMDNUSXZHemRuenItNGV2eUIyWkV1dTk3RF9mc1FSTm1OOQ?oc=5"
+    "Chelsea vs Liverpool injury news as 7 ruled out and 3 doubts",
+    "LiveScore",
+    "2026-12-04T07:58",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSUhKNXd6OEg0M09kYXNGQnZmMmdWcXN6NWxwaXBYNU1UaGNFRXlQRC1fTDdaUnFqSzNxSXphWjNtamtrOExIYzdxaGowWGQ4NTEtdzZ6NzJIVVRjT19xTzRpRnZJcWxIOXVhTkN1OWdVdlpjWjY5blFjN2NYajB2bFB2SGx0b2lZTTM2M3RYTWF0THRqZnJRVzdRNTVQbTNiZk5YbTJwUG1ma1RHUGlRSE9KWElYSFQtUC1jUGpfSDRYa2t0Z0hqeWQ2WS1OTERiY0dJb3Vn?oc=5"
    ],
    [
-    "Aston Villa Team News vs Crystal Palace: Boubacar Kamara, Aaron Wan-Bissaka, Matteo Ruggeri",
-    "The Sports Bank",
-    "2026-12-03T18:53",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN0RsOGs3TkRSOTRhem13UzFpQVUzd0stNUszS0RqWWR4Ukx0WllPdEYweUdJZkNSYlNOdlJxcnVXVTVFMktUVVFhSEFOeUlLLUVQS0ZtU0lselk3el9xNWlTVHg0c3UxQzE1cWJJUTc1TTltSThTY3pONDl6YnN2Z0pkNG0?oc=5"
-   ],
-   [
-    "Awoniyi's strike against Crystal Palace nominated for Coventry City's Goal of the Month",
-    "AllNigeriaSoccer",
-    "2026-12-03T17:54",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSnEzV3hCSVp1TjF4M2Z3UEZUbm9CQ0szZDh6WkdGeEFjcTdoendnOXpuOW9kbVdHaGo5VUFoVnR6aDRSNVp5M3A5R2JSVXh3ZnMwdjdwZlY4ZmFlenNZUE1na21iVkJYQXI3N0N3WG5PQ3RGQU5PV1ZReS1hZE9ac240SzFLSkZ3YkZTemhWQTQ0WUtHNC0wN3A0N3pPUzdIc0FWdUVMVDk1cjlyTkZQTkg2Z0RjM1YzOFE?oc=5"
-   ],
-   [
-    "Chelsea XI vs Liverpool: Confirmed team news, predicted lineup, injury latest for Premier League",
-    "Yahoo Sports",
-    "2026-12-03T17:05",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR2I5c1JlcHVDTmhPV1Y5bURYa29FV3ZPaVZXX2RXOWJpN1ZGcWQzUjhJOExUM25SaEJpaFAzSFVGUkRKN2Y2SW1GU2szMWNUTmxKaHplclZ5OWlSVXdJajBWTjRDV0ZKdy1scWtqc1pPLVdJX2pCck4yT201aHBqUDc5TUpoVzlFUnc?oc=5"
-   ],
-   [
-    "PREVIEW | Aston Villa vs Crystal Palace: team news, lineups, predictions (Premier League 05/12)",
-    "Yahoo Sports",
-    "2026-12-03T15:00",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYjZqZTRjZmQyRmEwdmotNmJXYXloMmE0U1pibWZBdUM1NC1TQTlySkZ6LWlNMm1JWHRxMGUwZkYxbnU1dS1na3lFQjNCZGZhTC1WdHZPUkxkenYxeE5qcXRrQVc5azN1RW1KNDE3TWhZTnhpemwyZkV4ZVhzNDBEQ2owMHpVcEUtazFaRlhvWQ?oc=5"
+    "Aston Villa vs Crystal Palace Lineups and Team News: Kamara Doubt, Buendía In",
+    "The False 9",
+    "2026-12-04T06:48",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbW1fd0RPM0lac3JpY0daWWdwLTJBWHZ4bUZEYXBGX1lCTHE3R2dxTV9QVDNyVDVnWXFsNWxfSmNHNHJ4ajJwcDV5R2xMc0ozX2N0NkRGVVhSb21nRHRhcjZwUUdnanlna3RORV85X21JQVM5RnBpa1VCSUxlRGt4TGdhUGJmOHl1MG5pV3R4aEowRjZjS3lxb3VZcnhrcFNfbktzUw?oc=5"
    ],
    [
     "Aston Villa vs Crystal Palace Preview: Team News & Prediction",
     "The Stats Zone",
-    "2026-12-03T13:59",
+    "2026-12-04T02:04",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX2gxUzRPZ2Nqai1oWE9lTW5ZOU42NWdhY1o3Zzd6d0Jlc2l5THNSbDZKaVo0SUE0NXRwSDY0LTRlWW8xZXVoWWtDaE1BS3JvWklFTl9fQ0hfbGc2U1g5QWxvRWJqUDcwcHBPSXljQWlzRnB3TU5vZlRtOTZKVHYtWmhxRmFyVjZsUUg0SEFtWG1oNFdUa2VVUE5R?oc=5"
+   ],
+   [
+    "Chelsea vs Liverpool Lineups and Team News: Estêvão Over Rogers, Pedro Doubt",
+    "The False 9",
+    "2026-12-04T00:52",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRUFqNG9vbXFCd0Y0STJ2NFNJZjJ0b0FiWkxjZU5uYWFTZEFFUmVYQlJHNm1kRFJ1X0lGQ3BlbjIzRkFOQWhnTmd3S05iV2FTaEptTHlZemc2YnR3VjQybDVzVzRqeWdPTHpMdjVYS1lDczFacDFhWHFidFdJSXpWNFIwX0U3SGtKNHloQkNNejJucjlUMmVFYw?oc=5"
+   ],
+   [
+    "Chelsea vs Liverpool: Premier League Preview, Team News, Prediction & How To Watch",
+    "Yahoo Sports",
+    "2026-12-03T23:30",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVG84SlJVYlpHay01Nnk1aG1RZlNVazRmQXVZVnhYMW53TlZua2JMQ3VtSkRFQ0pOcU0xanU3RnVvWjNUVng2QTJ3elZjRmpfOHM0LVBGSUpWaUZuYTRNZ3ktdmFiaE1rU3g2bzBXUXl5LTFHb3JILV8wd1pnUHhSSmd2MXRGYkRUOWNmaTR5eE5RZDFXeHc?oc=5"
+   ],
+   [
+    "Shaw and Maguire fitness update after weekend win",
+    "Manchester United",
+    "2026-12-03T22:16",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQUQ5bGZ3Sl9YTl95WUdiVDB1cDU3STh1SDkwY1gwRzRSV3pkc0FPaDdnWEJCQko1S1kxdmlmV1pLYmpnWmotZ3QzQ0xfU09QV29GSE9fVVI3UTRYdjM3OGNvMDA2Y0VqNDY3cWh4bjl5UEszUDZhLVJpZ3JDcktTWUNPb25LZldyOGxBdkJKVkZCc3o0Q3l2TkJqRkJCT0VycjFMN1l2ZFo?oc=5"
    ]
   ],
   "Everton": [
    [
-    "Everton linked with ambitious January move for Marcus Rashford",
+    "How to watch Everton v Fulham",
     "Read Everton",
-    "2026-12-03T13:12",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IemNXVGxwQ3E3dy1nd2lRS1lMUzhZQkRmS3l6RU9nUE5lTmNKM0R2Wl80VzFyT3gtQ05BNEI0Wmh3emNwV0N5SE8xZFh6MnkyVEFld29kZ0NXem8zaUtiWWR4X0pVU2g5RnZpTjZ3UVk5a3lmeWdQSUVxWG1zcFk?oc=5"
+    "2026-12-04T08:28",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zODNNZlVxd2UzSktvVDJwaFZ6MFN6U2hCWWlpa2pscGhhQnJ5Q1pKSTBNT094Z1ZfQ3VGUlNtM1ZVSWJZRzlha0Iyc1kwNVgteTVVUzcxQ1A2dF82MlZnUV9fai1kUklrUGh0LXVHZUZXeGZm?oc=5"
    ],
    [
-    "Moyes bemoans ‘dreadful goals’ as Everton squander opportunity at Villa Park",
-    "Read Everton",
-    "2026-12-03T11:51",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4YWM1Y2R6YW9zT19WMkVoMlZ3WmpfX3JtdDdkMm4zSzhjUWJ6aVBmd0NMaTE3SmNUN1l0eTBXTm1uV2pvXzBwR05qWWxia1RWM3Fja0gwR0phYllLMnhkcWc2Zw?oc=5"
-   ],
-   [
-    "Aston Villa injury, suspension news and return dates for Crystal Palace clash: Amadou Onana, Matteo Ruggeri latest",
-    "Sports Mole",
-    "2026-12-03T11:11",
-    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObVdFTW5BYXlrZURwYUtqYnJRb3RzekF5MU1Hb0RzSGZJQnhWQlQ3bFBlMjYyMUdHYkIzMlZUUTlhR3JkQlNYLXI1ZGh0QjRkb25aNU1qMTdaLTRCNmZuSnNpYTFOcFdwV3czQnNkb29fX3M4T2J1SnlTR0U3N1RqU1RiSFBOTjZvRFMxcXFOdjd1VFVIZllIOUM0V1hGVktwVkRwSjZiN0dNQkNwblhCNnM5QXBLaHVEaU5FRnBnbDRuUkQzdklTdk9oN1Y1b1BsRnhleDlBRjRpX1JvTHF2X1Nsd1NRdjFkNmF0TV8zekJqblE?oc=5"
-   ],
-   [
-    "Aston Villa handed fresh injury concern after Boubacar Kamara decision",
-    "Birmingham Live",
-    "2026-12-03T09:43",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFg1Y0IyZHU0RlBKaVRKczBubzNuM0ZYcF91a2x1bEhaNXd4RG1NTUp5Mndwek1vWDdXVVdCTTJiRWFuLVdtbEtVTEFDVDZheGpFRjdvMF9nQjhYYW12b2JrN25GM1ZEeEFld3Z5NnVZR1FQOVc1LU1ZN2wyZVoxaWJxbXd5MlZzZGFJVmlscVhHblRGQkMwUGVnazByUlRSeE5PYw?oc=5"
-   ],
-   [
-    "Aston Villa vs Everton Prediction, Betting Tips, Lineups & Odds | 02 Dec 2026",
-    "Sportsgambler",
-    "2026-12-03T08:59",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVjVEc1IyZ0tKQWNVTzg2TzNyaUxHME5HcmRtc244OXlYXzNOT0RKZzdHUjJ1RUg1NjN2MmplM21WRV85Q29hdW9lSVZRREJrU242dGFWalBFaVg4Wm9iU3ZUNTN3dmhXQnZhVUw2dS1QdU1DR3JxVDg3eFlVUnpRaXJGUkdMdDdLNzlzdXRWMGhoZkN0aXFkYXljWTZTaXpaQUp1aExxUzR5RDhtbzNF?oc=5"
-   ],
-   [
-    "Everton News Today: Villa Comeback, Moyes Verdict and Nørgaard Injury (3 December)",
+    "Aston Villa vs Crystal Palace Lineups and Team News: Kamara Doubt, Buendía In",
     "The False 9",
-    "2026-12-03T06:59",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qb0VVNTE5MzNIZzlGZFlnMjVXUnVGb0x2ZFJYRE1NV3pwZkV3Z2hZWTEtY1puQzFGQ0duN0RSMTBXZ2tiTldmZzhvUmtwSGp0R1J0WEtGX2FoVnJxdHRoMHlWX0VNOXcxUHFZV3hiZWZIZEh2OW42dQ?oc=5"
+    "2026-12-04T06:48",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbW1fd0RPM0lac3JpY0daWWdwLTJBWHZ4bUZEYXBGX1lCTHE3R2dxTV9QVDNyVDVnWXFsNWxfSmNHNHJ4ajJwcDV5R2xMc0ozX2N0NkRGVVhSb21nRHRhcjZwUUdnanlna3RORV85X21JQVM5RnBpa1VCSUxlRGt4TGdhUGJmOHl1MG5pV3R4aEowRjZjS3lxb3VZcnhrcFNfbktzUw?oc=5"
+   ],
+   [
+    "Why Licha wasn't involved at Everton",
+    "Manchester United",
+    "2026-12-03T19:20",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxObTlDSjVDWmd1Vjhqalc4Ymt3aV92X1NPSEFSMzhYTEFMczB4cERwQ2dUbzR5U3JTSDAwR2pwRUZUY2FleWNrbjE3cUlUZm1KTzM4Sm11a2VMUDJjOFRxaHNkdDV5dm5VTGVvRXNLeFU3ZXB5VDhuSnI5SVl4Y25YWnNEQ2laeENUTEx3Q3oyZ3lXWndhT2dpc3ZxRUtGMnJUYUxN?oc=5"
+   ],
+   [
+    "Aston Villa predicted lineup vs. Crystal Palace: Brian Madjo or Nicolas Jackson to start?",
+    "Sports Mole",
+    "2026-12-03T18:35",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeU15SWJhSTBOWl9WTmMtWWViUGh2NXVYNW84ZkJ2YUVxOXREaHBiby0tMElfLU1vRzMzQ0ZxQWZkNDFaU3RNYV9yY1k2YmdidC1KdEtwazVKS2ptNkUwM0ZWTjRtZm1iMFRDRF9TZDgzMDZ0em5MQmI0ejF5S0l1Mk1GRGZzQmRKOUVMRnBlNkpMSzl4SEVyMU9JVlVxd2FPU2ZvQ3pMZXk3M0kwZVlRWUFKaU9RaVp1ckFMWkhrbjNxS004TjlJYThSVEpHWjc2SmFYbndxRHh2cER3eVN4OENGNlZ5N3c?oc=5"
+   ],
+   [
+    "Jake O'Brien issues statement as he addresses Everton mistake - 'Can't be the excuse'",
+    "Liverpool Echo",
+    "2026-12-03T16:04",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUHEwLXRlR2l4NkU3SFE1TnR0S0FnYlVLMnQ5cGpjZS1tVzlCcW1vOWxyeGV3T2VGREZsbmc2STlxOHpBX1Y4VEprNkt5eThmVlJPMDVTSC05VXlFOVE2SkR1RF9HQ3BiZGxFSmFoX0NPS2lDcV94eTEwWTVpOEZ3VWk0QlRrVW9rdldHd19Dc1dlLXRwSVZCdDZwVFRRXzRhMlHSAacBQVVfeXFMT3dxZzNxMmlINDZGTUZuWlhzZ1dySnM2bXlVdE5QUWQtakxlX2NfaWt4MlI4ZEtEWk93U2tqQnBsdG1lSi1XYkVaejNDQ19oVmIteUJKMHRQZ2sxNi1JSENKUDZrZldpenJvVnFVNE4xMGFSZnVMeXVURGU5cjV2M1JuX1J6UHlfbDlqdDJvcWlVdzA5SklZbnFLbm82RmhuSmdFc0R5TDg?oc=5"
+   ],
+   [
+    "Moyes reveals why he wants Seamus Coleman back at Everton",
+    "Read Everton",
+    "2026-12-03T14:00",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwUE85eXNPNGRNa1d2Vm1BTkdsdmU0TjBYMDNHdDNuZzkwek1TbmJ3bG1sY0JNNEhMTFdlOEF6UlFDVU9DN1JmbW1GcUpOVXd4aTQ5bkxzUzlULVpQcVRTSXlwTm9IaEFGdHZaU0pHN3ZVX0k?oc=5"
    ]
   ],
   "Fulham": [
    [
-    "Tottenham vs Fulham LIVE – team news, updates and reaction",
-    "hayters.com",
-    "2026-12-03T19:00",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS1dNWkU4dnVXQ2pBVl9uR05aR2ZfNFFMSTZ6dkhIMDVNNVBSLVd4TUk3cDl2YzJmQmdqRnByelVUdzF3c0ZvQmxPRF9fclNNYTdwYnVhQjBzZm13UTYxNGtpazU4cElKS29sTjhDU2tJUGJ3ZkRUNTc1TTNhWWNmZlJn?oc=5"
+    "Tottenham 1-1 Fulham: Lucas Bergvall levels after Rodrigo Muniz finish but Spurs miss rested James Maddison",
+    "Sky Sports",
+    "2026-12-04T09:36",
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVm1mZ0JpTVg5UVVrSVdYaERkU09kaC1LY2hrTkhWdVQ2UWxieWJsMVo0NlZ4aEwwd1BoaVJ6V2V6cHlLTUFOWXFleEFHMmNHRlR2T21CYThPZFdUekVoY3ZCQl9hSjY0M28xV0Z6MHRPSU1jdG05M3ZmWlBMVzVMaUVGYllSWU5xckQwV3l4dUlBV0ppaDE5SkdYbGJFa2xMcnlEVXAtVnhldVFrM3hnR2w5T2JVNDF0eVpRcG1Pa2Q2OUJJZGpJZGtLUDlnZnRDeEJzQ1dWSm5ORzdrZzlDY2wtaGRGSmU2Q1E4?oc=5"
    ],
    [
-    "De Zerbi admits Maddison risk as Tottenham confirm new Mudryk update",
+    "How to watch Everton v Fulham",
+    "Read Everton",
+    "2026-12-04T08:28",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zODNNZlVxd2UzSktvVDJwaFZ6MFN6U2hCWWlpa2pscGhhQnJ5Q1pKSTBNT094Z1ZfQ3VGUlNtM1ZVSWJZRzlha0Iyc1kwNVgteTVVUzcxQ1A2dF82MlZnUV9fai1kUklrUGh0LXVHZUZXeGZm?oc=5"
+   ],
+   [
+    "De Zerbi issues Maddison injury update as Spurs star misses Fulham",
     "London Evening Standard",
-    "2026-12-03T17:04",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTExbEJ1VkN2MGZpSDlYZ0xDUVVaT29OT25JdnJocTl2WEc5ZG9XbGlFWlNjcmhMV0JwNmU0WXZtMHhhRk9xYmxNVGFvNkxUUGd2NXBZQ19JcmxlVHdqT09KTEJVODM0X05HcWgydzZoX2dScV83Um5SaE5tY2otR2NVNEhOc3dQcXEyVGNtajBqQ1JtOHl2TEZWMFlCMHZUQUQ4?oc=5"
+    "2026-12-04T04:30",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaGlTX01LT3VsTlR5SzhFYmJHVFZfTDUtTUphRmkzWDZYeDVsNTJsWVE3WDRaSmRrTmVJeVhtMFRLZW5ROW0wZjVsUHBSaVJYMmJfc0ZEQUtiekxxWl95a0F0bl8xVXE1WnNzOU1pWXZQaExmMXJSZm5mZWVJT09MazV5Y19hVURPcXNhc09YaFlia0VyaVh0VGpiZHlfZHNFaDRIQU5nWQ?oc=5"
    ],
    [
-    "Tottenham vs Fulham predictions: 8-1 Bet Builder tip, team news and odds",
-    "Racing Post",
-    "2026-12-03T17:00",
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeTlaSkNvaE1iR0ZTQl93QWs4WUpmN0lfbHl0Uk1UOGpGVXMwdGdWUXNpNEttVExKS2NTR3pNSC1WWXREQjduX3IxR1h4YlZaOVQzMG91QkxBZ0Nhd1p0ajAza3phSk9nc29VM3ozT3E2Rmx1QTlYQ0ZPOU9JLXJ5Q2xXdmJKRFc2WnNDaXVraVhOZnl3c21JaHVfbDcwQkZzOU9wRlhkYmU1TTBHRklGb0Vob0lLTDgzWTh2REpPVnpZbnRjcXowUkQ3WUt2dHNKWEdsU1ZGWFl1NXBvWURqVA?oc=5"
-   ],
-   [
-    "Tottenham Hotspur vs Fulham Premier League game preview: Team news and injury latest",
-    "Goal.com",
-    "2026-12-03T16:41",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTWZRMGd1SDBJQ0FmTnplT3ZfNlhnSndnR19QZWRBMHY0Z3VLRllFZ1gyRTZ2eWpmbnp3bmpEQ0wxdXR1QWhveU10YU9ERmw3THFXb0tiUDFyNWhxRWFQY3VudWszbHJzNHJpdDZUN3MtN0pFTVh0UFExQmdqdEQwY0dMR2lSdm5uMHkwQmJlQWNRUUViNUdsV2VYcVFqZlRmQXJtaE9oa0loLTl6SFdZ?oc=5"
-   ],
-   [
-    "Tottenham XI vs Fulham: Predicted lineup and confirmed team news",
+    "Tottenham XI vs Fulham: Starting lineup and confirmed team news",
     "London Evening Standard",
-    "2026-12-03T16:04",
-    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZ05ld2lDZHNVOVZRQk9jd0c4aFhlbk1iUmxwM1MwY2E2TUdEc3ZVMW11aFVrRlBmZ0NuZUZPZTNlRVM5cTlsMVZzMGFFVy1CM29OenNuLW82X3FYdWxfNURsalc4Y1h0NEo1SGlxVTh4a1VScTdPUlpaUTJSblpONzNaWFFtVHJGZWxhNzJsWHZFdmVtNTlBd28tZnFETG04VXBiWVZYSjI0ZE81VnNoVE51ZGszVVFJTVhDMmY4bDZYaE16Y0xzY0NkVjJnY1BseTFqdG5KM2JIVzJPTXFVcnc3R3RiLTN6am13?oc=5"
+    "2026-12-04T03:45",
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeGZpNE5Oc3N2Ym1qQm5FcF84YkxRM0d1QlNJQlEyRFM4SlRrX0pDNXkwUkN2LTA0cGJLMmJ2SWhCUU1YVVZnV0NfMjItQ1M2OXQwSklPZnNtUGZVVlBmX1laUVc2TVZaSkM2VWpGQVBTYkdUcVkxWllMVThRSHBwYzdYdnZGUV83dFVNSm5vdGxPZzdTU2dKRGZzR2gzVXNiYkluSGllWmZWUDRldU1aTW1kanFLRkkwWkNFWWxvXzZBcU9WYnFNRDZFUVpuTDNkTUVoa1B2cm9aMmM1MTZ2eTlwR1JIVU9IN1E?oc=5"
    ],
    [
-    "Tottenham Hotspur Starting XI vs Fulham: Confirmed Team News and Predicted Lineup",
-    "EPL Index",
-    "2026-12-03T15:50",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPekR4Rkc3SHBVYnBsX1Rvc1NNandCMTUwYUhXUndlcUlZalhpZ09pN1BhMWxoMDY1cGZmRGZiSmw3N3ByZklxdFVyZ3FEdHgzMGw5cWlFTElXVVFWVUJlQkhBR3RFZkdFX0NSQ0s4a2Z0c3E4V1g2SFFyNFFlbzdCME41SHlXUzVmQlluclZNRDBDbTNDMG1uNjdDRUZxRVVEMmNnN09zcUVac2xUQU5TUm4xOGYxZw?oc=5"
+    "James Maddison Injury Update: ‘Nothing Bad’, Start Him vs Arsenal (3 December)",
+    "The False 9",
+    "2026-12-03T23:49",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa1JsUnNxM3BmcTJGYk4zN3BlZzBIb0g5WGQ1QnVCVS0wUnNHLWpTaUs5eUVNeDdZTGt0bFFjVkZhUDRjNkRTdVNmZkZac1dkcGdfZlgzTDlNcGtXWHllX1I4RFJLZGdKeHpFQVZ3andLUnJnUFZDSW5CaGI4R2FIRi1XZTlObV8xVVozcUxSbjV0UG45X0JZNm5n?oc=5"
+   ],
+   [
+    "Spurs Player Ratings vs Fulham: 1-1 as Kudus and Bergvall Rescue a Point",
+    "The False 9",
+    "2026-12-03T23:00",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZndFVFc2Z2Y3ell1RHprbFJTVmVzWXc1aDlHbnFtNE45TXM4U1IwTDNnbjRPRzRoV1dsMkpiTFBIbTEzR0FBVUJ4eXA1Nk1wdEZIdHNxNWs1clVURmIxRVRNY0VaeWhpZjdSYk5YYWg0OVhyS1BlcFFBQnBiU2w2MnRZOHJQZVdRYm50Q2EwT2VVcGpOQnc?oc=5"
    ]
   ],
   "Hull": [
    [
-    "New Hull City injury blow as Tigers star undergoes MRI scan but key man set for return",
-    "Hull Live",
-    "2026-12-03T18:08",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdVpvQjFQUVAxdGc4UTFMUUZiVFozYnhwV0ltQl94UmdiUElIMUkybnhYNW1qUWhvZWFPaU9mMTZBODZfR29DRDFfUjYtVTZ0SEFOVFFMb1Q1TzhuendrR0NzV09oUWdTNWhaLVpPNDVzS3lVTU13SE8wQVRrXzNPdGoyeDV4elcydGlkZDFmZWFYamxYZU1ydGcwUQ?oc=5"
+    "Bournemouth vs Hull City: Preview, h2h as Ajayi faces Evanilson",
+    "Soccernet.ng",
+    "2026-12-04T09:15",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcnFpSlRwUUwwRDZyVFVxNTNGdjB3NFVqTUlhSkJRbzBES3E0cE5UVTI4UUFkcXZBSnptSnN0RW9YdkdnRVVZekFHOS16UzZKRGZVUWFSWV9QZlJFQ0lvWTVaeTVIUk9qOGw0Yi1FRnk4bDNteGg0c2RyVXlhR3RHc21nUnlnakE?oc=5"
    ],
    [
-    "Jakirovic on team news, covering McBurnie and 'excellent' Bournemouth",
-    "Yahoo Sports",
-    "2026-12-03T17:48",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQakVDaXItZUIxWTZORHV4c3VKU0xGS2c1R2RqbkhqT0dxSkc1enV4bmNjRHUzS0FPN2tvVFBKb2U3YW5NU0ZqME9KRHdQaWJCT1JtbVJtLThVaDZzaU11QVRNR2wxRXg5eWs4dUN2R05oNVUyQ19zWW5iVXhQS3FLZWlKcHRmLXVncmZNanlobW1BZWEwc0lSSw?oc=5"
+    "Hull City News Today: McBurnie Penalty, Vaz Loan and Fitness (4 December)",
+    "The False 9",
+    "2026-12-04T07:59",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XcUkxeWoyNkVlal95TGdTelRUNzg2TWd4a2VDeTJWZjlkNndiNXpnWjZ0ZDJ1Z1BwUVgya2p0Z05fZmhfQ0twcXMtWDhMSGhMam94dGxRanFBbXptNVJfa2Q4WjJISFJjRDQ2Yk9IU0xfalVSdkZuQW9Jaw?oc=5"
    ],
    [
-    "AFC Bournemouth vs Hull City Predictions, Picks & Odds – 05/12/2026",
-    "ToffeeWeb",
-    "2026-12-03T17:02",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTU5xUVE2dVpWNGpYTExjaW94MHNUVzJEYkxLQ0tod29mQlZsbjRZbWZIclRXaWtzVEdvRDl6Q1M3UG1mZ3lfM2RNOVBuRTVPSEdvUFdMVXc2VFQ1cjh4VDNyS3B2ZjFVXzYzTkV2dkxBNlpfVnRVZzlkaUUtenEwUUZjVnBZMlZ6dG5MZEJyQ2lDbjg?oc=5"
+    "Bournemouth News Today: Run Ends, Kluivert Fit and Hull Next (4 December)",
+    "The False 9",
+    "2026-12-04T07:53",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwd1ctb2lKd29CcVZWd2JYZlZ1VUpFT09RWFhmbl83ZTJldklsZHo4NjlDOXB3MGdIMzQxaXhIZWNlOXlDMXBaenpDZFBIdDFjaE5JSVR6SGtfOHU0a2VTT3EwczBhVU9YU0VKZ0NBeVRuemY1ZXVUV0g3enpOdw?oc=5"
    ],
    [
-    "PREVIEW | Bournemouth vs Hull City: team news, lineups, predictions (Premier League 05/12)",
-    "Yahoo Sports",
-    "2026-12-03T15:10",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSEF5dHk0S1FWd2NXR0labG9TNlNDOS1aUEpwWFp0ckZ6Q0wxMEVhR0laSFlzZXZtOU5WODQteUpvdGxwYmtVWGczSGhOSzRQdFRxb1JpN2lkcndOWG4zeVoydnMtOVU0OXZWa0RqTURucUwwRkhIMWxlQmFFdmVDMDV2SzVZcF9kTDI1bDdkNU5pQQ?oc=5"
+    "Bournemouth vs Hull City Lineups and Team News: McBurnie Banned, Stroud Out",
+    "The False 9",
+    "2026-12-04T07:51",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxQSXlMN3g4YmN2WEFhdXNQTFJYU01Va0xfczVJb3hpU0ZIQ2VBd1RwSXMtbWlrTDZPOUFhYWdJNkN2cmRVQXlUQ1YxSFVqVUVJWEJ5SE4xXzlLaWJuV2Jnb2UzYzJ0YzdBSXJYVFdKNXNPLXVyenVidlFZVWxFRnI2c0N5dXhZaW0tUnJNdEcxbVNEUVZRZlhZcnNoQ2RNQQ?oc=5"
    ],
    [
-    "Preview: Nottingham Forest vs Brighton & Hove Albion - prediction, team news, lineups",
+    "Bournemouth vs. Hull City: Head-to-head record and past meetings ahead of Premier League clash",
     "Sports Mole",
-    "2026-12-03T14:46",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNellfN0Rfam1fQ0o1dVY5SzAzU3g1VHhOSnBibXdTRnAyUmJFYjRpOWlGeW1ELV93S3FkS2U4ZHZHaF9BSnpfbS1Nc01iQWs2SE5VX2RGNGNGMHBOOHVQNFFCTTBOM3hHcEo3c3FuU0hEQkd6Nkp2SXk3Q0lubHZEVnVWcWNfWS1LVXpuWFB4dnhDbDAwYTItMWQ4NF85QTJoRy1oalVaZ1VydElOaENRaF9kMmRySWwtdlVBajRBRkF5enlfdGFMVQ?oc=5"
+    "2026-12-04T06:50",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV3FpRUNMa25Dd3JGSXhxbjFocDIwb0lhbGxBMThCZGxJd2NrRW5VakV5bV92WjdlZXlmNWFYaE41Wm5yT2NYaW8tZFVPWW5EQlFTb1U5R3RnUDkzQnFnOVpSWVFValdQaXZPckIyNk5NVWNsRDhBZWNEckY4QW9nZ2ZYV3VUcUVKZ3hWaEZqZVRTSnZIWHgtRTFsQ0VCSTM3MFFIdG9rRTdjMF9tcHMwQndBeHY3WGQtNDkzcENQdV9ZczY1STBoX0JhTUJZeFh6R0hJ?oc=5"
    ],
    [
-    "Bournemouth vs Hull Preview: Team News & Prediction",
-    "The Stats Zone",
-    "2026-12-03T13:54",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOGtuUXpaSjNvOWl5QmRBWm5BMF9IbmotVUJKcVplNFRXUm93b1JncHRpQVhWQlk5cVN3MldYNlM0SUJ4ei1IdWloM05CdjlXa21RVzR4V2V0Y1Q3el9ESnpUa3B1RTd0Qkc3cmtNY3hILVJ0ZUU1Yjl2ckJjMjR4eHFyYkVMR2dTVnFCVQ?oc=5"
+    "Hull City's Premier League rise discussed as Jakirović and McBurnie praised",
+    "懂球帝",
+    "2026-12-04T02:03",
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04SmUyLWl1TWFNQnA3TkFZUmVJNWhxT2dhQWFKSTQwNFladG8zc255a3BuTzNNeEl1WGFxOWgxSFd3Z01pWWR2OWg1S2sxRWc?oc=5"
    ]
   ],
   "Ipswich": [
    [
-    "Daniel Farke press conference: Leeds United vs Ipswich Town",
-    "BBC",
-    "2026-12-03T18:17",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFRENURnFtbFEwSUJUenUxUm1zdzBuWEs4LUhKWkU2aFdGRS1rS3NOVkxIeVZjLWlZUFRjZWZTYlRnMV9vbV8wMlhrT2hlRVo4S3U4UkJDRkZDd3Bzc3NqUzZUQkt2UE5p?oc=5"
+    "Leeds United vs Ipswich Town Lineups and Team News: Bogle Back, Dan James Out",
+    "The False 9",
+    "2026-12-04T09:49",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNXzRJQ2dYVE1nbWRSTmpVSkdpUzhPOVdnTW5Xb3k4ZkcwZVJaZkZsUU4yaXRicUE2a0tNTGJEdjNlcS1oZ0syWF9LQ01IdHFRN0g2RV9jUGFRQ19DUVF2UXFhUTk0dGtZT2FkZjZtYTJzRU5ueXdKc2hBU1R4by1BU0NhNnlaTXFZRzFkQmZSZ2x6bFU?oc=5"
    ],
    [
-    "'I feel for him' - Farke reveals fresh injury blow and Leeds face Gudmundsson wait",
-    "Leeds United | Official Website",
-    "2026-12-03T17:30",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWno3LTZxbXVFbmowTnFEdDQ0MDhvYVdORG9FN1R5NTVQbXRGbjNxWDl6anJtdnZEemVfT0JIMWR6SHZfSG04WExrdUlVa3RmZzZkbDZ1b0VLY1J6d1M4Y0dnMXROZXNLaVpwR0pzZlZvUUx4Y1Q5LVlzb29IZllZT0dUSDB3SnJVdjJka3oyVHFnWGhmRENCZkdHakd3am5Ec1lhRlBLX0h2TEFMSDNON25remc?oc=5"
+    "Leeds vs Ipswich Preview: Team News & Prediction",
+    "The Stats Zone",
+    "2026-12-04T02:04",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdHBucEUyUDJ6U2pENzRyOEdxYUpVOHlkOTh1MWtqZVp0WEE0dFZlblE0cWp5T2lYMUw0a1V5Q1o5NnYyT0gyZzZXbkxSQ0JNb2tnOWpZZUdhTUx0ZzdwZjlZZjBpbmlDelNsdmRXZlZ5VTdiZmNsZldtOWVRYVF3VUhUekprbVRu?oc=5"
    ],
    [
-    "New Leeds blow with attacker out of Ipswich clash and defender 50-50 but star back",
-    "Yorkshire Evening Post",
-    "2026-12-03T17:15",
-    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPV2ItV20tXzZlYVhmREhSaE1pSWI3ZVlQejN4eTREanA4N3MxaFlGanAwTTVRM183ck5aLWJlWmRfb1NGSGpxc2VCM3FhUDhzTlN0d255UWpZbEVjZWYzYnlnSEg2ODE0M1hwTFp6ZzdpZHZxYURMck4wUUQ1MXdFWlU4bWlnLWtuOVp0RlAtaXhxM2VzbHU2Y2xXZHVzNlR4aHJQV1NBdFBiTkNWQXdENFJ3MXdYbEpoLTVTRkxUbUdtTGFsejd6U243YVRoSkZITExTbDZLTTF3cGc4bnNsYklQYkNFS183?oc=5"
+    "Key Leeds vs Ipswich team news updates",
+    "The Leeds Press",
+    "2026-12-03T23:02",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUXJCNnF2Z3ktNWpWbTJ5bGMtZGx0b0NSNkVKYWhfTFV4QVhNWndHc21McmV6UHhMT3lka0hoWnVRRWJnSDBfOXNUVUthLUtEZllWWHNaM1kzVkl6MXdBeXpXYnRLRjZwSVRNSWtrU18tTGJXM3V5NGZiVmlEbGZVTA?oc=5"
    ],
    [
-    "Leeds United injury and team news vs Ipswich Town with updates on key pair",
-    "Yorkshire Evening Post",
-    "2026-12-03T17:15",
-    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTmJ4V1pQMHZPU2xrejZpN2lWemc1enJlb1ZBd1FiRDBEQU11dnhrMzJsdmg4S0w3N2dEM1M0OFNxdnhHVWswUXhjVUNUWkZXWVlOSWRBeEVWZUFOWC12c2hTSTlEZmtZVGJuQVIwbjdqOWo4QUQyMFF4V0RCb1o0SkwxTmJBUnAzMVNRVHEtNnhPRGZwX3ZWYXZ5eko0OWdzNUhyemdlSUlnT2xKR3VUTU9hMzZhekw5S3ZIamVrX0xfbEF5TWU2OTB1MzYwX2NmSThGTWQ5LU5uc00?oc=5"
+    "Bogle And Gudmundsson To Start | 3-4-3 Leeds United Predicted Lineup Vs Ipswich Town",
+    "Yahoo Sports",
+    "2026-12-03T22:45",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUmpuSG5IWS1ZMlRxbTNEWUFPbmRzOTljNGpZWjFJYVQ2aFZZeHhJT1pOMGZVeW5LTWsxNVYtYjVVVkp5dlpaX19EVkEzZXRabjl4Nm5nbFhxbWJzNEtXS3RyVVEtaDRPYWdCVUVuSVRWUWNjMHVYblFkc2NRR3JDSURLRXU4WFF5NXpF?oc=5"
    ],
    [
-    "‘Bad News’ – Daniel Farke Confirms Leeds United Injury Blow",
-    "Inside Futbol",
-    "2026-12-03T17:14",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZjhoQk5MUFdCUHRNZ1Z3RXZVYUdJMnlkYzdFWXZNT2tYS2xSUGFITVAwVHVoUEJSd3VDOHNUcFppRENLLWpqOHFOV1ptTUo4ZEJKdFZUZ1l3dDA4U3NEeEQ5eEU0MjBNNEFXMDRicWlRNExqbk5tZE9NY2pxWXUyWTRBNUFjeFdVMngwbkcwYXpmNnFwQk1UWFV0WWZFa25N?oc=5"
+    "Leeds predicted lineup vs. Ipswich: Gudmundsson, Bogle decisions, James blow",
+    "Sports Mole",
+    "2026-12-03T22:13",
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR2xiUGV6MjJnSnZnTE5ZSVBhLVhDaGJLR3lIRW5DWmVJNGVhNzFDREJSazJ6ZkZudnhDQlp6MF9qVjl3dUptdmVZYTloSXIwNGwxM3VMaVRBMk9FWHZ6V1YtVHRILVNqd19oZ2swd3A5TVlkSGRaWmZCLUlodGktTGRpOFM3SW1WM2s4b3h2Y0RVU1BaREsyM20yaEUyMmZXNVVkQXFMNXhjd1BqU3IwbHgwN2tRNXlsRm54T3Y4bzF1VzM1Mi1HTG1TNkp6QTg5NWhMNGVYVFR5VnhPWGxGdDFwbw?oc=5"
    ],
    [
-    "Daniel Farke delivers immediate Gabriel Gudmundsson injury update ahead of Leeds vs Ipswich",
-    "MOT Leeds News",
-    "2026-12-03T17:05",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOE1MR1JBdVJrTUlUWlBhSmdIUTZUQkdSelhjdEFRY3VHc3hLZVlsSEFqVjh3YWU2aUk4THVrOG10TThXNENOMUN4SDhXVlNCY1pUQ3NfdTNaWVNBV1dqRkZycndDNldxbEdlcEJrUVl3R0dIRGtkaVhYSHdBTWt4NDRuR2Z3cWJhblo3OGNRWTM4dWxJbkxZaFJCSWpKRENTYmtqZEtXVDgybmkyZ042NFlaemh2MmVrblRyMWY2MjMzMzg?oc=5"
+    "Preview: Leeds United vs Ipswich Town - prediction, team news, lineups",
+    "Sports Mole",
+    "2026-12-03T22:09",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSl82LTlIdGxvZnZQSEg4X1NQN183WFJvMVFTUVVuV2ZaWHg0alZVX00xNlR5OFh4eWwtdS1MVHIwMF9VTTFGdktUNjgyTVdmdHZ4WEM4WGlhckx0X3ZZUUtjQ3NqbW1mZzYxcFNKSVNTOEp4Wml5U20wSEFFVG8tdlY5OTVaZ2wwU3MzTEhLSzl3NjdZTHluSHBFMjFvQ0RjNTllSWpKUlRVTHJMVWZTV3RiR0ZIcnM?oc=5"
    ]
   ],
   "Leeds": [
    [
-    "19th: Uplifting scenes elsewhere lighten the mood after Leeds United’s defeat – View",
+    "Daniel Farke all but confirms brutal 2027 exit for Leeds United attacker – “It doesn’t work”",
     "LeedsAllOver",
-    "2026-12-03T19:01",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR2hsTFNQbVBYSmJUVzBOanQ4aDVCaUJxS05tbTZzVHhtTTB6bGJhZHV4ZHZ3aEZZNGgzeUxMVzBRcVpHOU9VS3ZsWDNyLTVfRmlEM1A5ZGpNenVWMHVPY0ZHS0pOOWdnaHAxNmlMd2ZqSklnUzRaYjlLT01oM2g4QVlyNFBqWjRyTFNRMkR1SE1HeVlMamtXbg?oc=5"
+    "2026-12-04T10:09",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOTBvcktpd3FaVHFwa1Z4bFJVZ2FYSEl4MFFaTVd6ZGZmeHctdG9YMDRMX0NEME5naG1TQUdjUExaSHhwbzFmQWQ1UGNPNkctNXFJRGJGVGp5ZzhVT3pQREM2eDVfeGVXMG1kQnFBQ0UxV1hxRzFJR1BZUWkxbnp1U2psOWl5M3FaVGdJQ3hWWGw3ME54OC1Z?oc=5"
    ],
    [
-    "Farke on Gudmundsson's fitness, James' new injury and facing Ipswich",
-    "Yahoo Sports",
-    "2026-12-03T18:17",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1BrS0FHellhWFdGcHA1aUtLNFVBQldGWWdIUmlFOEc3S0x6NTlEWXZzcS1vN24wN3kwa041c1NmR0F2TjJTX3JDOFBJRk16WDBiQXdMZUhwMnVqSXQzVFRHekttSHFJLVlqS3FpQlZEWXVEbUU2NFRmNkU3ZG1jeEZ1SVEzTV9WTlNOclgwX0hCWmQ4Y203X0dTSQ?oc=5"
+    "Leeds United vs Ipswich Town Lineups and Team News: Bogle Back, Dan James Out",
+    "The False 9",
+    "2026-12-04T09:49",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNXzRJQ2dYVE1nbWRSTmpVSkdpUzhPOVdnTW5Xb3k4ZkcwZVJaZkZsUU4yaXRicUE2a0tNTGJEdjNlcS1oZ0syWF9LQ01IdHFRN0g2RV9jUGFRQ19DUVF2UXFhUTk0dGtZT2FkZjZtYTJzRU5ueXdKc2hBU1R4by1BU0NhNnlaTXFZRzFkQmZSZ2x6bFU?oc=5"
    ],
    [
-    "Farke replies to Bamford's comments about 'toxic' Leeds exit",
-    "Leeds United News",
-    "2026-12-03T18:05",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdzBPRnFwMTBaUWRNLUl6OFlsZ0JuTEZlQ3FSUWM3YU1HekpSMFEwVnZub09ZUHU3dGc1b2lUOUpWcXRiOGpyUGpfc1lzdjI5X0hNZFUzR2pjdmNHRV9NMEVEV3FrYmhXUWVGV0NVX0R4WWwtMklIeVUtVVVhbGN0SE1nMlVzOVJPUGJoQ2RVRkFwQnRxOXA0eWZzcDBxUEN2SlJOVDVSRXh3REk3T1F5TFdjTWpzRUVWOWlWSEhURWlReUI1?oc=5"
+    "Leeds United News Today: Man City Defeat, James Hamstring and Gudmundsson Doubt (4 December)",
+    "The False 9",
+    "2026-12-04T06:58",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xMG1ENTVfdnBtWWRYUUdDTWVvcVlNclZmUnVzSDBCb3I3SUNsTk1zR3FyaGdsUEFLM3hfRFNVNThBVlVkUDVldkUxWEM4TmZ3V0R4TGlVTGdzNUZqVExINnNvZ250bGlDSWs4d3B6SVVZaUF6SVE?oc=5"
    ],
    [
-    "Leeds United boss on Bamford comments - plus an injury blow",
-    "Yorkshire Post",
-    "2026-12-03T17:59",
-    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeUxta1lBZ0I3djg1QUx1eThtdjB5RllsQmtnR1hpdXU0UGZjZ3poUUdYa2FKcDV2QU41MUc1c0tvQ1lkXzFJWXM3SVpsbXpiNDY5NGxaVmFNYkY5THNmOWhJX1ZCMWtKOWVoTHpMN1JoSzRrd0V6dlJnZFVuQ05GZWd1OHUxa2d0Q05DU2RQZjZrS1pUT2FVVmZkMTFXT1J1ZUJtQWltN3gyWUV5cG9DZ3NaQ0N0VXRqaFFldzBObnRTZVctbDU2U0pDQjExcV9nby1MNkxiZGpkdEVleXRF?oc=5"
+    "Manchester United vs Coventry City Lineups and Team News: Maguire Back, Cunha In",
+    "The False 9",
+    "2026-12-04T05:47",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZzBvcFZLcTJxU2NHZlhpRkc3aFpuZGJHQ05vazMxdzdkVUtVcmdRMEJVRU10eEk1dGJaMjVyT01yckhaMUZWWUNSTW05dW1DcDVicVFyVlFKLTJUaHhEeGxsdTdFejFpNjR5MURpalAtQXNsZFE2T0tmWUZORjRBaGJyWklQQjQyVzZqbHVOSEU0UTlRWElz?oc=5"
    ],
    [
-    "Daniel Farke confirms Leeds United ace suffers yet another injury setback",
-    "LeedsAllOver",
-    "2026-12-03T17:45",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNE4wZDBaSVFjcFlCTzNWYWduX3U0U2xPTDczMXBoU0xTVkw5ZWdrbVJRUEtjWV8tZHNKMUhqVEdJSjMwVkszZHVlSFFTa0FNV3BVTTM0Ulpfai1TREhMS05EUFZXa0RJcVQ0aGdhMnYyUU0tcTJEQUQtX0Y2d1U2bE9RaU05M2k3RG1zRVdUNWV1Y1BrU0NvMnFydzloWVBkRnRYR3l3?oc=5"
+    "Enzo Maresca Press Conference: Matheus Nunes And Elliot Anderson Fitness Updates Ahead of Brentford Trip",
+    "cityxtra.co.uk",
+    "2026-12-04T02:36",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUDloWnc2dzJfeXRxbi13NTlTdVVrUndaSmJxRWR4WjRIVk5XODFmZUc0eWQ4WERaM25WOGFOM3ptSEV5VTdZa0YyRzR3SWVUUkZmTk85OGUzNUlPcXQ2UnFLT1FTMjMzYi1nVU02eGVCdHpjZ1ZISEVTcXpSd2FIdmdaMnVwcHUzcV9HbkhDWXFBUFNMOS0tcmdXT2dxMHVjZHBkZ3RiRnBjTnBycjAxbXZDYVB4MGJhSFExNTh3bHB4OGlMVDZSU0Iwaw?oc=5"
    ],
    [
-    "'I feel for him' - Farke reveals fresh injury blow and Leeds face Gudmundsson wait",
-    "Leeds United | Official Website",
-    "2026-12-03T17:30",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWno3LTZxbXVFbmowTnFEdDQ0MDhvYVdORG9FN1R5NTVQbXRGbjNxWDl6anJtdnZEemVfT0JIMWR6SHZfSG04WExrdUlVa3RmZzZkbDZ1b0VLY1J6d1M4Y0dnMXROZXNLaVpwR0pzZlZvUUx4Y1Q5LVlzb29IZllZT0dUSDB3SnJVdjJka3oyVHFnWGhmRENCZkdHakd3am5Ec1lhRlBLX0h2TEFMSDNON25remc?oc=5"
+    "Key Leeds vs Ipswich team news updates",
+    "The Leeds Press",
+    "2026-12-03T23:02",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUXJCNnF2Z3ktNWpWbTJ5bGMtZGx0b0NSNkVKYWhfTFV4QVhNWndHc21McmV6UHhMT3lka0hoWnVRRWJnSDBfOXNUVUthLUtEZllWWHNaM1kzVkl6MXdBeXpXYnRLRjZwSVRNSWtrU18tTGJXM3V5NGZiVmlEbGZVTA?oc=5"
    ]
   ],
   "Liverpool": [
    [
-    "Liverpool XI vs Chelsea: Confirmed team news and predicted lineup",
-    "London Evening Standard",
-    "2026-12-03T18:44",
-    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdVJpY2tuWjN3U2RFWlN2cEUxc0xIRTdvSEd5eVhCUFZZUkRCemI5TUpnSWV3aTZuRVlBTGlzaF9wUEFvZU5id0o1X3ZnbzMwRFpMMzlsRVdyaVd5NkhubGJTdjd0TzJraHgtMzJEOU83a1RMb1c0cUFSbS1OZVh4MWhTUjBEYlROV3czbHRuejU4M1JGYVJuWHRUZlRGQl8tVXZyU2FRS1JEUzFhZDFyMWc2QmsyRWw4UEM5OWJpTTRGY2lNcXoyTndoOWwtQ2stWkI1Tmh0UEFZc0NwTGJDbHN3aHl2WEpZ?oc=5"
+    "Chelsea v Liverpool: How to watch, TV and team news",
+    "Read Chelsea",
+    "2026-12-04T10:36",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMVBKLXVBM0kxb0pzUDdEUFVCeUVwcmZaZ0VqcmtOSVNpSEN3ZnY0eFJvWHJUZE5JdnJXN24wRTZzS3dwdFczLXE1dzAzMXlKRnY2S3RXQ0ZzcmxocVBwOElaRDVhQnBUOFdaemdNbTBFd2U2dmtYSlBXYXg5YmtNUkxrRnVSc0k?oc=5"
    ],
    [
-    "Chelsea vs Liverpool predictions: 5-1 Bet Builder tip, team news and odds",
-    "Racing Post",
-    "2026-12-03T18:00",
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTDFFTWpublAwaEw0U0hoTVdzM0Z3SlRWZjRPZXROOFN2Rk4zQnlxMkd1bHFPcnFfWWotVHotd3hJcERCd01Ga1lDWDBRWnF2d3FyV0EtV2FmNGpLRk5HUlB6VnJubEw0RWVCUHhZSWVIVDRQWi1VWktmS2xuM1ctNlZ3MEN1U0pMYXpPR0V2LTliVWtZdGtZY2x2NWE2TXlHRlhOSW9nU3J5bkRueV9LTVlOV2JyVEhyaWhhWnVtS1k2VE4yTzJydVpvMnR3TXhwZmF0dW11UUxQLWNDWk1ZV1ZB?oc=5"
+    "Liverpool Talking Points: Title Race and Chelsea Away",
+    "Dave.Sport",
+    "2026-12-04T08:33",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNHhORUp0SHFpd2toM1NFYXZYU3NWRXhJMWh4Wm0ydUhBcklmQnJLUEgtOXg1VjhGblk0bHlxZ1NrX2gtSkpLX3B5NE5kdDdleW1zRzczNGIzb2tLM2xFRDRrSmN2eG5PUVNJb24teTBQVnhBQUJNNFB3bjMzLUwwNVFudkRwcTVs?oc=5"
+   ],
+   [
+    "Chelsea vs Liverpool injury news as 7 ruled out and 3 doubts",
+    "The Pride of London",
+    "2026-12-04T07:45",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE41QzNERXl2OTVQenNubGFEa0REODVma2RvNWxXcEJqME5ZWXFINFFuQVdTM244WHlsbDVydjdxQUpkRDlPaF9pMUVIUXlLUWJ5REVzc1N1MC1BVnZpUnROY09ILUIxck1VSmgzQ2tjR1B2LVVCYlhTS21uSXFLZw?oc=5"
    ],
    [
     "Chelsea XI vs Liverpool: Confirmed team news and predicted lineup",
     "London Evening Standard",
-    "2026-12-03T17:05",
+    "2026-12-04T01:44",
     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcVdvRnd3anhkSkRCZzd1ellGZ1Z5WlQzZTNNQTRhejl2SS1aYlZ2aHYxck82OUptZHRFMGhLdG5xa2ZaMTNSX2Y4ZWwzU0xqVjBYYUlqRXZRNk5DdDhHUVZoOWF2MllCSHRZZmdYMnh1TTBXTl9RdmREQy05akk1Y0hyaVVEVTJ1RjZzdEZlN2ZZTWpzLUdFbWxTMWppdUFvbEd4RGZpTmtkbFFLR1ptTXlrOTlYZDVLZUI5OUlFV3pVNTl0UElHQ2lfdUxuNGh2R3c4TF9ENm9RTk1oSF9rQ2dxMFlmaWti?oc=5"
    ],
    [
-    "Virgil van Dijk makes fresh claim on Liverpool future immediately after Sunderland win",
-    "Read Liverpool",
-    "2026-12-03T14:54",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdndIUjJrQ1ViU3hlLWM4ZlV0NFlWRjZ3dGlZOFVCdnl2S1RhV2p4Q25RV3FHUGN0MFhmbUpxdkowb3BzeDdndnBJVmJvTDJKTkw2YWRJMzlQQkM5RlNCckpDMlFBRmdKd1VpbFBuZkZTVGNQNHFBTFZGTmdyUmZFWk9oQnV6bWsxM2VkZTFObDNFMEVuSDEzNTlNcng4dUpaTFlrXzFTYWV2LWtzWmx6RnZ4YkY1YWotQmJpbw?oc=5"
+    "Chelsea vs Liverpool Premier League 2026 Full Match Preview",
+    "Tapmad",
+    "2026-12-04T01:26",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS005LUM5Q2JXQ3dXOVlKUFdLVzZiTG9GTzVZVHJ4QVR2OWo0cWFVdUc1QUFhMjRJbGpwZGI3dFRpblM0UXB2MEU1RmR2Ul81WW1kbGxVRDZ5T1JvMzNDUEN0amk4SGlqajgxbWlBSXlOVmV3TDk3MjAxeFgzVzA2MFZkbDVXYWhaR09VQlo1OA?oc=5"
    ],
    [
-    "Chelsea vs Liverpool: latest fitness hopes for 5 December",
-    "Dave.Sport",
-    "2026-12-03T14:02",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wX1lwNGpUYTBXTGdqR1BhWnJYN1dMZE41a1oweENLVFhNQUVSU0E3dzRKZ2NheFpSLVNfVHlsUU11ZFIxV0xiTjFfNVl0R1U0TDNTQTR2aG01M1FkSE9nOTBObzA?oc=5"
-   ],
-   [
-    "Chelsea vs. Liverpool: TV channel, kick-off time (Sat Dec 05)",
-    "ESPN",
-    "2026-12-03T13:56",
-    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbHZEbFJLbm1NWjUya3RFRVBJZEx5ZWxsSlJTeVhIdmdFSmROWHBnb0ZCNXhVSGI5SVhzd2NPTUluT3gycEFUc2JoRnlSY1UxdF9oS0hid1hDVEwzVVR2dnFyZkZSVkxTaGFxaHI4blRTemI1MVFQRXRSSU9hbElDQzZib1JTdnJPT3hyTFRCYUREZUhaYUVLMDdRSHU3TFltQlJlV1F3MTBGZjNKeVcxQUQ3NE53M2NfMlc1SFM4RHB0ZUdoS3ljWG12cV9nZUxuZWd4N2VQVmU5NUIxdXBaSzcwSFJ4U2tV?oc=5"
+    "Liverpool XI vs Chelsea: Confirmed team news and predicted lineup",
+    "London Evening Standard",
+    "2026-12-04T00:56",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdVJpY2tuWjN3U2RFWlN2cEUxc0xIRTdvSEd5eVhCUFZZUkRCemI5TUpnSWV3aTZuRVlBTGlzaF9wUEFvZU5id0o1X3ZnbzMwRFpMMzlsRVdyaVd5NkhubGJTdjd0TzJraHgtMzJEOU83a1RMb1c0cUFSbS1OZVh4MWhTUjBEYlROV3czbHRuejU4M1JGYVJuWHRUZlRGQl8tVXZyU2FRS1JEUzFhZDFyMWc2QmsyRWw4UEM5OWJpTTRGY2lNcXoyTndoOWwtQ2stWkI1Tmh0UEFZc0NwTGJDbHN3aHl2WEpZ?oc=5"
    ]
   ],
   "Man City": [
    [
-    "Erling Haaland’s future at Manchester City in doubt amid possible relegation",
-    "https://latination.com/",
-    "2026-12-03T18:13",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ0pTUEtzaDZuRWpfR2wtTy1HblllWmFIYnp3WkhEcmpvYlI3Z3B6SHEtZm5sdlFyOWdhVXBlclNRZnRLTTF6ZTZfcDdFN2JqMjFhalR2SXVWS1pnajlDaTZla2o2NlFqSHhQaXZTTnJWUFRJYVFCaUZHQ2xuMkdMWFl0QlREM1kteTk1NkRPdTRSTk5Hd2Y3SlFUZnJuamxsQlBmUXo3SQ?oc=5"
+    "Brentford vs Man City Lineups: Thiago Back, Anderson Doubt",
+    "The False 9",
+    "2026-12-04T08:50",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNVBUQzNERjdwLS1zZmNUNVFzcWUweGliV0hTb3BYTmJrdjlfM0pQTmdVbGxhd2xMbWd5MDRDRzJrUE5BMGl3MU1YVGQ4RXI1UFF6V05hN25VMndKaFZYQ1NuUlJHSFR5VTZTTERFRWpSeFlqN1IzUHAtZUF2SjZLLWVVNzVFVm5YbDRYVlkweW1XdVUwME13bjVB?oc=5"
    ],
    [
-    "Lamine Yamal ruled out until January as Barcelona face Manchester City without star winger",
-    "HESPRESS English - Morocco News",
-    "2026-12-03T18:03",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcWJocUhGYTRvREVCVUpYbVRaX0daQ1U5XzhxMTZqMzBtTEJUUWVpVmpJN3hEcHpGR09SaE1QeDNlRzZKV2pxZEtOX3pNZVlyWWpkS0pyeWZraWxrN2hvekV0Qld3T0o3NlFQRF92bk5jci1YM1V1TXVCY3JQdy1uZFZjaGR0OVhUNktvOXppcEVHYlF6MW9weFdnQUZ2TDhNdUpBay1KWW5FOHBsYmt2ZW1tU21jREowa2lrY1p0TVNwME8x?oc=5"
+    "Burnley News Today: Sam O’Leary CEO, Broja Out and Preston Team News (4 December)",
+    "The False 9",
+    "2026-12-04T08:27",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DY3Zfd01vNXN1RlFNLU1kakRWZlhKQlBleUphNVJITmdBRGItam1jY2l6b0hrOHZSQWkxdGVxaUNXcVB5dTBEajhRbXJ3NjAwSVlybENveFpYbjZvVnAyaHk5VTVhc2tGUmFLa2JGbzVnMktvbENscg?oc=5"
    ],
    [
-    "Leeds forward suffers injury blow ahead of Ipswich but Gudmundsson could return",
-    "Hayters",
-    "2026-12-03T17:44",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZDRnX010bHJfc25lWFpFbGhYbEFodnlvNEltcUNGNkRsbUZzbk93cEpYWmFvOWZ4NTFkUDIwZUNSazV6dnRONHJMeTBoeUJLRWxuTHl3LTFmWTNFcHU4TjF1U0RRNVFTakxGbkV6aXFJei1rZjRKRHpSNGU0NUdYbmlYOTNETlhEMi1aWFBYNlF3VXFIbHJqRU9RUmtpd0pGc0HSAacBQVVfeXFMUC1id0NfLWJ6X2JNczNINlplMjZSbHBuZ3VMVjJJbTFQNHZPb1EzSlZ5RjdRc0U4RXROWjNuOHdsVkZHWEVoV2QxM1B0N1RFYTNQbE54aS1DblU0N01XR2doVzA4NG1oeDNEZDVyQktIaUg2dFdwWEo3bHJFWEtrMEREcXpDODh2S0cxMTJ4cFRtWkVvNHlMbFRLLVVoNmtSeTBVZVl0M1E?oc=5"
+    "Coventry City News Today: Yirenkyi, Wright and Rudoni Chances (4 December)",
+    "The False 9",
+    "2026-12-04T07:56",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hWmlndmlVa3pSMFgzVENSdW4zMzd3NzBPRzc2aS0tY3M1N0JreFd0czlTdmtGTU9OdFhYOXNNZE5taW11cGpDOTFKTFJaV1VZbnN5NzFWRlYyTmhxU0xaUEFFUHFZOWVNa1Q4dXR5Z1hxeFBhZEs5cDVB?oc=5"
    ],
    [
-    "Preview: Brentford vs Manchester City - prediction, team news, lineups",
-    "Sports Mole",
-    "2026-12-03T17:30",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUlRKZFlIVGpXREo2T18zR0ZiMk13Z3hVYTlZbk5JTm56YVo0SG5uS2I1Ri1CTXg2R1dzM2RmdnVEeGs0MTFsTXZsTnlkQ040bHIxVXBFelFVSUtYbk1GdHVrU0NOWmFpMEtjei1yYWRXSTZub05VV0ViUUpGQ3hUdGlDRVRJRXd1ZklnOWZqX0NHVGswRXlhVGtDLW05cUJ4eGtBQ2VhTnRsQXFrbWFnMzdHbXFzVmlQREE?oc=5"
+    "Lamine Yamal ruled out for 2026 with injury, Barcelona winger to miss crucial UCL tie vs Manchester City",
+    "India TV News",
+    "2026-12-04T07:51",
+    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUTBlSHNVLWx0MmFpOUpCX0FaS3NCRHZYaERjUHJDWHZPUlh6N2d1ZEVFVHM2eEJEN09ZNnlDZHZjcHExcWYzMDViVWU5NnV0WmFucnA4TnlkZHNSYV9kZURqdWlRM2xzcmtCWk5fQ1V1aTRzc05IVkYtb25vLTlMTlpoTFFGeUNxRXI0VjFNTVRQODEwRG5mY2FFMl9CbUl1YTA3VGF2VzVMMi1FRjh6X2lHWmFjb1Z0ZkMxd3FHWEdHbTJWQUQ3a0ZNSVdEZGNQU1ZqYms4dHpicHRzM2RaTmdVNzdWN3JRbTBZVmIyUDczcWhNeWs0R9IB_gFBVV95cUxNUXItVW5fX3VDaDAwYklUSmpfZndCaHB5cVY4cjF4blp1OVU3eEdmLXNUMkFvVkFtSXVUb3lqOFozQ3VfZF8zcnphYzM1b3ZNZ2J1YWNsS2JkYXY1S3BTTHBtdmhmRXk0YUpmbUtrQnhGWlNrNGc5Zjd5ei1WRmVwRHhiaERTLXhSRndNbjNMT2phZ1JoaFZzOVJTcC1ncTRvTkdXdzc"
    ],
    [
-    "PREVIEW | Manchester United vs Coventry City: team news, lineups, predictions (Premier League 05/12)",
-    "Yahoo Sports",
-    "2026-12-03T16:54",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXg1b3JZUEtfenlfdWI3VlJMdXZFMTc1M25NM2o1dWhYeDhvczlVNXRMWlVlXzdoZmpoamMzd1ZCeVc4eEM2YkRuZFZaV2ZFRXBPSHRKNDNpcjh6SUNKNkZWMHZMb0JTWnpCSjQ0X0F1OGJFMnNtbDFMMXNqaEp6dWIyZjJRM0VEcWRZWU42dUFkdU85a1l6Vw?oc=5"
+    "Man City vs. Brentford tracker: Injury updates, prediction, storylines, and more",
+    "LiveScore",
+    "2026-12-04T07:48",
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdW96YVJJZjRqZjB6T3NuYkwwbGdhOC1nVkdMVnpLTkswMUE1LUM5MHJEbDFYQVdSRVFVdkFHTmpEZHdJa25qU0NoS1pUVHllVy1Hc0QxSWZRdkJ2b2U3RUxuWWpydWo4blRVVm5lblJmV2xwNnZXQUhWbkdXZWI4NHhHc2JIVFN4cHl0T1ZXVnNPX21LSmFzX3R6WVFJUERWUkNVbWRPU1poWU1vTXZTR3VCWkUwcC0zTTNJNVh2Q2V4dU5jMklMVzU5cF8wdHVueVgtb2RpQUN6aFVCa1Nfb29SQlE?oc=5"
    ],
    [
-    "Man City XI vs Brentford: Predicted lineup, confirmed team news, injury latest for Premier League",
-    "Yahoo Sports",
-    "2026-12-03T16:37",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UOWNyZHh6Tzg4MFFVbktJTy05UlJxaFlVZFZmOXdYY0wxOE85bkNoY2dXbTVxY1NNLXY1aUJ0LUFtTTNVbjByb24zZW5UdUtCN0U3ODU0Q09XZ3p0QnlkWTFZUmRHemE5QWFYQjBHY04zLWlJNmhJUEJ0Y0FXUQ?oc=5"
+    "Leeds United News Today: Man City Defeat, James Hamstring and Gudmundsson Doubt (4 December)",
+    "The False 9",
+    "2026-12-04T06:58",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xMG1ENTVfdnBtWWRYUUdDTWVvcVlNclZmUnVzSDBCb3I3SUNsTk1zR3FyaGdsUEFLM3hfRFNVNThBVlVkUDVldkUxWEM4TmZ3V0R4TGlVTGdzNUZqVExINnNvZ250bGlDSWs4d3B6SVVZaUF6SVE?oc=5"
    ]
   ],
   "Man United": [
    [
-    "Man United Team News vs Coventry City: Mazraoui, Maguire",
-    "The Sports Bank",
-    "2026-12-03T17:58",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXeThBelI1Mi00d2QzU3VLNEVjV2pocE1LWTE4Y29ESmkwcEtmSERHYVlVV0tjMzcwQXlfeHVESmxCUWxaUENxSWxXc1hHbEFyUjFBeW1RMUlEU1VPelhiVGV5cVZZb2toZ1lkc0hKZlFkQW5BNDE3YlhQd0RWM0U?oc=5"
+    "12 players set to miss Manchester United vs Coventry City fixture",
+    "centredevils.co.uk",
+    "2026-12-04T10:36",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdWtaSVNSLVd6bE1FM2V1LU83bmFlYktFSjIwT3QzSHJQdnl3eWxSU1NrMkFFQU5KMWtURFRSSmxWTjVGdmlIVVoxQXBJWE5nNWI1RjlIaC1TNFROaVU4MlI0R0FYaWJKTWtIZWZOeEpjNlpGTUdoeXNKYkw2NlhqbTcxZm0yZWlpazlqZWtkNmxOd25KZi00Q0tfZTROOTQ?oc=5"
    ],
    [
-    "PREVIEW | Manchester United vs Coventry City: team news, lineups, predictions (Premier League 05/12)",
-    "Yahoo Sports",
-    "2026-12-03T16:54",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXg1b3JZUEtfenlfdWI3VlJMdXZFMTc1M25NM2o1dWhYeDhvczlVNXRMWlVlXzdoZmpoamMzd1ZCeVc4eEM2YkRuZFZaV2ZFRXBPSHRKNDNpcjh6SUNKNkZWMHZMb0JTWnpCSjQ0X0F1OGJFMnNtbDFMMXNqaEp6dWIyZjJRM0VEcWRZWU42dUFkdU85a1l6Vw?oc=5"
+    "Brentford vs Man City Lineups: Thiago Back, Anderson Doubt",
+    "The False 9",
+    "2026-12-04T08:50",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNVBUQzNERjdwLS1zZmNUNVFzcWUweGliV0hTb3BYTmJrdjlfM0pQTmdVbGxhd2xMbWd5MDRDRzJrUE5BMGl3MU1YVGQ4RXI1UFF6V05hN25VMndKaFZYQ1NuUlJHSFR5VTZTTERFRWpSeFlqN1IzUHAtZUF2SjZLLWVVNzVFVm5YbDRYVlkweW1XdVUwME13bjVB?oc=5"
    ],
    [
-    "Man Utd XI vs Coventry: Confirmed team news and predicted lineup",
-    "London Evening Standard",
-    "2026-12-03T16:19",
-    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVEdJcGRDVlBwWE1veTNNRHRXaVlISFYzVDdvTGR1RGRBQTREQTVRY1phUTdVWkJnT3MteFV5U3NacjFrR09GOVZPcU5rZ05xX0dSQUh4bkRpVVQ3dlR0TFZ0eXJRRjNaaFZuS19iWGdIUlM0QlNBVnZBX2RyaXd1aTZHSkNpS1JMdV84TmNQdXZmOFo1S0xsN0Nxbmg4bUtMT29PNUhwbF9LcFFhWEE1dDZUOGVQM1V0ZWVmbHYwWHVFUFZMNVN0V0pfMEpFMk51RGtFUUkydzlpcWFFVXBUNDkwdw?oc=5"
+    "Manchester United vs Coventry City Lineups and Team News: Maguire Back, Cunha In",
+    "The False 9",
+    "2026-12-04T05:47",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZzBvcFZLcTJxU2NHZlhpRkc3aFpuZGJHQ05vazMxdzdkVUtVcmdRMEJVRU10eEk1dGJaMjVyT01yckhaMUZWWUNSTW05dW1DcDVicVFyVlFKLTJUaHhEeGxsdTdFejFpNjR5MURpalAtQXNsZFE2T0tmWUZORjRBaGJyWklQQjQyVzZqbHVOSEU0UTlRWElz?oc=5"
    ],
    [
-    "Preview: Manchester United vs Coventry City - prediction, team news, lineups",
-    "Sports Mole",
-    "2026-12-03T16:00",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxORXVCWE5MY1Z3MVZsNTd2NDdhV1dMM0JKWkE3ZU54TTJ6b0ZNcVBEODFuRDRkRTczdWZ0aE5WT0M2ZUctRVZ4UTZ4NlZUN28wT1hXbDhVVEZhOEVqNEtjTXRMVUFKRWVRamdmdGszS1JEZW5PNXlrUlZmY2RZeFBMVkVOQmdHM2RjV3FtbVZKZlVfdGlNQ1pDa0FuQVVON2tKTERoaHdVdENrclNlS0FwakRYUG9Id0NTWm42cUZLSXgtdzVBVXNRSXVJYTU?oc=5"
+    "Shaw and Maguire fitness update after weekend win",
+    "Manchester United",
+    "2026-12-03T22:16",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQUQ5bGZ3Sl9YTl95WUdiVDB1cDU3STh1SDkwY1gwRzRSV3pkc0FPaDdnWEJCQko1S1kxdmlmV1pLYmpnWmotZ3QzQ0xfU09QV29GSE9fVVI3UTRYdjM3OGNvMDA2Y0VqNDY3cWh4bjl5UEszUDZhLVJpZ3JDcktTWUNPb25LZldyOGxBdkJKVkZCc3o0Q3l2TkJqRkJCT0VycjFMN1l2ZFo?oc=5"
    ],
    [
-    "Brentford vs Manchester City Preview, prediction, injury news & lineups | Premier League 2026-27",
-    "Khel Now",
-    "2026-12-03T15:10",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDhwcWxYbTVqUHBxRnFveGdFX0FXVmUxOVhESldfNFp1YXVHbTk3Nk9oXzRsU3Jfbno1OG9BZjJrY2UwSklVb3UzdFgzN1RhRXVacUlXbmZraFhwVHFRTHdhUGNRUFhHT2NPY3JlYy1XQVZydkZ5ajR2LVJLbGtSSDl3TnZNRlhaaFg0QkRpTDY?oc=5"
+    "Man Utd vs Coventry: Injury News & Updates",
+    "Dave.Sport",
+    "2026-12-03T21:34",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zdHV1dHNfLTFPUURSR0R1X1drMWdwekt6S1FrcUNGelIyNlNxdTBjVnMtcmN2V0diZ2hReVhhWWhmbzBLNTI0dktoNXJ0MkEzd1BWcERzRVNVRUVzNW5XX1JlNzB6bzA?oc=5"
    ],
    [
-    "Manchester United vs Coventry City Preview, prediction, injury news & lineups | Premier League 2026-27",
-    "Khel Now",
-    "2026-12-03T13:23",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQlFFcGRhdUhaMC1xMEs4R0d6cDZ6M2Y1TlRkd09zLXhZYUV6SktHOHNCMGszSjZuN0UzUndRZzlwNHZUWU5MWGhKMGFYT2wtVXdTdWE5elIwSnM1cDI1RmV5RFZ6RkVaM0ZKRnd5dUVZRW1TRjNERmdTRnVobmhtTmFBeldLbHRmTHZ3TWoyNFRFazhUVGp0Yw?oc=5"
+    "Manchester United vs Coventry City prediction: team news, lineups, expert analysis",
+    "RatingBet",
+    "2026-12-03T21:30",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYXRsT0ZJeEpHSGx0MkJpWC1DVEdRYzN2VUZ6UjBUWlZyQUYzU0NZNHJiSWFfQUVIcnkyOGRkZ2JyVEZIVVlnRXMyemp3b0VWbldwc3VXbnozSTk2bjI2dkYtRy00dnozZERldUFBMkZLLVhzLWhiVmpzR3FmdE1OY1Z1Y0txUVdDR0N1ak9neHlnb2FPWGJnaFNtRnRUXy1MZWpKdGNDZWxfSnFDVzBPQ0hUVGw?oc=5"
    ]
   ],
   "Newcastle": [
    [
-    "Sunderland boss admits Brian Brobbey and Granit Xhaka injury news for Newcastle - 'Not expecting'",
-    "Chronicle Live",
-    "2026-12-03T14:22",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHFpZ01lSjAwb0oxVW4wcnBTWkJmVEROaVRMZWU1bmVKMWFHRmFEU2ZJOTN4SVpMV1JRNUpObl9HeWRYWjg3bkJ0ZTBlanZRTERCTTBGcGFWSmFmR0J6eHZBWXNlc1c3RlBMSFlTU3didUJ1ZlpoSWl5ZnU0QTRQaDBwTUs3bFVYTWNfanhtclFxdWtjNTJXeS1HY0JKZ2pQejBscW5QbjRvQQ?oc=5"
+    "Sources: Matias Fernandez-Pardo set for extended spell on Newcastle sidelines",
+    "Football Insider",
+    "2026-12-04T10:23",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaVBxbUFSdGhHRzRuQlFkNzJySXFBZDduRGVkZTdaNXVVOGNRcFJtR0Fpdjg2aVdKWWJqRmNaZWlwaFU3LWZ4NkphTVgwOTZzSGltMFJDVElZdnA4R09CN1hCSTN1bDlJWURwT0tRUV9kM3pzUWN3WmEwMHNQZU5ITU5ySEZ0UHZaa0VKbldsdG5wZ1pnUjVHbWY0VG9ESkJaN3hoRlNVMmlya1lidUxGYkRLQS1pajZSOHFNa3hXc1RtR1hPNjFR?oc=5"
    ],
    [
-    "Sunderland release huge Brian Brobbey injury update before Newcastle United derby",
+    "Sunderland injury news: Mukiele, Xhaka & Brobbey return dates before Newcastle United",
+    "Sunderland Echo",
+    "2026-12-04T09:00",
+    "https://news.google.com/rss/articles/CBMirgJBVV95cUxPSUNyTmlmZXdGYVRlTFp0S0pWT3U5dW1sLVVMbU9fYWFrQXk5QTF1cTY1STRJNmVyU1VpdkJHdDJoMl94SUJmQVJrLV9zVWpUYlRlN0RjWk5JZXluUHNpcDRzQXR4MkhGeHczbnkyV3NjekJUUktsVWRkUldKVU1obVdYZnRqX2x6WEEzazVTazBsYXhTd2FnNmtwRDdocE5RZzQ4UkVWQXJPRDhVd3ZoQklfeU9OLXdBU182YkJzbTZoX045bVB4RlAtRlhMN0VyZmdlVjA1TWxqYi1FSTNtMkRHbmYtVHRuUXRXSlFEcUZuT2s4SmZ1MzVacXdVd1kySzBJZ0JLVlg4cVMxcUMzN3dvdnZhU1NPbTJFM0ZmOUZiQktfTVRHclVZcFF6UQ?oc=5"
+   ],
+   [
+    "Newcastle vs Sunderland Prediction, Lineups & Team News",
+    "RotoWire",
+    "2026-12-04T08:03",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTmo5ZWd6M0JDMHNEc0h0RVlUbHdaeHpnVmhfRlV1LTZ6NjFfb0h5WUh2RkczVFh3WU5MWlktZWVHUjBKb0dRTUZDc0ZBTUNSY1NhUG5OVzVvbXlxSl9WRThLYng1aXdtODJGOVBJTWZVbFRDblN6NnZ4RWVFaHBPWUc2TmV2cVVka201OHJCeHFvZlVUd1dPaUFETUNvMUJj?oc=5"
+   ],
+   [
+    "NUFC triple fitness doubt v Sunderland as striker cleared to play after ban concern",
     "Shields Gazette",
-    "2026-12-03T14:21",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNjdIa2dXN3VkZ2JHVm5ubHQwUjNpaVg0NUEtby1LS0YwMS1oV2NLd3k2SXJyTFFmUkNaT05JTWJsazhvYnVlS283RlI0SDBRODYxa0ZJNkQxTjFPZHpyZ3Qya09fdFNjSzh2Zm90YVVuWEM2QU1NQ3llTHhIY3RBLXRmbnlDUzJlQjBRdGNSNGs1WTBZd3l4bDJVaE5RZFZTV1lNdGRGRXhFSlVPeHBFbTNCQmhfZXpY?oc=5"
+    "2026-12-04T08:00",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ2V0WUZZRmZOSHFyV1BON3NkZFhZV01TN1ptWlpmQmdwVWlSWHZMUWV2dnltT2ZNYzI2S0ZMRGpfNmRQMzJha2xMbTF5anNRR3M2aGNObm1HVndWcUw2WmdxV25adnc1YU1mdTA0c0RGaDZ5czcyTkZkSkZYcy12YVZhTmU4Ym9NX0FRc3FrWXVwWktmLTFFc2RISHhfb2RoeWxIM1ZCQnFydF9VZDl0d1VKYkhrckRJY2FZ?oc=5"
    ],
    [
-    "Newcastle vs Sunderland Preview: Team News & Prediction",
-    "The Stats Zone",
-    "2026-12-03T12:12",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcTlvY0RVMFB3MTF6ZUtWQUVWR2dhS1ZFWVU1WkJDdlRZdTQ5YkxpYWtKbERlMElMa2pFaHktZThNQzhxR1lVbjk0V1NFOU1OZi0xVXU2TEsyUjlIemNhQW9PXzI2NnE1NlpzTXp0RnVtWDZOZGpqTDBOSnJ6WkFBZ1g5V0gybFVReWQyd2U0R2JLUQ?oc=5"
+    "Newcastle News Today: Barnes Double Sinks Man Utd, Hall Not For Sale, Injury News (4 December)",
+    "The False 9",
+    "2026-12-04T06:58",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE41cmtvUzduMG5jeUxKbTRVSDdDeF9PTUZUMEV2ZDlEMlVHUUxxLVhXSUpnX0p5aFdVZl9Yb2VkTjlyNjdSUHV3UEZ2dlhHX2JFS1Z6azZDaWNCUGZTWHpuRVZoZkNaWlZsMHQwY3B6VGlBZXdKTlVVV1VyQQ?oc=5"
    ],
    [
-    "Newcastle host Manchester United with Red Devils 19th and winless in ten league games",
-    "懂球帝",
-    "2026-12-03T12:08",
-    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OU3dGYWR4TlB6VUszN1Y5dlA4OVIyMFliM3BKdG1ZVTdaRTZoYkRpUXJhY19iQXNEMEFmNE43Y2xZVWJ6RWRZa0ZNQXp4MzA?oc=5"
-   ],
-   [
-    "Maguire suspended as Pochettino's Manchester United visit Newcastle amid winless run",
-    "懂球帝",
-    "2026-12-03T12:07",
-    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VekpWUVFkOGppVUwyTmc0QTRfVXVqNjlDTmNTVGMwcTZyT3p0VDdrZ2dlOHNFek1vQzRfVWI5NjFSdHI2akNzLUpVbHlOd3M?oc=5"
-   ],
-   [
-    "Pochettino still winless as 19th-placed Man Utd visit Newcastle",
-    "懂球帝",
-    "2026-12-03T12:07",
-    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YRVotUThleEtXUkdReVFOdTZuelRZRXI2VlI3cThJM3AxRzg2ZHRxbEtzLW1wT28zcFZ1ZVgzWFQ0X21oeUlFQTFZSFdUY3M?oc=5"
+    "Shaw and Maguire fitness update after weekend win",
+    "Manchester United",
+    "2026-12-03T22:16",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQUQ5bGZ3Sl9YTl95WUdiVDB1cDU3STh1SDkwY1gwRzRSV3pkc0FPaDdnWEJCQko1S1kxdmlmV1pLYmpnWmotZ3QzQ0xfU09QV29GSE9fVVI3UTRYdjM3OGNvMDA2Y0VqNDY3cWh4bjl5UEszUDZhLVJpZ3JDcktTWUNPb25LZldyOGxBdkJKVkZCc3o0Q3l2TkJqRkJCT0VycjFMN1l2ZFo?oc=5"
    ]
   ],
   "Nott'm Forest": [
    [
+    "Nottingham Forest’s January signings must all have the same key attribute",
+    "Nottingham Forest News",
+    "2026-12-04T08:30",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa1ZVX1VmWUZwQTNLR2VzRjAzZTBfWmpKZFNMUkttR09rNVY5WWRHbTJxQXdZUjRnaHRvWXpiVzc5LV9uYnVMVWpQUHJfbG44ckc5cVpkanVxa3NKMTB6VndWSnhWOFROMmZVclZlZHF2aXZZSlhVUzZWUlBJSTFNbjdlNW96TXZvTjk2Z2w5NUJ1ZnlsVkdMZ1AtRmNVN2dPTkR1c05kSEFxSFhqTGFOd0MtSXpCQ3Jx?oc=5"
+   ],
+   [
+    "Hull City News Today: McBurnie Penalty, Vaz Loan and Fitness (4 December)",
+    "The False 9",
+    "2026-12-04T07:59",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XcUkxeWoyNkVlal95TGdTelRUNzg2TWd4a2VDeTJWZjlkNndiNXpnWjZ0ZDJ1Z1BwUVgya2p0Z05fZmhfQ0twcXMtWDhMSGhMam94dGxRanFBbXptNVJfa2Q4WjJISFJjRDQ2Yk9IU0xfalVSdkZuQW9Jaw?oc=5"
+   ],
+   [
     "Nottingham Forest vs Brighton Preview: Team News & Prediction",
     "The Stats Zone",
-    "2026-12-03T18:48",
+    "2026-12-04T00:48",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNam5Bd25OLXptcGV6OTdJalU1VGx2cUtIYU12SHRuUjNmQXdIVU9DcEg3QVBxZS1sSnhOMmFCTkRiNFdwNEtUSWxzM1E3T0t2STh5RXM5ZFgyWGtaaHh0MzFPUHVWMjRISVU4M0RhNmhGemFnWTZlMjJYX0RwQjVKUExYYXpEME4yQkRtbXltRlVKajFXRlpwUmVR?oc=5"
    ],
    [
-    "PREVIEW | Nottingham Forest vs Brighton & Hove Albion: team news, lineups, predictions (Premier League 05/12)",
-    "Playmakerstats",
-    "2026-12-03T18:45",
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbTFqc2FnOG9LbjNvRlVIei15Qldrb2taTGJOcV95Z09IaGNvdUxJV3ZUa0hkNEw5MlNzT1I4R1RfYUxOV0luNURtSUJOOUZRMTQxamlGSFk2aGVuVHVmN3lLM0JmUEtwSEcyYzIyWk5yZG5icExhallfRDVwOS1fQ1Bia2JESElZTk9RNVE0bWR0NFdrOHpmMmJPMmttV01tc2dGTHlqNW5QM2dQSzRzTktBZkRud0hOZFIweFJHV29sYmxMNEZjdzJIdkdvRzJvNXhZcktPY0xYZnNh?oc=5"
+    "Nottingham Forest vs Brighton & Hove Albion prediction: teams form analysis, possible lineups on December 5, 2026",
+    "RatingBet",
+    "2026-12-03T21:27",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZUdiRUpxZFBrY1o1UEsyd21nZ0pERi1ZSWZLYnhWQjExTGNqblliakRrN1BqdFU2Rm1EbmFZTGhrYURGVjU0OU1fejd3YUJzRG1jQWc5VFNTai1ZTjJZcVE1Q0dDXzl5ay11TG1aaE5pVkFvMnZzaVZZS0o0Z2pLMXlRUlV4RHlWbzJjbUJ0Tms1MHRla1ROUFZWVnpZQkNVOEtSVHRVRUlMWVdPanQxaFUzN3otZGgySEVEVjNHRXYxZlJmLUdMNDhpQ2g1VTFEQkVZY09vUENscVk?oc=5"
+   ],
+   [
+    "Delap suspension gives Forest outcast chance to prove Glasner wrong",
+    "Nottingham Forest News",
+    "2026-12-03T20:00",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0UydHdsbENlc3BQQXZKRXBGeVNTekVTUmlYWC1sVjI3bHlwM2R6TkRycHJTdVZ4TnVTdWRBTVpicjlQUEFfdkxpMldSNnYxcGhyaE9USldaVmJ5SVowY2VPM05OX2hQQVUwczhHV0x4YktWSFQwRHRsNXJtb1N1Z3pLRndCT2F2aUYycC1qdVFSMG9QVmpnMW1aRHExd3FDemlid0VxX0I5akVOSWtweE9qVQ?oc=5"
    ],
    [
     "Nottingham Forest vs Brighton predictions: 10-1 Bet Builder tip, team news and odds",
     "Racing Post",
-    "2026-12-03T18:00",
+    "2026-12-03T19:54",
     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQM3NNb25VdXg2M0E0VDZCcVNmRmtGNVNpQ3NGVENrVUN4RzJZVV9DODROSVNjNWRCVGNvdGJobFgzQ2VuRGVNQ19GQ3Z4M1lYNVVHSmFTMHN5cEprb09jRkxVcjFzNnpsRGRiYjR1SmU3Z2g3SmdCMnZVUnF1XzdjVmc5NjE4THd0N2Y0WC1GS0dqbl9zR0oyWkNvOVVpMWlyaUxpSHZHU2JPZEQ5WFVLQVBBZ3VwbXQzd0h3VHVMRVV2U3ZMcERUVDZ0aGV3RVgwUUZxSEljQ2h4TnpoLU5iN3I4TEJaMjl6Z0pRR0J3?oc=5"
-   ],
-   [
-    "Preview: Nottingham Forest vs Brighton & Hove Albion - prediction, team news, lineups",
-    "Sports Mole",
-    "2026-12-03T14:46",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNellfN0Rfam1fQ0o1dVY5SzAzU3g1VHhOSnBibXdTRnAyUmJFYjRpOWlGeW1ELV93S3FkS2U4ZHZHaF9BSnpfbS1Nc01iQWs2SE5VX2RGNGNGMHBOOHVQNFFCTTBOM3hHcEo3c3FuU0hEQkd6Nkp2SXk3Q0lubHZEVnVWcWNfWS1LVXpuWFB4dnhDbDAwYTItMWQ4NF85QTJoRy1oalVaZ1VydElOaENRaF9kMmRySWwtdlVBajRBRkF5enlfdGFMVQ?oc=5"
-   ],
-   [
-    "Oliver Glasner already has a plan B if James McAtee isn’t fit to face Brighton",
-    "Nottingham Forest News",
-    "2026-12-03T14:00",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR1gxSnVRY2pmRHVfVXR0TTBfMEFCU2NQSkl5OEFoQUUzS0RES1d2UmgtQVB1ZnlyTW9VeVcwYlJmd2VHU2lVV25aSGJubnRFS285VmpMdWE5bFlBSnM2aTl0Nm9PRlJCM19JaVpqZFRFZHQxM1BTeTRXY2ZNUUMxQ1ZMOVJCemFNLWtZNHRKMldFcFZjTXlCT0Y0R2ZWNDV6ZVViUS1HazAyYkpCc09GTExjWVpKTk16QWJkdA?oc=5"
-   ],
-   [
-    "Nottingham Forest’s eventful night: A stunning goal, a contentious penalty and a rescinded red",
-    "The New York Times",
-    "2026-12-03T09:01",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLTd0cFJ5Y0J2eC1NYURvZXhlTFQyeFRQVVc0aGJqcEdGX1lJUlFXZl95c0ktMWVfOXVCdGRMRXBobmFBNGpZM1NvTTgzY3VCM0J1US1TX1hlNzlkRHBld1dqa2VDbE0zY0RvNllrNk1VNEtrYkxBUkN5V09TRWxjRkNrM2xaYWhlU3U2NXhQZVRhZFE?oc=5"
    ]
   ],
   "Sunderland": [
    [
-    "‘No evidence’ – Dermot Gallagher delivers Sunderland VAR verdict after controversial Liverpool opener",
+    "Sunderland injury news: Mukiele, Xhaka & Brobbey return dates before Newcastle United",
     "Sunderland Echo",
-    "2026-12-03T18:00",
-    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdHFmSjJKWUNxeXdwQWVBVkhaYmpfYlNqU1dIUTVlRmVZMDVQeUpSZlVPQU8zUHE1MDZuUW1ZOU9EN1VlUkRaNEUyY0kycG8yYmtQM2ZubGRlenhYOVNVSFpqQ2JaSEduVVBPb1lSYnY4c3I0MmRxM1BhZlQ1Mkw1T3gzZHlWcEZURXJvNnpWU1FRYmpqR08yYXBTREdvaTJYX2lQOWFzazVMbUQ2aXhJWXlEVHN5SlYxZDBVdUZkQXFTckE4TDNkUlh1MjFBaGxHSldxQUtCQzhqQmNhbUhGcF8wdm9uNTdNNHc?oc=5"
+    "2026-12-04T09:00",
+    "https://news.google.com/rss/articles/CBMirgJBVV95cUxPSUNyTmlmZXdGYVRlTFp0S0pWT3U5dW1sLVVMbU9fYWFrQXk5QTF1cTY1STRJNmVyU1VpdkJHdDJoMl94SUJmQVJrLV9zVWpUYlRlN0RjWk5JZXluUHNpcDRzQXR4MkhGeHczbnkyV3NjekJUUktsVWRkUldKVU1obVdYZnRqX2x6WEEzazVTazBsYXhTd2FnNmtwRDdocE5RZzQ4UkVWQXJPRDhVd3ZoQklfeU9OLXdBU182YkJzbTZoX045bVB4RlAtRlhMN0VyZmdlVjA1TWxqYi1FSTNtMkRHbmYtVHRuUXRXSlFEcUZuT2s4SmZ1MzVacXdVd1kySzBJZ0JLVlg4cVMxcUMzN3dvdnZhU1NPbTJFM0ZmOUZiQktfTVRHclVZcFF6UQ?oc=5"
    ],
    [
-    "Sunderland's Positives And Negatives Clear After Liverpool Defeat",
+    "Sunderland Players Make Regis Le Bris Feelings Clear During Liverpool Defeat",
     "roundtable.io",
-    "2026-12-03T14:33",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU1ItSS1TZ0tBRWt2Y0txdGRKUEJoWG0tQnFWMDhNSHJHZmZwblRYbk5jZ2tNMXM0eFpobE9LTDUxNXc0b2s5MEN3UHZUdUZsa05tcENCbkswS01COU5UaXpPRlVadW5haTlranpiMlJZQUdsYjdpZFZ5ek9YN3VTdVlXZW1nbG13RVBfLVBmQXBSVkJqczdFYzNSWDFhaFpFaXh1OHpFcGlvcG5Ha200M1ltRV9TVUFiaU1RSWE4c2R3cnNnMHVIWmZIQQ?oc=5"
+    "2026-12-04T08:57",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU2ItdDl4RkNBbW9BUHkwR0d6dFVndmkza2xjWFN4MmV5M2VZWmpVZ1JuQ1lzYzVaWE1nLU9NdFBVdGJCd0E0d0lhbFI2anBJbmttNUtEeE41Vk5kNS1qWTMydlg1UWNTZ2VjU1l0S21wdEo3Nm5FdGhfWGxLVTh5Qm82SUpJX1puNGdkVXJ5cDZ2Q3JlTFREMl9YZXJMTEdMQ19zcVIwX3FaQWVnZmVFb2NDV0hONWVPbzZON2NFUWVxZktodzNZNTFlMWRGYmY5MlRqOEtiOW95QW8?oc=5"
    ],
    [
-    "Sunderland boss admits Brian Brobbey and Granit Xhaka injury news for Newcastle - 'Not expecting'",
-    "Chronicle Live",
-    "2026-12-03T14:22",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHFpZ01lSjAwb0oxVW4wcnBTWkJmVEROaVRMZWU1bmVKMWFHRmFEU2ZJOTN4SVpMV1JRNUpObl9HeWRYWjg3bkJ0ZTBlanZRTERCTTBGcGFWSmFmR0J6eHZBWXNlc1c3RlBMSFlTU3didUJ1ZlpoSWl5ZnU0QTRQaDBwTUs3bFVYTWNfanhtclFxdWtjNTJXeS1HY0JKZ2pQejBscW5QbjRvQQ?oc=5"
+    "Newcastle vs Sunderland Prediction, Lineups & Team News",
+    "RotoWire",
+    "2026-12-04T08:03",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTmo5ZWd6M0JDMHNEc0h0RVlUbHdaeHpnVmhfRlV1LTZ6NjFfb0h5WUh2RkczVFh3WU5MWlktZWVHUjBKb0dRTUZDc0ZBTUNSY1NhUG5OVzVvbXlxSl9WRThLYng1aXdtODJGOVBJTWZVbFRDblN6NnZ4RWVFaHBPWUc2TmV2cVVka201OHJCeHFvZlVUd1dPaUFETUNvMUJj?oc=5"
    ],
    [
-    "Sunderland release huge Brian Brobbey injury update before Newcastle United derby",
+    "NUFC triple fitness doubt v Sunderland as striker cleared to play after ban concern",
     "Shields Gazette",
-    "2026-12-03T14:21",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNjdIa2dXN3VkZ2JHVm5ubHQwUjNpaVg0NUEtby1LS0YwMS1oV2NLd3k2SXJyTFFmUkNaT05JTWJsazhvYnVlS283RlI0SDBRODYxa0ZJNkQxTjFPZHpyZ3Qya09fdFNjSzh2Zm90YVVuWEM2QU1NQ3llTHhIY3RBLXRmbnlDUzJlQjBRdGNSNGs1WTBZd3l4bDJVaE5RZFZTV1lNdGRGRXhFSlVPeHBFbTNCQmhfZXpY?oc=5"
+    "2026-12-04T08:00",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ2V0WUZZRmZOSHFyV1BON3NkZFhZV01TN1ptWlpmQmdwVWlSWHZMUWV2dnltT2ZNYzI2S0ZMRGpfNmRQMzJha2xMbTF5anNRR3M2aGNObm1HVndWcUw2WmdxV25adnc1YU1mdTA0c0RGaDZ5czcyTkZkSkZYcy12YVZhTmU4Ym9NX0FRc3FrWXVwWktmLTFFc2RISHhfb2RoeWxIM1ZCQnFydF9VZDl0d1VKYkhrckRJY2FZ?oc=5"
    ],
    [
-    "Régis Le Bris issues final Sunderland team news update for Tyne-Wear derby with big Granit Xhaka blow",
+    "Sunderland News Today: Barcola Winner, Xhaka Out and Brobbey Doubt (4 December)",
+    "The False 9",
+    "2026-12-04T07:55",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xSHlvd2ZYZERIdUptTnhaN3FkTXlQNXB3YTVYNXBtS2NaOVVsNUVZdHFyTDZhQ1prVGlka0RqdTlWN1I0MFA3V0ljU2pZeW13bEZYdDVJeHlaTm5Gc3oyU0N0b19mZGp0RWxYei1wdWZ4NXI3U3ZvOWptYXQ?oc=5"
+   ],
+   [
+    "Régis Le Bris addresses Sunderland substitution debate after late Liverpool defeat",
     "Sunderland Echo",
-    "2026-12-03T14:13",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFNmdWxWbk16Rm50MlQ1c1dGUlZHYmg3Q2tiMGstQzRRVUEzLWNkNVJicllKQjVJZmlpYnN0OGh6SHpQU2Zac1gtblUtX0pFMEtwNEFabDE1SlEtamVxeUowb1FmODNZWm1tcm1pamZLbEhoUXI0dC1La25waUdHQjNXdEFkeUNpTVNmUFpEVXB4Yllwb204ZjdfckN5aTVNQjN3bFE3T0tmSVY1Q0RTRzdURlJJQQ?oc=5"
-   ],
-   [
-    "Newcastle vs Sunderland Preview: Team News & Prediction",
-    "The Stats Zone",
-    "2026-12-03T12:12",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcTlvY0RVMFB3MTF6ZUtWQUVWR2dhS1ZFWVU1WkJDdlRZdTQ5YkxpYWtKbERlMElMa2pFaHktZThNQzhxR1lVbjk0V1NFOU1OZi0xVXU2TEsyUjlIemNhQW9PXzI2NnE1NlpzTXp0RnVtWDZOZGpqTDBOSnJ6WkFBZ1g5V0gybFVReWQyd2U0R2JLUQ?oc=5"
+    "2026-12-04T07:00",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ05xVXdCNi03MmFLQkRLMndwZ0M3SVFtXzRQeWtGZ25QN1hjcXN0U2RPSDkwVnp5MGtULW4zYjlUR0RQWE5iVzFwVlRRN1BQMmd6alBBSkZWZ1Y3X2hXNWhlakp4ZkxuVmVOUmlTVTBLQjFSNmM5ZXdWNElIamUwbXN0a190UlZpbjJzSnk3d2lYZXNGTGpQYkEwSml0X3pNMlVaTVAwTVZ4TFlQLWM2MnNLOA?oc=5"
    ]
   ],
   "Tottenham": [
    [
-    "Tottenham vs Fulham LIVE – team news, updates and reaction",
-    "hayters.com",
-    "2026-12-03T19:00",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS1dNWkU4dnVXQ2pBVl9uR05aR2ZfNFFMSTZ6dkhIMDVNNVBSLVd4TUk3cDl2YzJmQmdqRnByelVUdzF3c0ZvQmxPRF9fclNNYTdwYnVhQjBzZm13UTYxNGtpazU4cElKS29sTjhDU2tJUGJ3ZkRUNTc1TTNhWWNmZlJn?oc=5"
-   ],
-   [
-    "Tottenham reignite interest in 50-goal Samu Aghehowa after return from injury",
-    "Spurs Web",
-    "2026-12-03T18:30",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeHVXNmV0NWFKOGRidkxlb2s3QS1yYnB5V3dUR0JuTlIwU2Y4NGFrZXJpbVJaSjFManVrZFpIMkNETlVMM0M3V3BVaGI2bHFhWDZLXzUzRkJXVDBTd243UzYwTDhZb0k2bTFpa0Z4eXpjNW1SX2dNR0dudTluOTR0aFYtRkk1WFVYeV9jS3BYYUpCLTU5UmgxY0dPSFBSUDBoVWVwSFJzLWRpdlh1Y0JoQkZ4U1d5QQ?oc=5"
-   ],
-   [
-    "Josh Eccles' Premier League ambition driving him through injury woe",
-    "Tottenham Independent",
-    "2026-12-03T18:00",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWkJMTkl3OHowS0lnTE9IUkwxRURZOG85cU9YT3JadHRpNmJ1c1A0ODBJcFB5ZWk2dTlDaGU0WEJ1RHI2VmQtZ08tSDNiblVMM0xGc3RIcVhjU2c3dUJyOGRxWDVsYkZZMVBQekVIY3IyMktCWEhQN1dOM015ak43UmVUTEd0bS1SeGV0ZTNVVUVOQUpnVDF5ZkJkaV92TmppV3FZdktLaXJsc1FSMjdtRg?oc=5"
-   ],
-   [
-    "Haji Wright eyes Thierry Henry inspiration as Coventry return edges closer",
-    "Tottenham Independent",
-    "2026-12-03T17:23",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOUpKYzFqY0hjbXk4RGFHMnJiRHozenJWOGtTaGVqQ0Raam8tMnRHLUY0MWw5Z25uME9qMWIzWFZsSHZUZUhFMmVHYk9jdFcwUGtwYTI0ZHFLS20wVFhxbzh0V19xTmpEejE2dEp4VE9UUmVuTVpfUlo3TGFBYnFHYndCUXJrLUFQYkNmVFFMdGVRZmw3MmNVWWZENjl6Q3hMTlhMaldiU0FZYUE1QTM1bDVEWnF5eGxWTkdF?oc=5"
-   ],
-   [
-    "De Zerbi wants ‘long’ Spurs stay - and names star who should join him",
+    "Arsenal XI vs Tottenham: Confirmed team news and predicted lineup",
     "London Evening Standard",
-    "2026-12-03T17:08",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaXBveGxDYnA2Wm1zZWk2NkhEc0dPLTUyLUtvQVphU29weXhYcXp4V3kzZ3dhRDlqdmx0SFBGMTBuSGwzcmljQXR0czVISHkwVWdld3lLazd3OFVucXhxS05vMmhNMV9KaDFxaG5IWG1lSHFNX18yM2pRc2RTOFJIaVM1RE9RMC1SNnExYzgwa2VJa0E?oc=5"
+    "2026-12-04T09:56",
+    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMTNTRXE4dVF3c29wcFMxZUlsdWU3a3RlbGxndDJKUHF4SlFRQTBDVHViXzBjMWt6WEdDaXhQMXZxaHlLMFdPcGRWZFdLOExuaVJjbi1QVkFuWlFLRGFOeW0zMHQyU3o5Q2pJaHJVMFFYQXBZQm53Z3E1aXVpQndUWTFxTlo1M2NOZ05vWmVXamI2c3ZyT2Y0Y0lqT2xIVWxCUUhhVENJVWZHRHhOWDJzR0I4V1lFcXVvWDB4S2JkOWdtc1FLTVNNQjYteWZNNGgtalR3STlYNzNTVDBQRXJ4ZEIwSHhVTDZva1g4UFdn?oc=5"
    ],
    [
-    "De Zerbi admits Maddison risk as Tottenham confirm new Mudryk update",
+    "Tottenham Hotspur: News, Scores, Stats, Headlines, Injury Updates & More",
+    "NBC Sports",
+    "2026-12-04T07:57",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OYi1fd3ZhTkYzZVp6bkRvNWEzc0FScXd1ZnZMby1NdmZIUXkzLUsxaEVEbmNjN1YxZi1RR1o5UVhFQi1IVVlLREJEalNEOXh6a3lnZGxoVVJaMWNsWlk1eklwSXRBQndpeXJaaG9reFUwWEU?oc=5"
+   ],
+   [
+    "Chelsea, Tottenham rekindle interest in Samu Aghehowa, Arsenal also keen",
+    "TheHardTackle.com",
+    "2026-12-04T07:18",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT1A1eWkxWUtDdjFCWnhUa29mTkVyZ28tdnpTZHFNbjJ4MExOYnVfR256RWEtSzBNUEw2ZXNjeGNGczJsS1A2TFYyUFR4M21rRmFKWUVHd2pHTk5fTkdJNFVUODA0VFU3eXU1TXdFTnZiUURxb1MwdklJOTFRajhPLWNqY3hURlJPR0pCeks2YVRYZmdsYjlqcklqLTVDc1RIMnZjMGxzNGlkZW5sSjItUDdqQi1PUVdfdUpCVmkzWdIBxAFBVV95cUxNWksyY2VUOVRxMGJXNUtoOGhQeGRuMTlLdm52S3UzU0RkSTFpeUlEbXdfT29VTU9LelBmMFBwakxxeEd6d3VjbjkyWVR0M0dOREFpcm8yU2F6T2txUkN1aEpPTXNDMUlmX1NYd2Utam05eXhvUlc1VzFlaGllZDdIQ25WVXpPd3ctU0NpNXQ4ZGVfbGRXN3RLX01uZ0RFNDlLaWoxcGoyOTRaSHhDdnZ0VDQ0WWxLdHlLUUdGdXpjekVXYnhQ?oc=5"
+   ],
+   [
+    "Who is Macauley Zepa? Ex-Arsenal starlet in Fulham squad to face Spurs",
     "London Evening Standard",
-    "2026-12-03T17:04",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTExbEJ1VkN2MGZpSDlYZ0xDUVVaT29OT25JdnJocTl2WEc5ZG9XbGlFWlNjcmhMV0JwNmU0WXZtMHhhRk9xYmxNVGFvNkxUUGd2NXBZQ19JcmxlVHdqT09KTEJVODM0X05HcWgydzZoX2dScV83Um5SaE5tY2otR2NVNEhOc3dQcXEyVGNtajBqQ1JtOHl2TEZWMFlCMHZUQUQ4?oc=5"
+    "2026-12-04T04:47",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNei1SLVZYZDhOMjJmRmpoblBIUzZXQUU3TE9fWWVOUFZOQ09hUnVPOERVcW1HLTBrcTZ4ZkFqWXl6RTRYNFlYSl90ZklEVnFHaUlYVTRuVlR1NkRUd01lM0xBcHUyZ2I0ZFRjR24wbHU4T25KaGpLdGRiY213TTYtT1BHVEVjdFFEd2JJdWtUcHJ3Yk5nTFM5dnBCZnRTYjg3YzRWN2MxbnZZU1dOcDdCbDRR?oc=5"
+   ],
+   [
+    "De Zerbi issues Maddison injury update as Spurs star misses Fulham",
+    "London Evening Standard",
+    "2026-12-04T04:30",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaGlTX01LT3VsTlR5SzhFYmJHVFZfTDUtTUphRmkzWDZYeDVsNTJsWVE3WDRaSmRrTmVJeVhtMFRLZW5ROW0wZjVsUHBSaVJYMmJfc0ZEQUtiekxxWl95a0F0bl8xVXE1WnNzOU1pWXZQaExmMXJSZm5mZWVJT09MazV5Y19hVURPcXNhc09YaFlia0VyaVh0VGpiZHlfZHNFaDRIQU5nWQ?oc=5"
+   ],
+   [
+    "Tottenham XI vs Fulham: Starting lineup and confirmed team news",
+    "London Evening Standard",
+    "2026-12-04T03:45",
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeGZpNE5Oc3N2Ym1qQm5FcF84YkxRM0d1QlNJQlEyRFM4SlRrX0pDNXkwUkN2LTA0cGJLMmJ2SWhCUU1YVVZnV0NfMjItQ1M2OXQwSklPZnNtUGZVVlBmX1laUVc2TVZaSkM2VWpGQVBTYkdUcVkxWllMVThRSHBwYzdYdnZGUV83dFVNSm5vdGxPZzdTU2dKRGZzR2gzVXNiYkluSGllWmZWUDRldU1aTW1kanFLRkkwWkNFWWxvXzZBcU9WYnFNRDZFUVpuTDNkTUVoa1B2cm9aMmM1MTZ2eTlwR1JIVU9IN1E?oc=5"
    ]
   ]
  },
  "news_gen": {
-  "Arsenal": "2026-12-03",
-  "Aston Villa": "2026-12-03",
-  "Bournemouth": "2026-12-03",
-  "Brentford": "2026-12-03",
-  "Brighton": "2026-12-03",
-  "Chelsea": "2026-12-03",
-  "Coventry": "2026-12-03",
-  "Crystal Palace": "2026-12-03",
-  "Everton": "2026-12-03",
-  "Fulham": "2026-12-03",
-  "Hull": "2026-12-03",
-  "Ipswich": "2026-12-03",
-  "Leeds": "2026-12-03",
-  "Liverpool": "2026-12-03",
-  "Man City": "2026-12-03",
-  "Man United": "2026-12-03",
-  "Newcastle": "2026-12-03",
-  "Nott'm Forest": "2026-12-03",
-  "Sunderland": "2026-12-03",
-  "Tottenham": "2026-12-03"
+  "Arsenal": "2026-12-04",
+  "Aston Villa": "2026-12-04",
+  "Bournemouth": "2026-12-04",
+  "Brentford": "2026-12-04",
+  "Brighton": "2026-12-04",
+  "Chelsea": "2026-12-04",
+  "Coventry": "2026-12-04",
+  "Crystal Palace": "2026-12-04",
+  "Everton": "2026-12-04",
+  "Fulham": "2026-12-04",
+  "Hull": "2026-12-04",
+  "Ipswich": "2026-12-04",
+  "Leeds": "2026-12-04",
+  "Liverpool": "2026-12-04",
+  "Man City": "2026-12-04",
+  "Man United": "2026-12-04",
+  "Newcastle": "2026-12-04",
+  "Nott'm Forest": "2026-12-04",
+  "Sunderland": "2026-12-04",
+  "Tottenham": "2026-12-04"
  },
  "news_ts": {
-  "Arsenal": "2026-12-03T18:12+00:00",
-  "Aston Villa": "2026-12-03T18:12+00:00",
-  "Bournemouth": "2026-12-03T18:12+00:00",
-  "Brentford": "2026-12-03T18:12+00:00",
-  "Brighton": "2026-12-03T18:12+00:00",
-  "Chelsea": "2026-12-03T18:12+00:00",
-  "Coventry": "2026-12-03T18:12+00:00",
-  "Crystal Palace": "2026-12-03T18:12+00:00",
-  "Everton": "2026-12-03T18:12+00:00",
-  "Fulham": "2026-12-03T18:12+00:00",
-  "Hull": "2026-12-03T18:12+00:00",
-  "Ipswich": "2026-12-03T18:12+00:00",
-  "Leeds": "2026-12-03T18:12+00:00",
-  "Liverpool": "2026-12-03T18:12+00:00",
-  "Man City": "2026-12-03T18:12+00:00",
-  "Man United": "2026-12-03T18:12+00:00",
-  "Newcastle": "2026-12-03T18:12+00:00",
-  "Nott'm Forest": "2026-12-03T18:12+00:00",
-  "Sunderland": "2026-12-03T18:12+00:00",
-  "Tottenham": "2026-12-03T18:12+00:00"
+  "Arsenal": "2026-12-04T09:42+00:00",
+  "Aston Villa": "2026-12-04T09:42+00:00",
+  "Bournemouth": "2026-12-04T09:42+00:00",
+  "Brentford": "2026-12-04T09:42+00:00",
+  "Brighton": "2026-12-04T09:42+00:00",
+  "Chelsea": "2026-12-04T09:42+00:00",
+  "Coventry": "2026-12-04T09:42+00:00",
+  "Crystal Palace": "2026-12-04T09:42+00:00",
+  "Everton": "2026-12-04T09:42+00:00",
+  "Fulham": "2026-12-04T09:42+00:00",
+  "Hull": "2026-12-04T09:42+00:00",
+  "Ipswich": "2026-12-04T09:42+00:00",
+  "Leeds": "2026-12-04T09:42+00:00",
+  "Liverpool": "2026-12-04T09:42+00:00",
+  "Man City": "2026-12-04T09:42+00:00",
+  "Man United": "2026-12-04T09:42+00:00",
+  "Newcastle": "2026-12-04T09:42+00:00",
+  "Nott'm Forest": "2026-12-04T09:42+00:00",
+  "Sunderland": "2026-12-04T09:42+00:00",
+  "Tottenham": "2026-12-04T09:42+00:00"
  }
 }
