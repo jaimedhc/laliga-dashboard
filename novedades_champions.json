@@ -84,8 +84,8 @@
    [
     "Christensen",
     "DEF",
-    "duda",
-    "Molestias musculares.",
+    "lesionado",
+    "Lesión muscular no definida. Retorno estimado: Vuelta indefinida.",
     false,
     null,
     4,
@@ -146,6 +146,19 @@
     108,
     0,
     0,
+    null
+   ],
+   [
+    "Baena",
+    "MED",
+    "duda",
+    "Molestias sin determinar.",
+    true,
+    null,
+    12,
+    1052,
+    7,
+    4,
     null
    ]
   ],
@@ -218,6 +231,19 @@
     null
    ],
    [
+    "Fornals",
+    "MED",
+    "duda",
+    "Molestias musculares.",
+    true,
+    null,
+    12,
+    1027,
+    1,
+    3,
+    null
+   ],
+   [
     "Lo Celso",
     "MED",
     "lesionado",
@@ -233,8 +259,8 @@
    [
     "Natan",
     "DEF",
-    "duda",
-    "Molestias musculares.",
+    "lesionado",
+    "Molestias musculares. Retorno estimado: Vuelta indefinida.",
     true,
     null,
     13,
@@ -252,6 +278,19 @@
     null,
     12,
     1077,
+    0,
+    2,
+    null
+   ],
+   [
+    "Ceballos",
+    "MED",
+    "lesionado",
+    "Molestias musculares. Retorno estimado: Mediados de Diciembre.",
+    false,
+    null,
+    2,
+    290,
     0,
     2,
     null
@@ -323,6 +362,19 @@
     0,
     0,
     0,
+    0,
+    0,
+    null
+   ],
+   [
+    "Virgil",
+    "DEF",
+    "duda",
+    "Knee injury - 75% chance of playing",
+    true,
+    75,
+    14,
+    1260,
     0,
     0,
     null
@@ -571,571 +623,8 @@
    "ka": 2
   }
  },
- "avail_gen": "2026-12-09",
- "news": {
-  "Arsenal": [
-   [
-    "Alineaciones de Arsenal y Real Madrid por la Champions League: formaciones confirmadas",
-    "Bolavip",
-    "2026-12-09T20:22",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMnZ0SVd5NFM5LVJYZlFNSkFJeG02dzhLOEFqMXhjTVJZa2FfWWVndW1WaUpXVVZJVWkzamI1RzM3N0E1dW1NMS1na2pVaW5uYXYxNVR4QS1Vd1BQSHFXWXRRMXdEdmpwMTVYTTIyUExtWVpleXF6S09FQ2NpQlhYMzE5ckpDWWlFTXJ3clMyREJ4eHVSUzUwT2dSVDMtc1ZtNXhKcnhyLUhocURjQjYtX2Ywakx5d3pKSmFOb9IBwgFBVV95cUxNN19LaUFPNXQwWkRZY0NuZDQxZnN3b1REUWVzR3QxX1V3Mmd3U1o4U0RqUnpuU0c2YjJFT3l5QlBOOWpGelNUalpyODBBS2Z2OWNOd2Y0d1pMTDBENHloTjVMRlhnOU53Q01FelEybGt5YklKdnd4bnViektjT01Hdkc5X1dhT1daUndzcWFsUWhISUVfcTlGa3o5RGVNVU1WTTJMRW1lWFNEdVVhdnBYTW0wLXQtUmJMdXVaUnFTdGo1QQ?oc=5"
-   ],
-   [
-    "Lesionados y bajas Arsenal Dzerzhinsk: quién está fuera y fechas de regreso | All Football",
-    "懂球帝",
-    "2026-12-09T19:33",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nREVlaXFzU1JxdFlFNkdYcmxyT1FFU3VLYkNETUlHNUhudzRYNnpWX0kwYW9vd3JYODlnTmFFa05qdndMTDYxUGVva2dOZGFXRmNmV0ZnNA?oc=5"
-   ],
-   [
-    "El Real Madrid de Mourinho visita al Arsenal con pleno de victorias en Champions y Mbappé como gran duda",
-    "Futbolete",
-    "2026-12-09T19:00",
-    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObjNEN0tYWXNMZVc1SEdNRGEyWC1OdmJBT2NETzFJV2hFaWhKdmY0RDlfcTVjcEFLZmdSWS13UkRhbDRJcGVhams5bjFxOXFzRWVfVW9oN2VfVHJuYWFOVmpuTnNFeUY1cFU4MFFET0FEZGFtMktXQWg2WEpSTUh4SnM3d3JWMGtRdk1RcTVjcXJybVVYN081Qjl0eXFkcWItalBZSjl5XzNMMUpHajQwQW1ZTUdEWnNDZF8xVWRNTktTX0RlbFYwcTE3OHgtcUZLVW43bEIxNnR3RjdIcmkyYUFnTEcxeV9z?oc=5"
-   ],
-   [
-    "Alineaciones de Arsenal vs Real Madrid: Estadísticas, horarios y dónde ver",
-    "Ruptura360",
-    "2026-12-09T18:30",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdmpmVWMteG9rQ2J2dWZqUjZJY3piYTdIWHFWTFExN0lPOUNjM0tOSjR0Mk1LUDY0bjZPYVBxTWdPeURnY1pMUkM2SV8yYlljRDQ0aW1QUGF1SldkS18zOS1SX2h1UDJocEhrYi1OWnFhVkVpeEhibTdibFF1c0k2WTNNbDhRNzl1M0Y3X1pGNUJZVW1wUlJhM0JzTVJPZXVhcW4w?oc=5"
-   ],
-   [
-    "Las alineaciones confirmadas para Arsenal vs. Real Madrid por la Champions League: formaciones, cambios y b...",
-    "Bolavip Perú",
-    "2026-12-09T18:09",
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZExtaTFkcllBYXRXbXZnVTZYY2trRTZURUpLNGhzdFVfNVNySmhqLWl3TDg0TjEyTTZ5djJUTVZTbm8wRVRyNnFaVzBOZVRwaHdNQkNsdURtUVFfenQxMm5wdjdCbGUxUEVBaV9weDF1NUdGRkJZVThvbnZaTUFERWtMa2lDNXBkaVQ2X3NuN3dGQTExT1g3SE5HTDVGT0hyZC03eGJvWjNCZ2J6Y1Blay1WeE5HdmJnd1UtMTI3VXA1Tk03UDh0RzZ5VjM1RHFEY19QU283OW56YUpNZHEtUzFR0gHnAUFVX3lxTE0wUW1KNVpueF82T0U0MjF2MW4wYlZjZmhkbk85ZTFkUVNMRG94ZC1vdWNDSFgxUEs1RUIwNDFvVE5jejVjbTY0NHdpQmtvcVo0ajZFLW9FVWREUUZjMjlNVDAyNTJ5Zml6bERLTVRFOGduOTRKRnA1anpfVEVEY1dGcEk5dDl3SzhHV3ZFOWZFT1JNbmt1QWoxTzNUV1pkV1FEMjV5dE4zSEQ2UTR6SHNaMUM3X3JrMWdZTFJ"
-   ],
-   [
-    "Alineaciones de Arsenal y Real Madrid para el duelo de la jornada 6 de la Champions League",
-    "Bolavip Argentina",
-    "2026-12-09T16:04",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeTdXUE9tQTViVG9RODN3eEViT2ZGcHFNVU5zQklkU0RUZ1BWRWdZcy1CT3pGNVBXNkllT0NxZ21xQ2VvZmJ2eGd4bmxkZGxGb0NkeVkyYUhuc19QR1J1YjNMWUxsV05pRE9rRnctUGJ6dkViY1JBNnlpTzUwNnFxT3hRVDlyaEpfajFnSVZQblRyTzR3c2FpWEl4QUhxbzl5MXRpLTlkaGE0T2VEOG5tWlBwSUxiTzhoUGdwd3FQc1FMZWdpUW9XdTFn0gHPAUFVX3lxTFBlUTg3dzQ2RDJqWlBlNlZndFpLRWNpX0ZkTGVYTVg1RGVFek04dGVHckFxenhCYVpRX3lkY0MzU3QyT0V2UHBRYVBfTEtLZ3JRaWdVSXdEekxBeHdvTDltSUcwOUhPdlp4NHJ0RTVCWkZGVHBtaTUwczQtd0hVZlh1Vzd4emo3RXVuZE5qVlpHT3R5ZlJKTlpacy1QcXljekV3R0tyTWh6OVZtbWREazUtdXNmVjBPNURMRWNwTFJaTHhHZnBITWVfY3FzR0hUQQ?oc=5"
-   ]
-  ],
-  "Atlético Madrid": [
-   [
-    "Qué ocurre con Cuti Romero en Atlético de Madrid tras quedar fuera ante PSV",
-    "El Intransigente",
-    "2026-12-09T21:45",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUlIwRGtFc0JyQm9TQVpzRldnSkJRTXNMZFNuNWJ1STR4N01uTkxoMnNBNG1kR0RXWHd6eWxvblZVMU5Id1pETW5SengzV0ZpbVhmUlQ4OW5nRjZVQXROU2plR1FyOWxiTEQ2ZUFNSDhhaHRVVzdiMkJGRU9YcFN4Y0xSWVhwOXJRZEtaeFh0MmJ2RXQ2cFE?oc=5"
-   ],
-   [
-    "Aspas estará un mes de baja y se pierde el derbi contra el Dépor",
-    "HolaNews",
-    "2026-12-09T20:53",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWkNYeHp3Y0JRcjBVM2JIZk03R3RsQTlXeWxJd05sLTlFLTktYzlkMmRpYUxybWMwLWxaUTVZN0h0U3FrYVpuNlJ0UkVNOVJHYzl4MElIM25KX2hUY25HTWplTGhqeHJCU2VsNGZmWE4zU1A3c3NuWENGXzBWR0JfeENVVHNvb3NBZGVLVVR0d1JJUQ?oc=5"
-   ],
-   [
-    "Ricardo Pepi vuelve de lesión y arranca ante el Atlético en Champions",
-    "Tu Futbolero",
-    "2026-12-09T20:43",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUHFsYnhkY3d3RHp4bDJjM2t3UHgwRVM5Q2F3cnJGakY1RjVobmpnNm1wemt2X3RJQjRBMk1aSXUyXzA1MFJMSU5tbGVGcEpCbjUtb2U0UnB4RFVnd2Rlc2cwaTNVWGM2bXlPNTA2dXdTZXN3NHZrdzMwQnJtUURqa2ZQbmRNZENCcXhvMDdMWW5abzczVkNUN2trV0lYX1pmQWhWY2I2X0M?oc=5"
-   ],
-   [
-    "Iago Aspas, de baja un mes: se pierde el derbi del 3 de enero",
-    "Tu Futbolero",
-    "2026-12-09T20:43",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHNqZnZ2bWdRaEJXeDhLSzFnczc2MkFKQUw5LWtvLUc2TGd2U2VoYnBBa3ktazhUZXFNQ29PNjd4T1JHdFVjR2h2bEQtSmVwVUtwWktmWGxkZ3hUYy0wd3BfaEhfRnlURGxZaVl0VVEyazU5WEpDZ0F2SEoxT0pPMTdEbWNBMDZ6TWNYS29XMGZXS3Z6NFB6M2JITWZsdVFIMnBpTm5vTQ?oc=5"
-   ],
-   [
-    "Iago Aspas estará de baja, como mínimo, un mes",
-    "La Voz de Galicia",
-    "2026-12-09T19:18",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSUlkN3VKQU5vMjZtOEl0R01ZRC1RYTRQampiWmVraGU2S25uOUJDaUdYZU5PenVBRXg4UE5TWTNKaE5DN2ozeEkwbVR6U01JaWJwRkNmTWp4M2cwYlF4UWtqV2wxaEhfaWZWdDlFTlZkRmc2cjVCZmU3eFMzblBia0NxNkQyTVhiWGg0MTN0WlB6RjA5d2k5MjQycFJCam5pUVI5eEt2ZmRwbFF3R185T0lB?oc=5"
-   ],
-   [
-    "Atlético de Madrid visita al PSV Eindhoven en la Jornada 6 de Champions",
-    "Ruptura360",
-    "2026-12-09T19:00",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUWpuNjEtRHdqYWZkMkI1V3ZZLXNFWFZreTUwa1hhNkpmTzJyWjkwQjVhT1VsdlFaaFVjWDk2S0VOTjhVX2hqc0w2NHBrUW5URVJBZ1FMZFBfeVQtMzRGTFJ6NlpyMFRZMXBZX0ZzbVZzUUphVlRTSUVoTkFUekxfVnRnMVVJZVBtZmZ5MzNvb0x0QQ?oc=5"
-   ]
-  ],
-  "Bodo/Glimt": [
-   [
-    "Lens vs Bodo/Glimt pronóstico — Champions League — 09/12/2026",
-    "Apuestas Ganadas",
-    "2026-12-09T20:52",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwN0hZVnpTakpyb0tGTjJQWGZWZkVqZHZjQVlFb2dSbUl2am9kejhKcmtRZTktWDlrTVVtaWdfMUJmekpSRkxLZUlSVnRJaGxIUjhZSE5XT3VraWJSMGxQVHNUOFBlcklSSzVYaTU5V1owb09GcXNRVkVOTnlrQQ?oc=5"
-   ],
-   [
-    "Pronóstico Lens vs Bodo/Glimt: ¿Continuarán los visitantes con su racha ganadora?",
-    "شبكة تواصل الإخبارية",
-    "2026-12-09T20:00",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GSTd5RkVQeE5DSlBsRkprQ0hhQm9HaDVhTFp4RXktVDhWRkFhOUpiWVd4THZBaDlHVFl0TUxqMGpQOXNrUG90X1k5RnBTY0dSekJn?oc=5"
-   ],
-   [
-    "Lens: Bulatović e Ivanović titulares ante el Bodø/Glimt",
-    "Tu Futbolero",
-    "2026-12-09T19:57",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPckFzdUdwekNjZldLUnFLaWhsRk1LNktzYmMwbnRoT3FWQ19xSjIwMkx6U1h4SG5xMVVWWlpwaXNMNVptRlJsTkZlLVJNWnF5VWliZVBXajc2WU9HclVWNzk3b3U0WElmcDdBN3RwdnVJNXdJZEJuSnl6VXI5S1lDZTJjNkVVNUg3aUtfOVgxMGNJaUk0cFdwbFdfUnowMWc?oc=5"
-   ],
-   [
-    "Atlético Nacional tendría una inesperada salida para el 2027",
-    "Deportes RCN",
-    "2026-12-09T19:12",
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQlNRQWNRTXF3X294UEdhY2U2VHdIaDRTcVpRbUZPVHhCU2dVQ2J0VkRMMnFwalk1TzNSb05xa1czc0ZYbVdaT0U4R1kyRXBmd09QWEpFcDhHaFJnaHA3MlVqYWJPZ3p3Tnhaa0VFejY0RE9BQmJXRXRvY0NIUjBwSzZkTkVXaEJPdGQ3WGhrUVVubGJMX3Z4ZTdhOUdYU0t4anBBNWRoS3I1cmF4T2pZLWtYVzRsMlNhdms2Wl9ib3Rta0VOazd2TzZjbm9qZ9IBzgFBVV95cUxPRnFaNFBsNE5NSmMzakxoeEI5b1QxcHI4RUFuODJjdUJTbHd6eHJMWnRCb29OYV9IdG9QaV80RWh3d1F3OE5aeGh4cUluS3RKR0VJVXZvQmpEZ1dMYWdCbWxTM0hTb2FTUU9vaW5Hb0hBYkpFbFJabW5VYTJCT1VBM0lJdDNhOUJ2YmNqZXJGOF8yWHE1cTd2Q045RjZ2ZEhBVldvVmNyVFBNb3ExWVNIN3ZwM2F0R0lITzR0cW0yOWN1SjJ5cGViR1JnaXN3UQ?"
-   ],
-   [
-    "Alineaciones de RC Lens vs FK Bodø/Glimt: Estadísticas, horarios y dónde ver",
-    "Xpectro",
-    "2026-12-09T18:37",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxPTy1lZVRFTk9vek9OeXh2UXluMkg3R0J6WmVEY0hiT25Ia1hrQ2Q1bk1NenpfTEJnUEpSOWhDdEFsa0VQMlhmVHFCeTM0NFUyTVRYNmJyV0E4SzRkVWxXcFktd0ZVNTFrdUxVdGMyTkRzQUt3N0pLenlweFY3T1hDZ1pvVTdZejZYWWJPZHBKblRqbkFsRmtUSlZKS1EyUQ?oc=5"
-   ],
-   [
-    "Lens vs Bodø/Glimt en vivo – Dónde ver online y gratis en HD (Champions League) | All Football",
-    "懂球帝",
-    "2026-12-09T18:25",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kT0Z6WGxGTG5XQW5kNzh3NzZueDFqOUNBZmRTUzdQdUdFaHdRQ3hDa2hUSFpJYm91SG5BLWZTbVo1T0poTjhkamlaTWdZT3ND?oc=5"
-   ]
-  ],
-  "Borussia Dortmund": [
-   [
-    "Zielinski sale al minuto 24 con problema en el pie ante el Dortmund",
-    "Tu Futbolero",
-    "2026-12-09T21:46",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUmNVRmpNTFg3UjFabHFFVjladXlRZkxaaUVSaWkxUHFhX254a01ySU9nd0ZWbDVHT0NLUUpnaGxGSDJEbmRSNkE3Rnl3NV9KZWdYdnhkamJ1enpxcGt6QlJ6eEdFVnZSQmVXTU1EMDJPU2dRSGVqREV3aTJJdDdjQ1c5b045MWt1TkpxcmdYQmI3UU8xSE5YTkhLUlY4U2t6NXh1QnNjcEk?oc=5"
-   ],
-   [
-    "Borussia Dortmund vs. Inter de Milan, por la Champions League, hoy EN VIVO: con Lautaro de titular, ya juega el Neroazzurro",
-    "www.actualidadparana.com.ar",
-    "2026-12-09T21:15",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yeGRONnRiTGpXTWY3anh1RzduYUtOcDlJUGdBT3JwVkM2NV9GQUpoSXl4NXR6M0JVR3NwOTRMQ0trOXVOVVhxdkNuTE9tUEl6UkRZR1FseWpJcVk?oc=5"
-   ],
-   [
-    "¡Otra baja de última hora en el Dortmund! Un gran perjudicado por Kovac tendrá su oportunidad",
-    "Goal.com",
-    "2026-12-09T20:49",
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZ2tvTmV0dHh3eE55S0tEWGc1M2ZoVDVhbU9BMUdEYU1mcUVhSFdvMUc2eVZ4a2dWVGoxZ1RlU0ZLVDNETFk1RG5Qd3p4clJxMVNBS0pFRzhublNjRWZfVXJPYy1XdklXX2ZSc0k3VFVMdHlFT2l1djlVdVMyU2F5UFE4ZU91cFczQTl0WTNTYmVHVExVcnFVZ2JxM3dmNGxoME9yME5McXhIYmZsQVIxZFdHYk1OU1E2bUdDZlhObTlwWE84QmtLQm9mRy1YUHBRclJnZXJ0NThld1VPdmhpSQ?oc=5"
-   ],
-   [
-    "Lautaro y Thuram, titulares en el Dortmund-Inter de Champions",
-    "Tu Futbolero",
-    "2026-12-09T20:33",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmRiV3B2NDRDQTFuLThUUVh1cDFlbTVCb3pueFBlYnRpQmZfRW9HenNBakNQNW1TaFJZc2ZTaThGaWFCQUpuQjdxUlBLUlZCMlJuN1BmanZQYmstM0VQUTNCYktrMUhIUzNFc0hTcm9aN0JtY2s1aHBfbk1nV25IX3BOS3BrYWV5SUgwY3dYSFZvQkVDLW9nNVpRc3dCbGtUc2hSc3hVV0Q?oc=5"
-   ],
-   [
-    "Borussia Dortmund vs Inter de Milán en vivo – Dónde ver online y gratis en HD (Champions League) | All Football",
-    "懂球帝",
-    "2026-12-09T18:25",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IZjRXcGk1ak5CYlY2WTg5SUR2SVUtV0Q5allaM2FkazhOVk5iVHBZdXVGQk5aVGlOeHBNMXhCM3d6WXlfRkNkeDVuTWdUTGdB?oc=5"
-   ],
-   [
-    "Beier vuelve a la lista del Dortmund; Sabitzer, fuera ante el Inter",
-    "Tu Futbolero",
-    "2026-12-09T17:27",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVWdkRkJteFYxNUFuSnFaVVRyRklhdVEydTZ5ejQzVEZyM3NzRzREdU03WDY0VFFqTzVWbHVHM1BMOGNsbEJvWDFfbmpkVnh1SDdVU0dnMzZ1S3lydTU2VG1pTTB2Q3c3YW9ua2lPTFpDS0EyVTIxOU9BZGtvV3RXdEJfazJRRW5YYlUtYXk3dDBYWmlscXF1U1lZQ3FWMTd1TGliS284Q1Y?oc=5"
-   ]
-  ],
-  "FC Porto": [
-   [
-    "El Como sigue cuarto, pero el Liverpool puede adelantarle",
-    "Tu Futbolero",
-    "2026-12-09T21:24",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU2xublRHSlZhQ2VieWZpQVNUTExfenM1MWs1Ni1YR1M3N2NDS2xCamxERmVQSWNRM0hobG02REdoM2xERzJOQU9oNkU5eExaU280Ums3Z3ppWmp0Mi1vLWdHNVdacWpRZVk2bjZKVkVDa2wtemxRZk1pZVhodm1IWEEyVUtzZ1dOdzYzMGtHT0pfd0tqQnEtbVlMcXpSX01mdFlR?oc=5"
-   ],
-   [
-    "Pellegrini: “No entiendo que jugáramos la Liga el domingo a las 21:00″",
-    "Diario AS",
-    "2026-12-09T21:12",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHFKTElPdEo0MHVIMVI2cnlIcE1obkgzZ05wZTE0bmZPaE5pQzZuODJOVnJkV2hHODRGUzNrSHF6dEFfWVhQU0JfekR4SWVMR2hQeDJucE1yT2hYUnV6WEJNRHdITGhzN3lYUlBad2tmNUFVcWpqZmVrcklqZVJVQ1FfcVZPYmFNWjRHR3AyMXowTVFHR0NCWlhRb1hpVFdW0gG0AUFVX3lxTE45Njc5SkdCU045X3R2Y21ISlJzMkktd0tXa1J3OV9xcmZzc3ZsMzJwRTcwZmxjSFNTS1BvTlJfRTdtb3ozeVEtanUzRFNUdWUydTJWTWVORkpsTkFhZUMxNHVTX3owVTAwMVFWZHFpQ2plRHdXZmJudTdOWW5aOHp1aGstSExDZmNza0djMmRCUENKdUtLdnRmTHBPeDlKSlU0RUl4LU9LbWVHY1Qwdlp5bzhHOQ?oc=5"
-   ],
-   [
-    "“El Clásico ha dejado perdido al Barça”",
-    "Diario AS",
-    "2026-12-09T20:55",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLV9vR25aXzJpOTZ3bEQzMnFfMlVaV3I5OEU1VjlURm1uSDJzM3RmYjF4UUp1dlBZbUlfVmxNcllTWFVCR3RpMTVnVVBzcDJXZ19TclBFbGZPU2xHWTVCNUV0SGxZMDlsNEgtWjgwS19GUHJGS25yTW5ycXRBTkZOblhBTFEybWRSRmZ30gGfAUFVX3lxTE5DXzhyUXUtR2prYkhJb2JTMkJQdzgyWGtfMjU2Y1kyR1hmQzE3RVNuQkZ6UEtsUENrOGJLTmlGN1BhaGRlWUktcXNNaW9YS3pjWkszdkdfZjdueTA4aFI5SUNyaG94WjVZVFVORkEtSTFKYktHQWtJNTNOR3JzNHB2S21yeXFDaU1EQXItU2hnakJ2Zmg5Vnc0RmJqWGtONA?oc=5"
-   ],
-   [
-    "Gabri Veiga abre la puerta a renovar con el Oporto antes de visitar Anfield: «Es una segunda casa»",
-    "Futbolete",
-    "2026-12-09T20:00",
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeXowc2JzVGZOa18xQlBXOEFGc2pqd2hQX1NqOHlSaFdvU2NkeWktbnlSMnE4YmZ3UHhQQlV5eG1taEhpNGdkbGVsZ1hMRjlXcWdGd1UyejN6NHVPbktqbUM2aGFwNTJLMEctTG9zNWNVWGlMdVRkNDNMclVwWEZUbThMbnBoVF95SEpwakJBTDBLcklRUU11dkY3QWpJbTV4OTNjbVNfeGJqdWRvZ01TOGx4NHlwV3ltOTZhX2MzOEVBWkg5eHZoejcyckRxTmZvbDNyQVY3bVh3TGlo?oc=5"
-   ],
-   [
-    "Feyenoord 0-1 Oporto: resultado, resumen y goles",
-    "AS Colombia",
-    "2026-12-09T17:18",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM3VjX010UWRhOVJWMjM3bk4zczB1ZG5tLVctWUxPNm9iQnlTb1l1bmNUWGdqaE14ZWhoMlljV09pMGZZTWxwZmpCMHBnVVAzMDI4SGpNV05sN1d0Y1NSX3YwVVNSUU13ZGpxTnlrTEt2Y3hCZE1zN3JqZXRqdno3S1pTUlhqOUJ3TWZOYjVzZ1djMWoxR0g3ZkVQcDU1SlU?oc=5"
-   ],
-   [
-    "La red TEJA abre la tercera convocatoria de residencias artísticas de emergencia para artistas palestinos",
-    "La Voz de Madrid",
-    "2026-12-09T12:18",
-    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVHpxWXlsdFBzd0RFS096M3BSTjcxMUNzRkdfM1B4RjU5cjExTEJmUFdtWGFzUWJBdnVrMHRzMnJWdjRkelFGci1uZy12b2JKSUFpOU95R2NpVmVraU5BVXhDUjdlbjJIdnVGRVZGb0FBTldFM21oc2xwRnUzRjJBbmo2OHZlWWNqQTllM3VwZGFtWnNpb1RsSEFmMkh3MDdScHI4OXoxeVpfOXZxUkpMUkN3MEFjMm50RG1xVzRVNjgwS3BSWHFpZWVZaG84SWtmRks5VjBLdGpieGZPblhoQk9MUFk?oc=5"
-   ]
-  ],
-  "Fenerbahce": [
-   [
-    "La renovación de Manuel Pellegrini con el Betis continúa sumando peticiones públicas",
-    "El Desmarque",
-    "2026-12-09T21:32",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRy1lZkliNTM5emRjcWRjaEhoTVJRbmJXbE1MSm1VRGFhRlJ1amt0c0V3bW9RaDhsVEVsU3JkWDRoRjB1MTVJSUQwRGkxV0lOVzM0WWdpS0JlZWs5RGNidnVMQ2gyQXBkVTctV0w1Ui1IanVBNDBXdEN0c3R2aHFpTFdyb2RoSEp1VUJyV3hDRG9MUV9HX1BYQi03Z3NTdGN5eUZOWU43a2M2ZDZVdFRwOGVaaWNmSmpZdmFBN19oSXY4Q3ViS2lxZkItSmg?oc=5"
-   ],
-   [
-    "“El Clásico ha dejado perdido al Barça”",
-    "Diario AS",
-    "2026-12-09T20:55",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLV9vR25aXzJpOTZ3bEQzMnFfMlVaV3I5OEU1VjlURm1uSDJzM3RmYjF4UUp1dlBZbUlfVmxNcllTWFVCR3RpMTVnVVBzcDJXZ19TclBFbGZPU2xHWTVCNUV0SGxZMDlsNEgtWjgwS19GUHJGS25yTW5ycXRBTkZOblhBTFEybWRSRmZ30gGfAUFVX3lxTE5DXzhyUXUtR2prYkhJb2JTMkJQdzgyWGtfMjU2Y1kyR1hmQzE3RVNuQkZ6UEtsUENrOGJLTmlGN1BhaGRlWUktcXNNaW9YS3pjWkszdkdfZjdueTA4aFI5SUNyaG94WjVZVFVORkEtSTFKYktHQWtJNTNOR3JzNHB2S21yeXFDaU1EQXItU2hnakJ2Zmg5Vnc0RmJqWGtONA?oc=5"
-   ],
-   [
-    "Antony podría no volver a jugar en lo que resta de año",
-    "El Desmarque",
-    "2026-12-09T19:54",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMTVmVFNPT0ROSkZxZ2M2TUY2bVVHdlhkVFhKWnpnOGZTMDVfZ3E1Ni0xTlZpRm96SDZRWHhMLVFGS3JISnF6RTFnekhPeHVTZGVpdkxrWm9vTE12SkJncnhiN0RjODRfXzZSajVwX3E0cXJxSUhObGFYSm9KT1ZlTnp4NnVSb1IyQ1lGRWtqUXhacHVfM0E5Vi1lcndPcGZfWS1hT2l6WkY4dw?oc=5"
-   ],
-   [
-    "Alineaciones de LASK Linz vs Fenerbahçe: Estadísticas, horarios y dónde ver",
-    "Xpectro",
-    "2026-12-09T18:28",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbWFGSVA5QlltRUc5Ty1MVEdzWnlIb0JHcFo1RDNRcWZGdE40eEhwTmFZN3gzcHBObkN4cXozWmg2OHVVVnQ4eEVTeE54NmZkcldrRm04ZTY1MHdTZ01QdzJyOG5wd0FCNGU2TkhtM3JyNUtSOU1oa3UwcjRmN0ItbTJjM3lXbXUwbzU4YndKVWFHcGl1MFZyNUMwelM?oc=5"
-   ],
-   [
-    "LASK vs Fenerbahçe en vivo – Dónde ver online y gratis en HD (Champions League) | All Football",
-    "懂球帝",
-    "2026-12-09T18:24",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tT2ZySFBQWTB4ZGZJOVU4ajRxOXB3T2ZzOEU3ZlFVNmZzYnlpTGRWZDdtS1gzRnpNMVVJbW9seWlOVmVBdXZlcElSTE1BNzlL?oc=5"
-   ],
-   [
-    "Yaya Touré alinea a Camara y Griger en el Slovan-Shakhtar",
-    "Tu Futbolero",
-    "2026-12-09T17:59",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaVVrcDY1TmlCZXJtS20xOVBwTld5SVk2R1NXR2FaRjYzZmF0MUt2MU9iaUNIZWRBaHZjc0NhQ3lGZ3JmTENvbXdISmlQR1pOVlpRdkl5enkxMDNVUzUtSUE2cTRuMFYybDNrWEZPaGJuWE1DcXFGdWRJTi1hYkJpZDAwdUdueHhYbWZMZGtUd3NBNTRiaXQ5Nlh6QzdQSzF3ZTFCZw?oc=5"
-   ]
-  ],
-  "Internazionale": [
-   [
-    "Borussia Dortmund vs. Inter de Milan, por la Champions League, hoy EN VIVO: con Lautaro de titular, ya juega el Neroazzurro",
-    "www.actualidadparana.com.ar",
-    "2026-12-09T21:15",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yeGRONnRiTGpXTWY3anh1RzduYUtOcDlJUGdBT3JwVkM2NV9GQUpoSXl4NXR6M0JVR3NwOTRMQ0trOXVOVVhxdkNuTE9tUEl6UkRZR1FseWpJcVk?oc=5"
-   ],
-   [
-    "¡Otra baja de última hora en el BVB! Un gran perjudicado por Kovac tendrá su oportunidad",
-    "Goal.com",
-    "2026-12-09T20:57",
-    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWEFTNWdSbk9Wc2VKUEVsaFptMThJR1FidFpQWFhXa3FyNGhUNjkyZFZBSU9QcDJVbGI0el9CMjRtLW93N2dQMHg4TTVrTVFRa19pSjFfMk1iRXVhbVppMjMxQjViaTZJWUthR3VCZkJOV1c1U01tWUdfUW5xUUVTZGp6V2tCeW5fMkdsSVdNUW9KVVdUOVU2eklxOE1SUkpoX1dzdkMwMVpMUWVSUDVSbXF0YzhoZGtlMUVyOUQ3aVRWRTdzeC1YVmxSUTd3R2l5SWJRcTNoS1RIZw?oc=5"
-   ],
-   [
-    "¡Otra baja de última hora en el Dortmund! Un gran perjudicado por Kovac tendrá su oportunidad",
-    "Goal.com",
-    "2026-12-09T20:49",
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZ2tvTmV0dHh3eE55S0tEWGc1M2ZoVDVhbU9BMUdEYU1mcUVhSFdvMUc2eVZ4a2dWVGoxZ1RlU0ZLVDNETFk1RG5Qd3p4clJxMVNBS0pFRzhublNjRWZfVXJPYy1XdklXX2ZSc0k3VFVMdHlFT2l1djlVdVMyU2F5UFE4ZU91cFczQTl0WTNTYmVHVExVcnFVZ2JxM3dmNGxoME9yME5McXhIYmZsQVIxZFdHYk1OU1E2bUdDZlhObTlwWE84QmtLQm9mRy1YUHBRclJnZXJ0NThld1VPdmhpSQ?oc=5"
-   ],
-   [
-    "Alineaciones de Dortmund e Inter por la Champions League: formaciones confirmadas",
-    "Bolavip Perú",
-    "2026-12-09T20:02",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcmRFUDJ6MW5GZkxOXzI3VHB0eGZSRnpMTTZ5U1FNb0dHWTZYNHNsbHRVY2g4N3B3RnJ3VnpTaXo0bkF3YVpxLWFxNkdMaTZzMTlKQVlfZXRsVFlzLXNQaGF3Y3F1dWsyaGJ1YXc4VXZDZzFqdEdjd3dzZUp1OHl5ek9Ud1l4VUE4emxaVm91UVJuZHRVWjBLRVdZOXVQdlJDZGZpdWdReTBqSTZhVUt3ZlNRNTF4ZmtyN0HSAb8BQVVfeXFMTk1iVnJ6dWtFYVZubkRmcjh3OVpLMzZ5UkpwQzdJUjg2Q2IzdHNTVDQxTU5HVWxqR045OWFqb1NsVDNtZjBNX1BNVXF5MHhwQkVKUUUtYmFvdUVZallYLUlxckdiRmZGOGxYejVDcWtBSENrVXJ1LXlMdGdHQUtXTUItSnZWQ3BpV3dqaTNKTTdVT1kwcU1lUkVhSXo3LWpzWXZ3LUREcTh0c1paVW9vMnc0VEZoenU1d2NlWGxhVFE?oc=5"
-   ],
-   [
-    "Borussia Dortmund vs Inter de Milán en vivo – Dónde ver online y gratis en HD (Champions League) | All Football",
-    "懂球帝",
-    "2026-12-09T18:25",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IZjRXcGk1ak5CYlY2WTg5SUR2SVUtV0Q5allaM2FkazhOVk5iVHBZdXVGQk5aVGlOeHBNMXhCM3d6WXlfRkNkeDVuTWdUTGdB?oc=5"
-   ],
-   [
-    "Las alineaciones confirmadas para Arsenal vs. Real Madrid por la Champions League: formaciones, cambios y b...",
-    "Bolavip Perú",
-    "2026-12-09T18:09",
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZExtaTFkcllBYXRXbXZnVTZYY2trRTZURUpLNGhzdFVfNVNySmhqLWl3TDg0TjEyTTZ5djJUTVZTbm8wRVRyNnFaVzBOZVRwaHdNQkNsdURtUVFfenQxMm5wdjdCbGUxUEVBaV9weDF1NUdGRkJZVThvbnZaTUFERWtMa2lDNXBkaVQ2X3NuN3dGQTExT1g3SE5HTDVGT0hyZC03eGJvWjNCZ2J6Y1Blay1WeE5HdmJnd1UtMTI3VXA1Tk03UDh0RzZ5VjM1RHFEY19QU283OW56YUpNZHEtUzFR0gHnAUFVX3lxTE0wUW1KNVpueF82T0U0MjF2MW4wYlZjZmhkbk85ZTFkUVNMRG94ZC1vdWNDSFgxUEs1RUIwNDFvVE5jejVjbTY0NHdpQmtvcVo0ajZFLW9FVWREUUZjMjlNVDAyNTJ5Zml6bERLTVRFOGduOTRKRnA1anpfVEVEY1dGcEk5dDl3SzhHV3ZFOWZFT1JNbmt1QWoxTzNUV1pkV1FEMjV5dE4zSEQ2UTR6SHNaMUM3X3JrMWdZTFJ"
-   ]
-  ],
-  "LASK Linz": [
-   [
-    "Pocos saben que Guillermo Almada ya decretó la TERCERA BAJA para el Club América",
-    "TV Azteca",
-    "2026-12-09T21:49",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS2tNMlRERWRpa0RVcmhLQi14V2dOWFZhZzZDOFI4UFdjc0N0aU4yUzVicDRLem1JbDk4LVdWb1ZoazE3Vm1maE0xbDdZOV9LMkxtUFRBYko3Sk5ZQXFHQU9SajBacDdrNHFDMFhGMEMtTnVPaEdpQjQybEVjNG5RNkd5cUFLaHVraUJSaVFFM0xfSVE2Z1BWVW5ZU0hvd3FhQUhyS3cyQ2hHc3hJNVdGaGM0MkhWR2w2SGY2Wjk0VXZKWE01blVBMg?oc=5"
-   ],
-   [
-    "Con Julián Álvarez, el Atlético de Madrid visita al PSV por la fecha 6 de Champions League: la agenda completa",
-    "Infobae",
-    "2026-12-09T21:35",
-    "https://news.google.com/rss/articles/CBMilAJBVV95cUxNdHlnQjNiOUQwdlc4ZVlfWGQ1aEpaMFpCX2JGalpzYWxZZ0xka3lnN2lKX0QzZHAwbURmcU5aOUhfYXRSQnpJdW5OczRsQXdFQWNoVWpVcldVZ2laWVZab2RhTS1Qc0FPRWptZnMxTERoTm8wVnpWSWE1WUVXbnc2dnpidFo4RW5uQ3dXUFFfWk1iLTRaclFpRmJ6ajc1MVJaMDNjeHNqRzZPUkkycEQ0WVBZME1kYzhCYkJEaDV5c1dtaUZCQU1kRlB1Mm1ZTTdCUHJOdUxmcUNueGo5aW1aS25DdnZVdnlkeUFkWU1zOG5KTXh0elU1QjV6RS0tZk1HcXdDcUdPSmFxb1kzN0VOa3g0WGPSAa8CQVVfeXFMTVBvRlJ5VWpKU0R2RDFZMnFuU2lVMWRMYkU3a25hdFh1ZGR4S21TclVraU5XbjR3dV93S1pCc2lDeXQxelMtWFJCcDRneS1UTVJsMjBVRm1PTi15RXNjUm9Kcy1JZnlzR0xHT2RBaHdOMENUR1BkMWZ0b25jZUJBTS1lRHA3UXdRRXJ"
-   ],
-   [
-    "Atlético Nacional tendría una inesperada salida para el 2027",
-    "Deportes RCN",
-    "2026-12-09T19:12",
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQlNRQWNRTXF3X294UEdhY2U2VHdIaDRTcVpRbUZPVHhCU2dVQ2J0VkRMMnFwalk1TzNSb05xa1czc0ZYbVdaT0U4R1kyRXBmd09QWEpFcDhHaFJnaHA3MlVqYWJPZ3p3Tnhaa0VFejY0RE9BQmJXRXRvY0NIUjBwSzZkTkVXaEJPdGQ3WGhrUVVubGJMX3Z4ZTdhOUdYU0t4anBBNWRoS3I1cmF4T2pZLWtYVzRsMlNhdms2Wl9ib3Rta0VOazd2TzZjbm9qZ9IBzgFBVV95cUxPRnFaNFBsNE5NSmMzakxoeEI5b1QxcHI4RUFuODJjdUJTbHd6eHJMWnRCb29OYV9IdG9QaV80RWh3d1F3OE5aeGh4cUluS3RKR0VJVXZvQmpEZ1dMYWdCbWxTM0hTb2FTUU9vaW5Hb0hBYkpFbFJabW5VYTJCT1VBM0lJdDNhOUJ2YmNqZXJGOF8yWHE1cTd2Q045RjZ2ZEhBVldvVmNyVFBNb3ExWVNIN3ZwM2F0R0lITzR0cW0yOWN1SjJ5cGViR1JnaXN3UQ?"
-   ],
-   [
-    "Alineaciones de LASK Linz vs Fenerbahçe: Estadísticas, horarios y dónde ver",
-    "Xpectro",
-    "2026-12-09T18:28",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbWFGSVA5QlltRUc5Ty1MVEdzWnlIb0JHcFo1RDNRcWZGdE40eEhwTmFZN3gzcHBObkN4cXozWmg2OHVVVnQ4eEVTeE54NmZkcldrRm04ZTY1MHdTZ01QdzJyOG5wd0FCNGU2TkhtM3JyNUtSOU1oa3UwcjRmN0ItbTJjM3lXbXUwbzU4YndKVWFHcGl1MFZyNUMwelM?oc=5"
-   ],
-   [
-    "LASK vs Fenerbahçe en vivo – Dónde ver online y gratis en HD (Champions League) | All Football",
-    "懂球帝",
-    "2026-12-09T18:24",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tT2ZySFBQWTB4ZGZJOVU4ajRxOXB3T2ZzOEU3ZlFVNmZzYnlpTGRWZDdtS1gzRnpNMVVJbW9seWlOVmVBdXZlcElSTE1BNzlL?oc=5"
-   ],
-   [
-    "Lukaku se encomienda a Pini Zahavi para salir del Fenerbahçe",
-    "Tu Futbolero",
-    "2026-12-09T17:27",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaVZBUFZRZUJtVTl6dlBRRTUxWFdwLS1nRzQxcV84b09EYlliLUFaUzZJdXRNaXBMRVphQnpScEVnMWZkSlNsaFhiVnJablBaeHFjdkR2dEVFMmRrc2ZaUXlKdVJMX2ttbFVWOFVISDltY3FnVlBzYVNWc3BlMUk0c2YzbmFyWWxpbnl0eFRxUlNXRWJUNXcyY0t4T3lYbnJGUUtjaU1fbXY?oc=5"
-   ]
-  ],
-  "Lens": [
-   [
-    "Lens: Bulatović e Ivanović titulares ante el Bodø/Glimt",
-    "Tu Futbolero",
-    "2026-12-09T19:57",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPckFzdUdwekNjZldLUnFLaWhsRk1LNktzYmMwbnRoT3FWQ19xSjIwMkx6U1h4SG5xMVVWWlpwaXNMNVptRlJsTkZlLVJNWnF5VWliZVBXajc2WU9HclVWNzk3b3U0WElmcDdBN3RwdnVJNXdJZEJuSnl6VXI5S1lDZTJjNkVVNUg3aUtfOVgxMGNJaUk0cFdwbFdfUnowMWc?oc=5"
-   ],
-   [
-    "Alineaciones de RC Lens vs FK Bodø/Glimt: Estadísticas, horarios y dónde ver",
-    "Xpectro",
-    "2026-12-09T18:37",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxPTy1lZVRFTk9vek9OeXh2UXluMkg3R0J6WmVEY0hiT25Ia1hrQ2Q1bk1NenpfTEJnUEpSOWhDdEFsa0VQMlhmVHFCeTM0NFUyTVRYNmJyV0E4SzRkVWxXcFktd0ZVNTFrdUxVdGMyTkRzQUt3N0pLenlweFY3T1hDZ1pvVTdZejZYWWJPZHBKblRqbkFsRmtUSlZKS1EyUQ?oc=5"
-   ],
-   [
-    "Así es la hoja de ruta del Sevilla de cara al mercado invernal | Zona Mixta",
-    "Howl.Link",
-    "2026-12-09T17:32",
-    "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBzVDN1Y05UTkVRTzljcWpqeXJ3d0F4TExMTEVQdHJiMGlyS3c5VEpfLU5TZWwteTNrd0VB?oc=5"
-   ],
-   [
-    "Armando Obispo se iría libre del PSV el próximo verano",
-    "Tu Futbolero",
-    "2026-12-09T15:04",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa2RmYzBzdE5FVVE1M3IwTzlGczZYVFhJdDZYVFhxMHh2eDg0MFJEQ0MwZ3VjUExoV3Z5OGdpNUNpOWZHbm1zbUk2M0xPaE1oZXVZWTl4aTVJeEJReTNIbTMzWWVnSDI0Z3NOUkxhTVNRYzRMbDRkck8zVkJRdlRqdHdVNnFsMmE3TTVyX2F1VW9XNTYtN0JwaXdQSjBrOVRw?oc=5"
-   ],
-   [
-    "La Comunidad publica las fechas para la convocatoria de la Prueba de Acceso a la Universidad de este año",
-    "Espacio Diario",
-    "2026-12-09T12:42",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMTlhRFdEdGVLWjEwZHliRlVoaDF0LU1VNWp0QUl1RmpaQ3BrcVpSOFpIMUlVS185SXFrV3F3bFZlV293R2NDN3Zfc0k3UHJlYjh6Q0I3QWQteEs5OEt1R3l2MUxsSmpvZnRFVzVodWtkaWlSeWduOWMwWVRPaGlnZm14T2RhVU1XcGJqV192NjlzSlluRTJDZDlBZ19vdE1IQ3pXNWFLYXE1Sl9CZjVKb0kweFE1dVVVQ0x0TFVUOFdUblMzREFVYjBCZw?oc=5"
-   ],
-   [
-    "RC Lens - FK Bodø/Glimt | pronósticos + mejores cuotas | 09.12.2026",
-    "Futbol24",
-    "2026-12-09T03:08",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxONm1wYi1vX0NTTkFDN1hIVTVhVlNzT1ZiVWtyVzdsU2lSOWttS08yVFhMU1hFaDExOENFOV93RVRJV3dXOFlJSkZlQ1JuYi1SSGhuYW9aZUZJYnI4cmh5Q1NZam1udVZmV2ZpNDRuekRFVVVFcmtrY242NHM3Y2xQZVNOLWhZUWJfdTZlTjJWc0xXR1NENmtnSWVKSE41cjFpWmQtdA?oc=5"
-   ]
-  ],
-  "Lille": [
-   [
-    "Pronóstico VfB Stuttgart vs LOSC Lille: análisis, cuotas y apuestas",
-    "BetMines",
-    "2026-12-09T21:07",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcHA5MWNHOUdlQktGYllpakJTWk1YblNKdVlYZmtTbGxVeUNvSlpkSmcyWnVoVWQtSGhrN0xPUDdYUjI5bWFqSno2bnEyS1M4eEQ0SXNXMWRjMUdQQ2pER0JNanN2QVhQd1R0UDI1OHRPelljcmVRRFV4Q0ZEWFJYY1ZUblFHcGRob1lOUHFaTWpvRC1OUkE5REtYbnlDS1JGeWJOSlVxWXpyOG9hQm9aQ0lraWdTa1ViNm1sblZ6dHk2NE12bVY5RWtwVzFEU0hwQ1hv?oc=5"
-   ],
-   [
-    "Ethan Mbappé, en el banquillo del Lille-Stuttgart de Champions",
-    "Tu Futbolero",
-    "2026-12-09T20:35",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa0E4YXlEendKeEFNSFVUdFUtOXhyZ3FNc2JvRm5TQ3NCUWtjdmE4RXg0dDlvVk5fOGFaM2JJc0IwV0NKSzhNVTR5UkFwejVmU2MwZ0Q4VTE2Rm9tTEhSd21ETE9JY1B5bnFNUmpfcDFaTmtYQzJuLTl5MlNxZE5Fb19ocjlScEdpRUJLZ0lwT2E4cTBXMGN4R0pMV01tM3lQOG92by03am0?oc=5"
-   ],
-   [
-    "VfB Stuttgart vs. Lille, hoy en directo: ¿Dónde ver el partido por TV y streaming?",
-    "Goal.com",
-    "2026-12-09T20:09",
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN1BGQjFNN29td281OTNVX0YtTTQyUklLUUZaTWoyZkNXc1BoX0tCaVdKYThBd2NvbXhiYnBUWFZrbGtsR3JnVWdTTEtVRXJxWEtBZV9tNE8xbkstZzl2ZXJUSVVjcHpuTmlHc2dzSXVDYlhBMXJUMDBpcG1iaElXY19MSzR0OGdCblFqUklFSFI3NWZHQ2lVWV9nbXRRa2ExVDFpLTVTOWQ1V3NqMDFNSVh5b0RBMEc5aUtJZWNSYktJOFdZWEZrdTQweGQ2dw?oc=5"
-   ],
-   [
-    "Antony podría no volver a jugar en lo que resta de año",
-    "El Desmarque",
-    "2026-12-09T19:54",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMTVmVFNPT0ROSkZxZ2M2TUY2bVVHdlhkVFhKWnpnOGZTMDVfZ3E1Ni0xTlZpRm96SDZRWHhMLVFGS3JISnF6RTFnekhPeHVTZGVpdkxrWm9vTE12SkJncnhiN0RjODRfXzZSajVwX3E0cXJxSUhObGFYSm9KT1ZlTnp4NnVSb1IyQ1lGRWtqUXhacHVfM0E5Vi1lcndPcGZfWS1hT2l6WkY4dw?oc=5"
-   ],
-   [
-    "Alineaciones de Stuttgart vs Lille | Champions League · 9 dic. 2026",
-    "YSscores",
-    "2026-12-09T19:46",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwTm9YemRwYUstOTI5RjhYLV9PajZZREllMHpJWHJ5aGU2bmxRVDRMTVZXV0FHbEpFV2c1N3lFcERSV3RQRk54b08zbkg4cHdXRllZQXRLUTRUQTFKMTBrMm1zMXYzdWl0NzhpdU9XS2gzOFpwbU1OMklR?oc=5"
-   ],
-   [
-    "VfB Stuttgart vs Lille pronóstico — Champions League — 09/12/2026",
-    "Apuestas Ganadas",
-    "2026-12-09T19:14",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdEpnU2xXR0l1aDd2ck1Xa1RiQm54NDFYQjZYV2JuNS1sQ3htZ2tsRW0yV2RNY05GNTBvQnRmaXlvSFJIZFJqMWh0UHRSWHIteWUxNkRYbV9wZEpfNDRaSzBXelpud1ltdENORjJsZzJyT1Nqc2xqSUtpNGwwMmlFTmllSQ?oc=5"
-   ]
-  ],
-  "Liverpool": [
-   [
-    "Alineaciones de Liverpool y Porto para el duelo de la jornada 6 de la Champions League",
-    "Bolavip Argentina",
-    "2026-12-09T20:22",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMGt3SEc3M1VtaE9wVkNZeGU2X19XNnFVcGJxeXZJeEhPY0VEcmd6UHNiRVNSMmtfalRwbERiZ255andKTzZkcnpHWXRCa1JhUFgwRG5HejhoZzFPMktUUXhGU05TSGtRY2lpOG1fb3o0eE0tckpfRVA0bFZQWENBenNubXBLTVRSRGgzY2RhSzRJVk8xNy00QWN1LUE4LW5yZW1kbXEwN3lRS21DRTFoSzlBVlEyWmZmOVNTaGxaWFVrSjUy0gHKAUFVX3lxTE9OLVlxZUVIMl9Md1NIWGMxVE9rMnlxRFRzMzg3LUpfT3Etd1pzdVRodWlrT0RBb1otWmFGRlRCd3UzamZaQXlaa0tDYXcyaHBxazlCbEhtRFpNbFptQXFVTE00ay1NbXg2LW4xZHE2c0UxeUNvWlNBbVNPYlBWWF9nb3AyQ1NjRUNYeUJrQ3dSbnRHbW5uN0cwNFU0M3NoVEJsNERxbHBwOVlyQlQ0cUhDaEtrbzg4VGk3eHZQcnA2OVhMcWIzN3FYdmc?oc=5"
-   ],
-   [
-    "Liverpool-FC Porto: ya están los onces de la jornada 6",
-    "Tu Futbolero",
-    "2026-12-09T20:16",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSFpmQXY3Wm8xc3htVGI2V1UyUEY1bDRONVNEb0ZNMUc4WEVzSW1zN3FjaHF4SkVsNnNQZVBCVk9yR0Z5amtjRDh1MmNjWTRMMkRIWDM2dEV2N0lYSGRVekpJNXY3NnVRcVZSd0tUUDNPSDdidGx4TmtWMnZLVzl6Z29qQnZKdzlub1R5a0RDX3J1YnUzMEd0ZUpyMHktV2s?oc=5"
-   ],
-   [
-    "Alineaciones de Liverpool vs FC Porto | Champions League · 9 dic. 2026",
-    "YSscores",
-    "2026-12-09T19:47",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE52cVk3RElOQXp1emJNSFFlLXBqZUZTSGVQOHdNOXlIc1ZnUXpfOWZlV3d4emRfbGx3ZE16RHZPc05vbG1VNDIwTWZsVF9WMWdULUMwNkt6MjEtSFUtVXc1RW9uamF3UVdQUjJNbWxfTHhtOHZjUHc?oc=5"
-   ],
-   [
-    "SANTI GIMÉNEZ FUERA DE LA LISTA ANTE LIVERPOOL",
-    "Diario Basta!",
-    "2026-12-09T19:38",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTXFCNHRoTGNoYlF6bTBHcEdSdHJkdFlkd2NoWG0ySFlIVktha2xWUWhxRFRsOTRCZVRSa0QxQlJhSy1kZHEyR1ZNXzZtN1pqTF9VaXNmZWNZekloMU44SS15SnoxOE1YX0JfWTdYZk85b1VnRU1kN19IakRTc09UVHRCNGNicmdlamc?oc=5"
-   ],
-   [
-    "Liverpool vs Porto en vivo Champions League 2026: goles y resultados en directo de la fase de liga",
-    "Claro Sports",
-    "2026-12-09T19:00",
-    "https://news.google.com/rss/articles/CBMigwJBVV95cUxOSEtlSFpPYmNzN3luTnZ6RENScXFQbjFxUFNKSHl6VXZsU2lXZWlRWjVTRmR6b1BYZ01mb3dYbGxSWlhrTzY2QUt5bjBLNFh3b0FOVFdfNjFNSEJCM0pCSVFOTnRaZlhVQ05sVVQxZ21KTXpUMjVGdmRTTU9USE90bzdZMTdCaUtLYWx2V2t2WllqZWNOdDBkZ2pFTGxZc2hGSlNOa2NVWGNacm16aEw2XzJxVlpGODJJSFRsaE1ZSUlSRDlXU3ZpanNqNkhUazRQeHJ4LW43T3lXczhRU2I0djdtbnRzVXRYXzBVT1dsNE9EU19OTHFtTXM2UFFSVVVsV1R3?oc=5"
-   ],
-   [
-    "La preocupante razón por la que Santiago Giménez no juega el Liverpool vs Porto por la Champions League",
-    "Juanfutbol",
-    "2026-12-09T18:22",
-    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVEd0TDNzQXp6SjdyRHpIX1ZhS2VYeXREcFJuVjNNalNvM0V4SmJGTzE0aHlzeE9tQ0YtVmh3TDR0enNyUmlTMk5vSGEtalgtaXFfazJTUFozdVhSQzFNSDdvME5JM2pkcWpvMThZajh0czZNLXRqaHFfeXpWQy1jRVo4X0lCQmxacXctZWVHQ29DN09zNm00S0JZY2hmQkdkYmEtUEpTXzJKYTFycUVvcnhnb3cyMVJYcTV2MWdSQ3JYdUM4dEc2MlBMdjhMRWNOSlFNbGtzS3FYWEtma1RSRlZYZlNBOXkw?oc=5"
-   ]
-  ],
-  "PSV Eindhoven": [
-   [
-    "Baena, cambiado por lesión en el minuto 31",
-    "Yahoo",
-    "2026-12-09T21:45",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZTdYV2pIdEJldk1oVF9HcjFaR0ZPaldoLUVPLXYtWGRZaloyaDJhQjkwSVlua3g0dlVaQ1U5Q3B5QkluUEd5aXFpZGNMT2h2U2hIZnhRSUprX2Z0aVBhVElUMHJnRFBCY2xnXzM3bl94UEdQeVo4WFVHLW1fUmNrbkV2V3FNUzh5cUFwRDZoTjBMcGFpdmYtWQ?oc=5"
-   ],
-   [
-    "Ricardo Pepi vuelve de lesión y arranca ante el Atlético en Champions",
-    "Tu Futbolero",
-    "2026-12-09T20:43",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUHFsYnhkY3d3RHp4bDJjM2t3UHgwRVM5Q2F3cnJGakY1RjVobmpnNm1wemt2X3RJQjRBMk1aSXUyXzA1MFJMSU5tbGVGcEpCbjUtb2U0UnB4RFVnd2Rlc2cwaTNVWGM2bXlPNTA2dXdTZXN3NHZrdzMwQnJtUURqa2ZQbmRNZENCcXhvMDdMWW5abzczVkNUN2trV0lYX1pmQWhWY2I2X0M?oc=5"
-   ],
-   [
-    "Alineaciones de PSV Eindhoven vs Atlético | Champions League",
-    "YSscores",
-    "2026-12-09T19:59",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbFdmUG51cjdmWXlhUVZjQVFSQzFHblhaQWpIUmNhaEQ1cVBZc0FWd051WEw1NnlRWnRNMGs3NHpTQzV0SVVwN3BUSGtBLXllc1hXVjVyUjlXVVd1MUQ3MUQzcjNsc1oyVjBLaVpFcnJkNnJNUHZxVXhiVDVvRDdfR2hULUlnb2JsSFpv?oc=5"
-   ],
-   [
-    "Atlético de Madrid visita al PSV Eindhoven en la Jornada 6 de Champions",
-    "Ruptura360",
-    "2026-12-09T19:00",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUWpuNjEtRHdqYWZkMkI1V3ZZLXNFWFZreTUwa1hhNkpmTzJyWjkwQjVhT1VsdlFaaFVjWDk2S0VOTjhVX2hqc0w2NHBrUW5URVJBZ1FMZFBfeVQtMzRGTFJ6NlpyMFRZMXBZX0ZzbVZzUUphVlRTSUVoTkFUekxfVnRnMVVJZVBtZmZ5MzNvb0x0QQ?oc=5"
-   ],
-   [
-    "Posiciones de PSV Eindhoven vs Atlético de Madrid: Estadísticas, horarios y dónde ver",
-    "Xpectro",
-    "2026-12-09T18:34",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGlCVnZDU2dwanZPWGg2MWVUV0RnMDFTQlNoYmk1eUlIVlhCNkFQRG9GaE5UcG1ON2xoMzg3Vk9aZHhmWGlVZVJJekdIUFZEc29lVmVadjJndGVoMVVENXVlX09fZllXWHc4WGt5RzZqMHN1bE5XN3o4UGxaX1BCekg4Qnk4a2ttS2tUWDk0MF83QzJQSko1WVYwYmRTQ1hOV2JQMzV4Rm42Zw?oc=5"
-   ],
-   [
-    "PSV Eindhoven vs Atlético de Madrid en vivo – Dónde ver online y gratis en HD (Champions League) | All Football",
-    "懂球帝",
-    "2026-12-09T18:25",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xSUoxTmJTY1BFanNWUmVQNlQ3S0k0OG9QTFRPT3lJMXN5MTNwT3hfUE1sTGZPdGY1ekhGZ3ZSSG81OGc4cGR2VGRGOThmSF9P?oc=5"
-   ]
-  ],
-  "Real Madrid": [
-   [
-    "Dónde ver el Arsenal – Real Madrid en directo por televisión gratis y en vivo online el partido de la Champ...",
-    "OkDiario",
-    "2026-12-09T21:53",
-    "https://news.google.com/rss/articles/CBMilgJBVV95cUxPSVBtVzJhSDRDOHkxLTdIQXlrVGp0NDh5REdoblR6TExYZ1J1c1JubE5LVEF1aTd4Ui16dzk1ZU03RHM3VDJMX0tkUm45LTV3ekk4djNaT25id0psMHN0SlhxVjRxLXRfeEdiM24xemZsSmQwcUpmV2p5d2hlTnd0Y0pRSVJkNUNCRDZsNGpDZllOc25faG9Xd0dyX2Vrak81R2Z3bDY4cE5hTk9namYzQWpFTEVJckpKSkxiNXRmOTJZclRpT0JXUkFsVkxmd0F2RlB6Vm0xOUpoTEJBNjJYWEFaSFpUcFJEdTh4YmpVMjBHblZPYXF4Y05IVXd6eTMxNXhRT0h4NXJ6U2cwaGRvQ0NJTHZuZ9IBmwJBVV95cUxNcEIyajg5Z2g1d3F5Q1VsOF85WWc5bGtvVDc3MzVWeDQyYjZsV3UzX3VTUmVaaDl0RGhaT3hxWDFyZzZlUjdqNEkxVVVIbElpRW13Wng1Tno4YXpJc0RQejU4a0JCSGZtN1dVT3k3M3RmUHUxc2cxdTdEZjFPYmU0Y2ZYdVRYTXZ"
-   ],
-   [
-    "Dónde ver partido Arsenal vs. Real Madrid EN VIVO ONLINE por la Champions League en TV y streaming",
-    "El Comercio Perú",
-    "2026-12-09T20:56",
-    "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdUR6LXVJckx5ekl2TTZ1UkxfYktVbHZ2VzBZRXBFRTV4V19yaHdIcktpNzQ4NE03TkZlclYzdGhlNkVGOEtXbG1IRmVvQUFYZ1p1bzBjV1pYR3NpZTk2OUhxTGF0WlJDWEdYdzc1Zy01RXRBN3AyczVlM3JLSjRYQW5VUEgtNDlFa2xHSjFyV0pJYnNlRE1XMmxuSkpYY1FwSUllM3BCaE1HMnAtN3ByRWs4OEJxeVZlanVGRTJBdFB2NEdFMkc4ak9vS3VyZ2lEd2cyUVd4QWlkaUM0RGdxUGdKelpONHA4LUo2cW00V0ZNMWJmcGlPR1JEeDBVejIy?oc=5"
-   ],
-   [
-    "Jon Uriarte: “No se puede poner en duda una institución con más de 125 años de historia”",
-    "Mundo Deportivo",
-    "2026-12-09T20:05",
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQclhhMkNIVmxadGtNbXJpZllvLU1SUE9mZlFfeFFFUEg4REs2YlY2eTRib0JsSUlpUmpsb3Vic0g4MmItYmZsOUtQMk1EbkNjU0ZPYnYwQ2U1b182aGU5T2J2RjdhdWVJX1hwdDNrZ1ZJczBISG8zZmYwTEVIVGJndnk0dWM3VnNBaDFyU3hhbVFwcm1KSXZIaHRXWXFfZ0NKSjFaNkJFTEFrSDdvcWlDeHV6TEhsUVQ4T0ZaS0phSHlqY2J1WVJKdjZwT080eknSAdwBQVVfeXFMT24zdnh0SE5BZlR3NWFXa2d6R3M2NmMxU3ZZLXlVS0VtRVpJN3NfUm05dXFxNV95dVZraUlQWG5WVjdKXy1NOFhjX2MwVXNEODA4OGxVWGtmaHZqdWNuRU5fZnU5Sk50TWFpcFd6enhBcjNOVHRta3BBck1pSDhNWERFVWtFSFhBeFNEN0lHMzlfOU1rNzdGbHVrazBKa3lFaGhlQUZfemVoLTlIaUlXQ19SWl9pOXdvYzRqOVVEZzV3SElyaUlpa181LTZDdzN"
-   ],
-   [
-    "Arsenal-Real Madrid: exigente salida en la Champions",
-    "Real Madrid CF | Web Oficial",
-    "2026-12-09T19:53",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOHFDNF9hTXRqYXJld2RXZ2xwWW5MdDI0aEhzNU00RDM1Wm0yM3NTR2RqS01KaHFaS3o3OXVtSjFxbk9kWkhfdmRaN0Y2eGlOU0o2S2xsR2RoamtQMjVXUDlqa3FkX2tyMzZILVY2ajVzZ2xYckZrRmU3bWFpMS12TmZmVUc3WU9TWlBxN3RVc1djZGpKbUdPcUVlRkd0d2tsOGVtOENwdXBYN0pFcU1ZVUJVWWZKX1o0Qy1DT01XOGFaSm9hQ3c?oc=5"
-   ],
-   [
-    "Alineaciones confirmadas en el Arsenal-Real Madrid de Champions League",
-    "Sport Aragón",
-    "2026-12-09T19:46",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNDBUTkN0dmJJMEpmSGFnVElyOGRxdDA4STBSVEpfM3hrVTlHb3lkUndCQnNvZ1lrRExvX21zbGhDSnkzQjdoVDVKb2dOaDJ3am55eUpNd0ZQQlFlVE5vR3VLekRSNV9IUXl1eWlkTUxLWVVyem9MY3FQZ0h4UF9RYVlkVUNxdzZId2ZybjROVjA1VnZydkZ1Sk1Ra1R6SzlDemJqLVNaMWZpQlBVVGwtWUtaTzZsTGJVTVlGOVVCbFp2ODhHMmc5Zg?oc=5"
-   ],
-   [
-    "Alineaciones de Arsenal vs Real Madrid: Estadísticas, horarios y dónde ver",
-    "Ruptura360",
-    "2026-12-09T18:30",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdmpmVWMteG9rQ2J2dWZqUjZJY3piYTdIWHFWTFExN0lPOUNjM0tOSjR0Mk1LUDY0bjZPYVBxTWdPeURnY1pMUkM2SV8yYlljRDQ0aW1QUGF1SldkS18zOS1SX2h1UDJocEhrYi1OWnFhVkVpeEhibTdibFF1c0k2WTNNbDhRNzl1M0Y3X1pGNUJZVW1wUlJhM0JzTVJPZXVhcW4w?oc=5"
-   ]
-  ],
-  "VfB Stuttgart": [
-   [
-    "Saldo anual tras una estación excepcional de aguas bajas",
-    "Noticias de Cruceros",
-    "2026-12-09T21:48",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUGp2TzQ1WEZ3SmlLejZ3R1VOZ29Ca3ZVYm11d0FJcUVMX2M2Ry1ES2x4Mm1FaWRjdkdUczhCdVY0U0xkODJyd09PSV9nX2tiWkVleDdHWkZGZjBGNURsZ1BKQ0lMSGhic3JMOWJldFpjQjRGM3k0a2d5M3c4REFxREQ4X1JiQnhpZ015VW9vNzgtazZJbVdUaUdsLU9XR1dK?oc=5"
-   ],
-   [
-    "Ethan Mbappé, en el banquillo del Lille-Stuttgart de Champions",
-    "Tu Futbolero",
-    "2026-12-09T20:35",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa0E4YXlEendKeEFNSFVUdFUtOXhyZ3FNc2JvRm5TQ3NCUWtjdmE4RXg0dDlvVk5fOGFaM2JJc0IwV0NKSzhNVTR5UkFwejVmU2MwZ0Q4VTE2Rm9tTEhSd21ETE9JY1B5bnFNUmpfcDFaTmtYQzJuLTl5MlNxZE5Fb19ocjlScEdpRUJLZ0lwT2E4cTBXMGN4R0pMV01tM3lQOG92by03am0?oc=5"
-   ],
-   [
-    "VfB Stuttgart vs. Lille, hoy en directo: ¿Dónde ver el partido por TV y streaming?",
-    "Goal.com",
-    "2026-12-09T20:13",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcHJmSE1qdFVTUlo3SzhpY0laaGlLaFlhS3pLV2pobE5WX05FTTZNOGYtbjd3NHN4cXNabXQ3N0FvQmc3VlVRVWd6RWY3d1gxR0ZhdVNlRWpjV0RubzZCWUxkNldNOUVXeThYYWFQNEtJd1AwUThJbHNIbDhiVkJkcXN1MmY0OVgyenQxc3I0WWhYUHRKd25VS2ZsTEl3T2g0cm9IVS1pbGVqemh6T3FEM3g5VGRlSHdLZnhWNFZRS3R1cGZiYkZYSnh3?oc=5"
-   ],
-   [
-    "Alineaciones de Dortmund e Inter por la Champions League: formaciones confirmadas",
-    "Bolavip Perú",
-    "2026-12-09T20:02",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcmRFUDJ6MW5GZkxOXzI3VHB0eGZSRnpMTTZ5U1FNb0dHWTZYNHNsbHRVY2g4N3B3RnJ3VnpTaXo0bkF3YVpxLWFxNkdMaTZzMTlKQVlfZXRsVFlzLXNQaGF3Y3F1dWsyaGJ1YXc4VXZDZzFqdEdjd3dzZUp1OHl5ek9Ud1l4VUE4emxaVm91UVJuZHRVWjBLRVdZOXVQdlJDZGZpdWdReTBqSTZhVUt3ZlNRNTF4ZmtyN0HSAb8BQVVfeXFMTk1iVnJ6dWtFYVZubkRmcjh3OVpLMzZ5UkpwQzdJUjg2Q2IzdHNTVDQxTU5HVWxqR045OWFqb1NsVDNtZjBNX1BNVXF5MHhwQkVKUUUtYmFvdUVZallYLUlxckdiRmZGOGxYejVDcWtBSENrVXJ1LXlMdGdHQUtXTUItSnZWQ3BpV3dqaTNKTTdVT1kwcU1lUkVhSXo3LWpzWXZ3LUREcTh0c1paVW9vMnc0VEZoenU1d2NlWGxhVFE?oc=5"
-   ],
-   [
-    "Alineaciones de Stuttgart vs Lille | Champions League · 9 dic. 2026",
-    "YSscores",
-    "2026-12-09T19:46",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwTm9YemRwYUstOTI5RjhYLV9PajZZREllMHpJWHJ5aGU2bmxRVDRMTVZXV0FHbEpFV2c1N3lFcERSV3RQRk54b08zbkg4cHdXRllZQXRLUTRUQTFKMTBrMm1zMXYzdWl0NzhpdU9XS2gzOFpwbU1OMklR?oc=5"
-   ],
-   [
-    "VfB Stuttgart vs Lille pronóstico — Champions League — 09/12/2026",
-    "Apuestas Ganadas",
-    "2026-12-09T19:14",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdEpnU2xXR0l1aDd2ck1Xa1RiQm54NDFYQjZYV2JuNS1sQ3htZ2tsRW0yV2RNY05GNTBvQnRmaXlvSFJIZFJqMWh0UHRSWHIteWUxNkRYbV9wZEpfNDRaSzBXelpud1ltdENORjJsZzJyT1Nqc2xqSUtpNGwwMmlFTmllSQ?oc=5"
-   ]
-  ]
- },
- "news_gen": {
-  "Arsenal": "2026-12-09",
-  "Atlético Madrid": "2026-12-09",
-  "Bodo/Glimt": "2026-12-09",
-  "Borussia Dortmund": "2026-12-09",
-  "FC Porto": "2026-12-09",
-  "Fenerbahce": "2026-12-09",
-  "Internazionale": "2026-12-09",
-  "LASK Linz": "2026-12-09",
-  "Lens": "2026-12-09",
-  "Lille": "2026-12-09",
-  "Liverpool": "2026-12-09",
-  "PSV Eindhoven": "2026-12-09",
-  "Real Madrid": "2026-12-09",
-  "VfB Stuttgart": "2026-12-09"
- },
- "news_ts": {
-  "Arsenal": "2026-12-09T21:04+00:00",
-  "Atlético Madrid": "2026-12-09T21:04+00:00",
-  "Bodo/Glimt": "2026-12-09T21:04+00:00",
-  "Borussia Dortmund": "2026-12-09T21:04+00:00",
-  "FC Porto": "2026-12-09T21:04+00:00",
-  "Fenerbahce": "2026-12-09T21:04+00:00",
-  "Internazionale": "2026-12-09T21:04+00:00",
-  "LASK Linz": "2026-12-09T21:04+00:00",
-  "Lens": "2026-12-09T21:04+00:00",
-  "Lille": "2026-12-09T21:04+00:00",
-  "Liverpool": "2026-12-09T21:04+00:00",
-  "PSV Eindhoven": "2026-12-09T21:04+00:00",
-  "Real Madrid": "2026-12-09T21:04+00:00",
-  "VfB Stuttgart": "2026-12-09T21:04+00:00"
- }
+ "avail_gen": "2026-12-10",
+ "news": {},
+ "news_gen": {},
+ "news_ts": {}
 }
