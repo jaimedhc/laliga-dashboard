@@ -123,19 +123,6 @@
   ],
   "Atlético Madrid": [
    [
-    "Julián Alvarez",
-    "DEL",
-    "lesionado",
-    "Traumatismo en el pie. Retorno estimado: Mediados de Diciembre.",
-    true,
-    null,
-    6,
-    709,
-    2,
-    6,
-    null
-   ],
-   [
     "Lookman",
     "DEL",
     "lesionado",
@@ -151,8 +138,8 @@
    [
     "Sørloth",
     "DEL",
-    "lesionado",
-    "Lesión muscular en la pierna derecha. Retorno estimado: Mediados de Diciembre.",
+    "duda",
+    "Lesión muscular en la pierna derecha.",
     true,
     null,
     0,
@@ -259,8 +246,8 @@
    [
     "Fornals",
     "MED",
-    "lesionado",
-    "Contractura muscular. Retorno estimado: Mediados de Diciembre.",
+    "duda",
+    "Contractura muscular.",
     true,
     null,
     12,
@@ -283,14 +270,14 @@
     null
    ],
    [
-    "Natan",
+    "Valentín Gómez",
     "DEF",
     "lesionado",
-    "Molestias musculares. Retorno estimado: Mediados de Diciembre.",
-    true,
+    "Corte en la espalda. Retorno estimado: Principios de Enero.",
+    false,
     null,
-    13,
-    1170,
+    4,
+    438,
     1,
     0,
     null
@@ -299,7 +286,7 @@
     "Ceballos",
     "MED",
     "lesionado",
-    "Molestias musculares. Retorno estimado: Finales de Diciembre.",
+    "Molestias musculares. Retorno estimado: Principios de Enero.",
     false,
     null,
     2,
@@ -339,6 +326,32 @@
   ],
   "Aston Villa": [
    [
+    "Goretzka",
+    "MED",
+    "duda",
+    "Unspecified injury - 75% chance of playing",
+    true,
+    75,
+    4,
+    304,
+    1,
+    0,
+    null
+   ],
+   [
+    "Garnacho",
+    "MED",
+    "no disponible",
+    "Ineligible to face parent club - Expected back 21 Dec",
+    true,
+    0,
+    0,
+    34,
+    0,
+    0,
+    null
+   ],
+   [
     "Onana",
     "MED",
     "lesionado",
@@ -347,6 +360,19 @@
     0,
     0,
     0,
+    0,
+    0,
+    null
+   ],
+   [
+    "Lindelöf",
+    "DEF",
+    "duda",
+    "Hamstring injury - 75% chance of playing",
+    false,
+    75,
+    14,
+    1226,
     0,
     0,
     null
@@ -449,16 +475,16 @@
   ],
   "Manchester United": [
    [
-    "Rashford",
+    "Cunha",
     "MED",
     "duda",
-    "Hip injury - 75% chance of playing",
+    "Unspecified injury - 75% chance of playing",
     true,
     75,
+    10,
+    872,
+    3,
     4,
-    352,
-    0,
-    0,
     null
    ],
    [
@@ -475,19 +501,6 @@
     null
    ],
    [
-    "Mainoo",
-    "MED",
-    "duda",
-    "Illness - 75% chance of playing",
-    true,
-    75,
-    9,
-    832,
-    0,
-    1,
-    null
-   ],
-   [
     "Ugarte",
     "MED",
     "lesionado",
@@ -496,6 +509,19 @@
     0,
     0,
     0,
+    0,
+    0,
+    null
+   ],
+   [
+    "De Ligt",
+    "DEF",
+    "duda",
+    "Unspecified injury - 75% chance of playing",
+    false,
+    75,
+    2,
+    256,
     0,
     0,
     null
@@ -543,11 +569,11 @@
  },
  "tm": {
   "Real Madrid": {
-   "n": 16,
-   "g": 37,
-   "mg": 14,
+   "n": 17,
+   "g": 42,
+   "mg": 15,
    "kg": 1,
-   "ma": 6,
+   "ma": 7,
    "ka": 1
   },
   "Barcelona": {
@@ -559,10 +585,10 @@
    "ka": 1
   },
   "Atlético Madrid": {
-   "n": 16,
-   "g": 35,
-   "mg": 7,
-   "kg": 2,
+   "n": 17,
+   "g": 36,
+   "mg": 8,
+   "kg": 1,
    "ma": 6,
    "ka": 1
   },
@@ -583,19 +609,19 @@
    "ka": 1
   },
   "Arsenal": {
-   "n": 14,
-   "g": 21,
-   "mg": 4,
-   "kg": 1,
+   "n": 15,
+   "g": 25,
+   "mg": 5,
+   "kg": 2,
    "ma": 6,
    "ka": 1
   },
   "Aston Villa": {
    "n": 14,
-   "g": 21,
-   "mg": 6,
+   "g": 27,
+   "mg": 9,
    "kg": 1,
-   "ma": 4,
+   "ma": 5,
    "ka": 2
   },
   "Liverpool": {
@@ -615,10 +641,10 @@
    "ka": 1
   },
   "Manchester United": {
-   "n": 14,
-   "g": 17,
+   "n": 15,
+   "g": 18,
    "mg": 5,
-   "kg": 1,
+   "kg": 2,
    "ma": 4,
    "ka": 2
   }
