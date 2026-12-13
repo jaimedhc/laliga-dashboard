@@ -45,8 +45,8 @@
    [
     "Pedri",
     "MED",
-    "lesionado",
-    "Pequeña lesión muscular en el aductor. Retorno estimado: Mediados de Diciembre.",
+    "duda",
+    "Pequeña lesión muscular en el aductor.",
     true,
     null,
     13,
@@ -84,8 +84,8 @@
    [
     "Christensen",
     "DEF",
-    "lesionado",
-    "Lesión muscular no definida. Retorno estimado: Vuelta indefinida.",
+    "duda",
+    "Lesión muscular no definida.",
     false,
     null,
     4,
@@ -97,8 +97,8 @@
    [
     "Espart",
     "DEF",
-    "lesionado",
-    "Sindesmosis del tobillo derecho. Retorno estimado: Mediados de Diciembre.",
+    "duda",
+    "Sindesmosis del tobillo derecho.",
     false,
     null,
     8,
@@ -205,14 +205,27 @@
    [
     "Veiga",
     "DEF",
-    "lesionado",
-    "Hiperextensión en su rodilla derecha. Retorno estimado: Mediados de Diciembre.",
+    "duda",
+    "Hiperextensión en su rodilla derecha.",
     false,
     null,
     13,
     1131,
     0,
     1,
+    null
+   ],
+   [
+    "Oluwaseyi",
+    "DEL",
+    "duda",
+    "Molestias físicas.",
+    false,
+    null,
+    5,
+    468,
+    1,
+    0,
     null
    ],
    [
@@ -538,9 +551,9 @@
    "ka": 1
   },
   "Barcelona": {
-   "n": 16,
-   "g": 59,
-   "mg": 21,
+   "n": 17,
+   "g": 65,
+   "mg": 22,
    "kg": 1,
    "ma": 11,
    "ka": 1
@@ -554,16 +567,16 @@
    "ka": 1
   },
   "Villarreal": {
-   "n": 15,
-   "g": 23,
+   "n": 16,
+   "g": 25,
    "mg": 6,
    "kg": 1,
-   "ma": 6,
+   "ma": 7,
    "ka": 1
   },
   "Real Betis": {
-   "n": 15,
-   "g": 27,
+   "n": 16,
+   "g": 28,
    "mg": 5,
    "kg": 1,
    "ma": 3,
@@ -586,7 +599,7 @@
    "ka": 2
   },
   "Liverpool": {
-   "n": 14,
+   "n": 15,
    "g": 20,
    "mg": 7,
    "kg": 1,
@@ -594,12 +607,12 @@
    "ka": 1
   },
   "Manchester City": {
-   "n": 14,
-   "g": 27,
-   "mg": 12,
+   "n": 15,
+   "g": 29,
+   "mg": 13,
    "kg": 1,
-   "ma": 5,
-   "ka": 2
+   "ma": 6,
+   "ka": 1
   },
   "Manchester United": {
    "n": 14,
@@ -610,7 +623,7 @@
    "ka": 2
   }
  },
- "avail_gen": "2026-12-12",
+ "avail_gen": "2026-12-13",
  "news": {},
  "news_gen": {},
  "news_ts": {}
