@@ -75,8 +75,8 @@
     "",
     true,
     null,
-    12,
-    1125,
+    13,
+    1215,
     2,
     2,
     1
@@ -101,8 +101,8 @@
     "",
     true,
     null,
-    14,
-    1233,
+    15,
+    1323,
     0,
     0,
     1
@@ -110,8 +110,8 @@
    [
     "Toljan",
     "DEF",
-    "lesionado",
-    "Lesión de grado moderado en la musculatura isquiotibial de la pierna derecha. Retorno estimado: Principios de Enero.",
+    "duda",
+    "Lesión de grado moderado en la musculatura isquiotibial de la pierna derecha.",
     false,
     null,
     7,
@@ -121,23 +121,10 @@
     0
    ],
    [
-    "Requena",
-    "MED",
-    "sancionado",
-    "Acumulación de tarjetas amarillas.",
-    false,
-    null,
-    10,
-    904,
-    2,
-    1,
-    1
-   ],
-   [
     "Oriol Rey",
     "MED",
-    "lesionado",
-    "Lesión miotendinosa del tercio medio del músculo recto interno de su muslo izquierdo. Retorno estimado: Principios de Enero.",
+    "duda",
+    "Lesión miotendinosa del tercio medio del músculo recto interno de su muslo izquierdo.",
     false,
     null,
     9,
@@ -145,14 +132,27 @@
     0,
     1,
     0
+   ],
+   [
+    "Nacho Pérez",
+    "DEF",
+    "sancionado",
+    "Doble tarjeta amarilla.",
+    false,
+    null,
+    12,
+    1048,
+    1,
+    1,
+    1
    ]
   ],
   "Espanol": [
    [
     "Expósito",
     "MED",
-    "duda",
-    "Molestias en el hombro.",
+    "lesionado",
+    "Luxación acromioclavicular en el hombro derecho. Retorno estimado: Vuelta indefinida.",
     true,
     null,
     14,
@@ -216,23 +216,10 @@
   ],
   "Ath Madrid": [
    [
-    "Julián Alvarez",
-    "DEL",
-    "lesionado",
-    "Traumatismo en el pie. Retorno estimado: Finales de Diciembre.",
-    true,
-    null,
-    6,
-    709,
-    2,
-    6,
-    0
-   ],
-   [
     "Lookman",
     "DEL",
-    "lesionado",
-    "Esguince moderado en su rodilla izquierda. Retorno estimado: Principios de Enero.",
+    "duda",
+    "Esguince moderado en su rodilla izquierda.",
     true,
     null,
     9,
@@ -252,13 +239,13 @@
     692,
     0,
     0,
-    1
+    0
    ],
    [
     "Sørloth",
     "DEL",
-    "lesionado",
-    "Lesión muscular en la pierna derecha. Retorno estimado: Finales de Diciembre.",
+    "duda",
+    "Lesión muscular en la pierna derecha.",
     true,
     null,
     0,
@@ -279,6 +266,19 @@
     7,
     4,
     0
+   ],
+   [
+    "Johnny",
+    "MED",
+    "apercibido",
+    "",
+    false,
+    null,
+    7,
+    671,
+    1,
+    1,
+    1
    ]
   ],
   "Santander": [
@@ -449,8 +449,8 @@
     "",
     true,
     null,
-    11,
-    1115,
+    12,
+    1205,
     2,
     0,
     1
@@ -462,10 +462,23 @@
     "",
     true,
     null,
-    13,
-    1246,
+    14,
+    1336,
     0,
     1,
+    1
+   ],
+   [
+    "Calero",
+    "DEF",
+    "duda",
+    "Molestias musculares.",
+    true,
+    null,
+    5,
+    378,
+    0,
+    0,
     1
    ],
    [
@@ -479,13 +492,13 @@
     929,
     0,
     0,
-    1
+    0
    ],
    [
     "Dotor",
     "MED",
-    "lesionado",
-    "Lesión en el bíceps femoral de su pierna derecha. Retorno estimado: Principios de Enero.",
+    "duda",
+    "Lesión en el bíceps femoral de su pierna derecha.",
     true,
     null,
     11,
@@ -493,19 +506,6 @@
     2,
     0,
     0
-   ],
-   [
-    "Puga",
-    "DEF",
-    "sancionado",
-    "Acumulación de tarjetas amarillas.",
-    true,
-    null,
-    10,
-    885,
-    0,
-    0,
-    1
    ],
    [
     "Lobete",
@@ -536,8 +536,8 @@
    [
     "José Salinas",
     "DEF",
-    "lesionado",
-    "Fractura en la nariz. Retorno estimado: Principios de Enero.",
+    "duda",
+    "Fractura en la nariz.",
     false,
     null,
     7,
@@ -562,29 +562,42 @@
   ],
   "Alaves": [
    [
-    "Sivera",
-    "POR",
-    "sancionado",
-    "Roja directa.",
+    "Tenaglia",
+    "DEF",
+    "apercibido",
+    "",
     true,
     null,
-    16,
-    1440,
-    0,
+    17,
+    1485,
     1,
+    0,
     1
    ],
    [
     "Abde Rebbach",
     "DEL",
+    "sancionado",
+    "Acumulación de tarjetas amarillas.",
+    true,
+    null,
+    15,
+    1214,
+    0,
+    1,
+    1
+   ],
+   [
+    "Ángel Pérez",
+    "DEL",
     "apercibido",
     "",
     true,
     null,
-    14,
-    1124,
-    0,
-    0,
+    15,
+    1221,
+    2,
+    6,
     1
    ],
    [
@@ -603,15 +616,15 @@
    [
     "Guevara",
     "MED",
-    "lesionado",
-    "Fractura del arco cigomático izquierdo. Retorno estimado: Principios de Enero.",
+    "duda",
+    "Fractura del arco cigomático izquierdo.",
     false,
     null,
     4,
     387,
     0,
     0,
-    1
+    0
    ],
    [
     "Novoa",
@@ -657,8 +670,8 @@
    [
     "Mangala",
     "MED",
-    "lesionado",
-    "Lesión muscular en su pierna izquierda. Retorno estimado: Vuelta indefinida.",
+    "duda",
+    "Lesión muscular en su pierna izquierda.",
     true,
     null,
     10,
@@ -670,15 +683,15 @@
    [
     "Terrats",
     "MED",
-    "lesionado",
-    "Lesión muscular. Retorno estimado: Vuelta indefinida.",
+    "sancionado",
+    "Acumulación de tarjetas amarillas.",
     true,
     null,
     14,
-    1094,
+    1118,
     1,
     0,
-    2
+    1
    ],
    [
     "Enes Ünal",
@@ -688,8 +701,8 @@
     true,
     null,
     12,
-    1149,
-    2,
+    1173,
+    3,
     1,
     1
    ],
@@ -700,11 +713,11 @@
     "",
     false,
     null,
-    12,
-    1046,
+    13,
+    1136,
     0,
     0,
-    0
+    1
    ],
    [
     "Mario Martín",
@@ -713,17 +726,17 @@
     "",
     false,
     null,
-    11,
-    862,
+    12,
+    940,
     0,
     0,
-    1
+    2
    ],
    [
     "Kiko Femenía",
     "DEF",
-    "lesionado",
-    "Molestias sin determinar. Retorno estimado: Vuelta indefinida.",
+    "duda",
+    "Molestias sin determinar.",
     false,
     null,
     6,
@@ -731,19 +744,6 @@
     0,
     0,
     0
-   ],
-   [
-    "Davinchi",
-    "DEF",
-    "sancionado",
-    "Roja directa.",
-    false,
-    null,
-    2,
-    262,
-    0,
-    0,
-    1
    ],
    [
     "Juanmi",
@@ -921,23 +921,10 @@
   ],
   "Celta": [
    [
-    "Febas",
-    "MED",
-    "sancionado",
-    "Doble tarjeta amarilla.",
-    true,
-    null,
-    6,
-    579,
-    0,
-    0,
-    1
-   ],
-   [
     "Borja Iglesias",
     "DEL",
-    "lesionado",
-    "Molestias en el gemelo y en el sóleo izquierdo. Retorno estimado: Principios de Enero.",
+    "duda",
+    "Molestias en el gemelo y en el sóleo izquierdo.",
     true,
     null,
     0,
@@ -949,8 +936,8 @@
    [
     "Iago Aspas",
     "DEL",
-    "lesionado",
-    "Rotura fibrilar en el bíceps femoral de la pierna derecha. Retorno estimado: Principios de Enero.",
+    "duda",
+    "Rotura fibrilar en el bíceps femoral de la pierna derecha.",
     true,
     null,
     3,
@@ -967,7 +954,7 @@
     true,
     null,
     12,
-    1037,
+    1082,
     0,
     0,
     1
@@ -975,8 +962,8 @@
    [
     "Cáceres",
     "DEF",
-    "lesionado",
-    "Rotura fibrilar grado I en el bíceps femoral derecho. Retorno estimado: Principios de Enero.",
+    "duda",
+    "Rotura fibrilar grado I en el bíceps femoral derecho.",
     true,
     null,
     7,
@@ -988,8 +975,8 @@
    [
     "Álvaro Núñez",
     "DEF",
-    "lesionado",
-    "Operado de apendicitis. Retorno estimado: Principios de Enero.",
+    "duda",
+    "Operado de apendicitis.",
     false,
     null,
     6,
@@ -999,14 +986,27 @@
     0
    ],
    [
+    "Starfelt",
+    "DEF",
+    "duda",
+    "Lesión en los isquiotibiales.",
+    false,
+    null,
+    3,
+    263,
+    1,
+    0,
+    2
+   ],
+   [
     "Rueda",
     "DEF",
     "apercibido",
     "",
     false,
     null,
-    11,
-    974,
+    12,
+    1042,
     0,
     0,
     1
@@ -1016,8 +1016,8 @@
    [
     "Lemar",
     "MED",
-    "lesionado",
-    "Lesión grado 1 en el bíceps femoral. Retorno estimado: Principios de Enero.",
+    "duda",
+    "Lesión grado 1 en el bíceps femoral.",
     true,
     null,
     5,
@@ -1027,17 +1027,17 @@
     0
    ],
    [
-    "Buonanotte",
-    "MED",
-    "sancionado",
-    "Sancionado jornadas 15, 16 y 17.",
+    "Bigas",
+    "DEF",
+    "duda",
+    "Molestias musculares.",
     true,
     null,
-    3,
-    353,
-    1,
-    1,
-    0
+    4,
+    297,
+    0,
+    0,
+    2
    ],
    [
     "Gonzalo Villar",
@@ -1050,26 +1050,13 @@
     1152,
     0,
     1,
-    1
-   ],
-   [
-    "Redondo",
-    "MED",
-    "sancionado",
-    "Acumulación de tarjetas amarillas.",
-    false,
-    null,
-    11,
-    1044,
-    1,
-    0,
-    1
+    0
    ],
    [
     "Yago Santiago",
     "DEL",
-    "lesionado",
-    "Lesión sin determinar. Retorno estimado: Vuelta indefinida.",
+    "duda",
+    "Lesión sin determinar.",
     false,
     null,
     0,
@@ -1109,8 +1096,8 @@
    [
     "Eddahchouri",
     "DEL",
-    "duda",
-    "Molestias sin determinar.",
+    "lesionado",
+    "Molestias sin determinar. Retorno estimado: Vuelta indefinida.",
     false,
     null,
     0,
@@ -1131,6 +1118,19 @@
     1,
     0,
     1
+   ],
+   [
+    "Bright Ede",
+    "DEF",
+    "lesionado",
+    "Molestias en el tendón rotuliano. Retorno estimado: Principios de Enero.",
+    false,
+    null,
+    5,
+    461,
+    0,
+    0,
+    0
    ],
    [
     "Noé Carrillo",
@@ -1364,21 +1364,21 @@
    [
     "Lejeune",
     "DEF",
-    "lesionado",
-    "Lesión muscular. Retorno estimado: Principios de Enero.",
+    "duda",
+    "Lesión muscular.",
     true,
     null,
     16,
     1432,
     0,
     0,
-    2
+    0
    ],
    [
     "Batalla",
     "POR",
-    "lesionado",
-    "Fractura en la tibia. Retorno estimado: Principios de Enero.",
+    "duda",
+    "Fractura en la tibia.",
     true,
     null,
     2,
@@ -1386,19 +1386,6 @@
     0,
     0,
     0
-   ],
-   [
-    "Pedro Díaz",
-    "MED",
-    "sancionado",
-    "Doble tarjeta amarilla.",
-    false,
-    null,
-    8,
-    791,
-    0,
-    0,
-    1
    ],
    [
     "Luiz Felipe",
@@ -1577,18 +1564,18 @@
  },
  "tm": {
   "Alaves": {
-   "n": 16,
-   "g": 25,
-   "mg": 7,
+   "n": 17,
+   "g": 27,
+   "mg": 8,
    "kg": 1,
-   "ma": 5,
-   "ka": 2
+   "ma": 6,
+   "ka": 1
   },
   "Getafe": {
-   "n": 16,
-   "g": 8,
+   "n": 17,
+   "g": 9,
    "mg": 3,
-   "kg": 1,
+   "kg": 2,
    "ma": 2,
    "ka": 1
   },
@@ -1601,8 +1588,8 @@
    "ka": 3
   },
   "Vallecano": {
-   "n": 16,
-   "g": 18,
+   "n": 17,
+   "g": 20,
    "mg": 7,
    "kg": 1,
    "ma": 3,
@@ -1633,7 +1620,7 @@
    "ka": 1
   },
   "Levante": {
-   "n": 16,
+   "n": 17,
    "g": 22,
    "mg": 5,
    "kg": 1,
@@ -1649,7 +1636,7 @@
    "ka": 3
   },
   "Elche": {
-   "n": 16,
+   "n": 17,
    "g": 17,
    "mg": 6,
    "kg": 1,
@@ -1657,17 +1644,17 @@
    "ka": 1
   },
   "Ath Madrid": {
-   "n": 17,
-   "g": 36,
+   "n": 18,
+   "g": 38,
    "mg": 8,
    "kg": 1,
    "ma": 6,
    "ka": 1
   },
   "Malaga": {
-   "n": 16,
-   "g": 13,
-   "mg": 7,
+   "n": 17,
+   "g": 15,
+   "mg": 9,
    "kg": 1,
    "ma": 2,
    "ka": 1
@@ -1705,7 +1692,7 @@
    "ka": 1
   },
   "Celta": {
-   "n": 16,
+   "n": 17,
    "g": 14,
    "mg": 3,
    "kg": 2,
@@ -1741,344 +1728,344 @@
  "news": {
   "Alaves": [
    [
-    "Alineaciones de Alavés y Elche por la LaLiga: formaciones probables",
-    "Bolavip México",
-    "2026-12-20T13:42",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQUtwNjRSSGhpTmJrNGllU29GQ0RrcEdsZnEzaDh6QVQwdUV0c1oxZFZQWE1DQTl6cG9DeXZibXdsNVRUYjBCbzlxcE02WFpvcVpGMUxrQnZGSzRvNnFUOFJnZzEwS0VTbU1KRmRUNG9veE1rVUhZTktqUmdSbVF6UUo3dnVXTkNVNGhYSXRrSjM5dFN3Um5mbFhxQzhUNndPeDlDcTVackpCVi0yMjBB0gG0AUFVX3lxTE1ZVVdzR3p3ZzBtejJzcFdER2tTLUdDWVRoNmJ2NFd4YjFEakR2LUZidTFxWnVoSS15UGExRUtlVXdwRFlxeW5LTlBsOU1Fang3RU1SVXQwWWhuV29oYVViTmpMdHBRQ1h3TlNJbWs2d3NwRHloOGRLaEt1N211QzdsN25HbGpSc3ZxVllXNE1nSGZkNlg0Sl9BeHQ5SnJUR1pYN252U3p4M0hhX0pjQ0VLSDBsMw?oc=5"
+    "Abde, una baja sensible para visitar al Betis",
+    "Diario de Noticias de Álava",
+    "2026-12-20T20:47",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTlowR2tZS3liUEVNZjhQd0tHU2tEQV9ZNEhhbUJjUDZheG1ncDFRSlI2WlY5eWNvSUcxTG5jT1pOZ0JOc2kwNXBTUVhVQ29kYlV3M243a1luT2tSZmtZR19GMHJneHd0aDlGY3MwLURKMVpnajBGQzg1WVNuMC10TVYyZFE2V1VLdGV5TkRvVVFHSDJfNFE0VXc2Zi3SAaIBQVVfeXFMTUtLeDZpSXNTeTJVcnVSRDRNbGc2cmtkNjFnRFV4alBqRWh4ZTVrWGxpZG5CT1lRNkJ6dC02V0tJZDgxZ1FsRHNUXzBYYTFPTi1KVlhXT2FHYTlkY1FCVG9KMUFrSVJTRVlCdWhjVHBfeEZ3ZUtlNFdQT25XOFNYSnhiZ1RzMUpkanMtOVR4UFdJMVV4RE5kbXRpZE94QWkxYkdR?oc=5"
    ],
    [
-    "Alineaciones de Getafe y Levante por la LaLiga: formaciones probables",
-    "Bolavip México",
-    "2026-12-20T13:41",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFdqZ2tTazNSRVEzaEJHMnFOdk10NXNMVy1tVGI3QjN0T0IwWmJtakZQTE1zUzAwSkZ5WmU2TGZBM200eVRETXdMSDQ0N1BsaG12dmZuSEZvcmpFeFgweWMtRFFwRFdsLTRMUWxGVkQ3elJMVUltYWY0SENNVFYwZ2ZVMFFtbENNRXdQdDlyVl9RaDRzb3FzbndnS0NpU3VvUkdBQUduQlNISnJoQkk4UURB0gG3AUFVX3lxTE9MTG9iaDRWU1ZmLWlDdm96ZHFCVllIVVpZY0NVVVNfMUZvQlRmLXZSYWw4SmhNaUFkNzMyeTJrN09uSWpwcTZ2OHd1MldYck1EenZPVmkwcjRjcmNxM3UwSlQ4NmdzLUYtSFJESEp4S1diVERrWTk4Y1FTWU5Bel92SXRCRkFmc2hDVlpWcXE5OVNVV0s4MlNPZlBkX3M3azg2UVZaaENveXVBR3otVjlNanpYRzZ6SQ?oc=5"
+    "Deportivo Alavés 2-0 Elche: el dúo sacapuntos puede con Dituro",
+    "BeSoccer ES",
+    "2026-12-20T20:23",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOWFicFk2bm4tVEhZd0lHaFg0WV96YWh4UnUyWllaVXlHMExHOXE0Znk3NWEzdVFFc0lSN09PMksyM3JUR29QUEVFdEM0WU9GU1lWR0xTUi1pNDlENWRaUGo4c0szeTdkZUYzNzJBcVRuQUtTLWRyQmhnYVFfdkltZy15cmg3cUlUSldkeVE2YWM?oc=5"
    ],
    [
-    "Pellegrini actualiza el parte médico del Betis: no recupera a nadie ante el Athletic y confirma tres bajas contra el Alavés",
-    "Estadio Deportivo",
-    "2026-12-20T13:04",
-    "https://news.google.com/rss/articles/CBMimAJBVV95cUxNUWpYOGxFUGl6dDhCbDF3TkRGVlFsbEh2Qk9uRC1rVE9Ddm1SdklOa2VST3ZVRm1PSGhUN0JUcVVpbTllWTlNaWtRNzZhNE5mcWoyWDB6VjBpUm90TjJIQkRHRmdZX0o1UGtFdXhOd0NCcENvTmREdlVqQjZOOEZlWUVoOVRqeFBlWmJiNURSSnhKSmEtanJmQ3BxdWpaLVFDY1JkWUJwOFlnbjFFVlZ2TmVzMHJhRkV0TnpETnJpUEYwVkFRSjlWekJfcHVLTUlCLUcyT0ZBd1hTMzRjWVdrcmNOLW00TURwaFhQZkktM1NjdkRuSGctQ0Z3S25hOU12NW02OUEwZ2duUmdfOFE0cDh5c3kyZVVi?oc=5"
+    "Elche de Lucas Cepeda cae en el debut de Coudet por La Liga 2026/27",
+    "PrensaFútbol",
+    "2026-12-20T20:22",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE4td05sbFBIWEdpdDk2Vl9jUGJtc1pQeHJqOFd6bFdEQWU3bG9SMFFNXzZoRTk3VktrV1dJaVlJSXFGUkJqcXU3cFp6SmNkRFFaYlVIWVJpdFZ6dldBRGFfVkhHcHhtZVJwSGg0NGdLdVdrbWpOeEFN?oc=5"
    ],
    [
-    "Boyé entra en la convocatoria para medirse el Elche",
+    "Tensión en las alas del Alavés: Abde sancionado y Ángel Pérez, apercibido",
     "El Correo",
-    "2026-12-20T11:45",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcllnUEp5R1doUzVNRVc1dUphUHA4OFBfcGdwc2c4cjNkX1JIZ2dsUXdZSWlFTU5rQzg3LTJ0SjVkcHpUbXJBclFqcmlKckJJU19xZ2VsY0JSV1pxb0RVbFdqRG5YM0hqckh1OFppYUZLc0JQOHRXU0syWmJ2dzVKVmI4ZnNVM3hxWlJtczhUbWdqNF9Benhn0gGcAUFVX3lxTFBfb1U3Z2VGZGI2V0Z2TkpoYmNFUXdUSU1keHRsUGxzdXEySnZWVVRnUTR6cVZBTzlDdGZZbXoxY3BDSVU2WU91TzA3bXhfUzdfYzhYYmN6UktOaHNydTZ5RkVyZ3ZMQ3RMTDdiU3ZsVy1YLU96NEZLSlctbXB0RXVWNUp2U2NHZ0hEb2lnTExDQkJFU20xSWR3NTFEdQ?oc=5"
+    "2026-12-20T20:10",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQjJNX3FZTDYyRHZUaG81eEM2WkJoRUZnQnNGaDJXN3BONW0xbV9PV1Vnc0N0VURHR2c2TkVyZGNFWDVaRENxdWx5dkJSVThQR0xrcXNTN3lPdEZmVDh0dnZiMld4cF9IaVpFVW10dXhPVHdJQkh3MW9pd0d6TE1xMHZUQ2ktQU5kVzR4V2w2WU5xdGNBbTBMNC1jc3kwel9pWktMU9IBqgFBVV95cUxNenA0aWhfVjhzTXRPYnExaUVlWmZQTWtZZW1fb0RpaTZLWG9yQ3V4ejJad0dlZU00R25wRVRmSzBXZ19UM0VvVVZJMjRaV3NTaTBKN3pwVXFMdTJfeG42aW9LQ0ZEVmpmMFZDb05BWnZmU1dVR3Vrd29DMTVzY0M2RDhzMlpBTXpNbno0WThXVFIxUG1Zd2VPNEotVUtMVGU3c20xUlFSWlBSUQ?oc=5"
    ],
    [
-    "Lucas Boyé entra en la convocatoria del Alavés y Sivera queda fuera por sanción",
-    "FútbolFantasy",
-    "2026-12-20T11:39",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbXpEQ3NKOVY1N0F5aEdzMk9MRERHRDI5ZEJIMnhJc19ENEpzVUVZaDF4emhjMFF4TXRhZWZUV25rTWVCYU5YWHowbUkzbElWODdYMTl6dlRud0phb3ZrRnUwd2xrYzFvU1Eza0ZIR0paRXYzb0RWUWRPR05hZnoyZjk3by1Kcmg1SzdiY2pvR2V2SXU0RXpfZzhEVFNBWmZ6Zkk4S0tNZW5zcjVwVTlNaFJoMjVDRllEOVdOTEVqMDM1aU5EQ3Z1dnN5Wk3SAdIBQVVfeXFMTzBfNl9UOUgzdmxndTBlNEZDcG16Q29relZ2WUxNa09rMjBndDZmQ0tVci04NzV1SlR2RkV3ejZ6NzFIbkM2bXM1YlVJNlVUb2lRUl8tTmFkY3p2SFU4bmZXdXZVWTVOTk9hUk0teGlkem9PSHpRUHBoRVZpSk8tcGlQYklkRDZnR2Y5Y0ZER3QtN3d6a1lGWUtRQTJ2cXJydWhpUzRIWDEzYUI4TllCdk9RVHNQTEhVR2E2b2VFcGE5TEFlTVFmV3pCcFFXX3lXWjJ"
+    "Rebbach, sancionado: baja en el Betis – Alavés | Analítica Fantasy",
+    "Howl.link",
+    "2026-12-20T20:05",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pLUFzNl85NV8xbW9QVGRLYWJyY0VsRXdIRXBzcHhCV05DQjJHZ1Y5cF9nMFZnYUc4aWEw?oc=5"
    ],
    [
-    "Alavés vs. Elche: horario y dónde ver en vivo y online en México, por la jornada 17 de la LaLiga",
-    "Bolavip México",
-    "2026-12-20T10:43",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONDBjaWNnb1hPd2IzcW84dHVDdm9vMTJpdlQ3QV9fX2tzenE4cUhCVjQycEZod1Zxakk3WjluVmtTSGRTbkJ1U2JyWWlOQnZiazhvMFJhNWhZVVEwSEF1NWZENlFoTkNQbGJ3QklCb0hCVDZCejFmbkE3WDY5OTFzUFY3U2xMZ1MyZmJzRnNtY3FfY2ZzVzdfQlRjSjNfQV9PaVpaTmtnSU83R3JJUFhzS1h6NWFYbkU5UUlHQUViY3ZiUzVTeXlzaER6VzBqVzc2alBB0gHYAUFVX3lxTFAtUHhOYS1YWEZXbDJiMDZSZmpQYlQ1NElTWnhyakdlMXMtYTh2OUNkaE5fem9xMW10OUVkNnBJeVdQY0w2QmNCMkw5Y0EyWXlKdFlOR3c4Z0N2VkFMbXJBdGswREhTOUZORlJTQ2JyUlFiQWFLM1ZFS0JuYzVlbDhldlFkYURmZi0ybEZIdUsxNmRCdDd3U0t3anJ1SFNUTHpZaDJuNDRxNmh0LTlDRXQ4TEdkblVWaXRRRVdzcE9EWnRoaUptZ2tFQ3J"
+    "Pedro Bigas, lesión: duda para el Málaga – Elche | Analítica Fantasy",
+    "Howl.link",
+    "2026-12-20T19:35",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TTVVqdFFtd3JKMEhrS1hDNWIwZGc0XzZNUnhpdzFacVpFdmNiWmR3a1doUVl0bVdkV1dn?oc=5"
    ]
   ],
   "Ath Bilbao": [
    [
-    "Athletic Club – Real Betis: alineaciones probables de la jornada 17 de LALIGA EA SPORTS",
-    "Radio Nervión",
-    "2026-12-20T15:07",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYWhQUl9USFUyZ0FUU0g2VC1hMTBwWGFsazYwSXZXYXJVYnFTcHcwMHRSX2JQbG9lVzdmUkg5QTJFSWFZczhDNVUwOGc2Zl9VdVA2RnFvZ1JJbGMyajJ6QTlIN2tBeFprWU1hSmY0VW9UQ0pLMHd1MTFYaE92WDFRT3lRQUdxUGdocnR1UnFtOTBuZF9PbUVaXzVjY1hFWWRaUHdFaHI1ckdEM0ZqV1JGN0hWV2lQMXgtTlNtb1V5MUcyaW8?oc=5"
+    "Parte médico oficial y tiempo de baja de Edu Expósito | Analítica Fantasy",
+    "Howl.link",
+    "2026-12-20T20:32",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA1RklzZno4YXJyamZQd1hRLUphV3ZldkJVUDgtM0x3eU1TQU96bVpyWmc1ZUVyM09XVE9z?oc=5"
    ],
    [
-    "Álvaro Djaló y el Athletic: Terzic no cierra la puerta a su salida",
-    "Tu Futbolero",
-    "2026-12-20T14:40",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGVhYVN1MVBzY0oyQ0VRLUQwTEQwS0padkJNbmFXM1lmQ0lGT2ZxU21qX19LdU1MSHFWOTFZQWc2ZDI4ZXNWX3lTN3ZTU0t6Z1F4dmpjd051WmpuMEd5MHBFQzBYNkJUeUM1NEVCZlZKZU5ycHZTWVdVdmlwUktTNTh6MVA0VEVsVTFrMHlBNXRNSXNubF9ibHMtaTdNa25SU19vWC1Hc1U?oc=5"
+    "Rebbach, sancionado: baja en el Betis – Alavés | Analítica Fantasy",
+    "Howl.link",
+    "2026-12-20T20:05",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pLUFzNl85NV8xbW9QVGRLYWJyY0VsRXdIRXBzcHhCV05DQjJHZ1Y5cF9nMFZnYUc4aWEw?oc=5"
    ],
    [
-    "Cinco ausencias en la convocatoria del Betis para visitar al Athletic",
-    "ABC",
-    "2026-12-20T14:20",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMGI4aWdmY3NUeXExczRwZ01obEVBTUk0WjE0TkdtZjdCWXFfN2VrMktlOGlYQjVnUWpWZDFvSWUyVUJPeTZienFTblBMckhxcDU0blJGR3RRQndIZzVCcWxaZlFVeG1TUnVpUUQ3dFo4WXNRTGsyOWpYeWhORm9JV1MxcUZWMFI4REtqSHNlNGh5RWhlQWlJb0prcmlLRjhUamlSYUdWUGt5WmNpNUpReDRLVlNkcGpaVFg4ZDZheURHQ1Bvd05QVlBEMFNabHYwQWR30gHYAUFVX3lxTE1rLVdLQmRIZjlIa05rN1RpUkVfZ0VPZmlMc0VVc1lfMEtNSFFVaUEyZVV3c2ZXenI2YmFNM2U3Z2JVcDVnQWdSekVEUndGOW9RN0VxUzZON3FHTTdweGZVUzYtTlMwSFRwZ1NPd3p2aU9jb3NuTFhSc0tlQ1pVX3hxV0ctSUZfUFVsaGhyUmpQa296eXNyTVJpajczWEZka1NGQ0hKZ290aGh6RlNVeVBJU3R2azN1VGhuZUw0SGZXX3VyT2VxYmdvdzJ"
+    "Pedro Bigas, lesión: duda para el Málaga – Elche | Analítica Fantasy",
+    "Howl.link",
+    "2026-12-20T19:35",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TTVVqdFFtd3JKMEhrS1hDNWIwZGc0XzZNUnhpdzFacVpFdmNiWmR3a1doUVl0bVdkV1dn?oc=5"
    ],
    [
-    "Lista de convocados del Real Betis para enfrentar al Athletic Club",
-    "Real Betis Balompié",
-    "2026-12-20T14:15",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT09NU3hDcHVKTDFRdmR3TjNSQUdFdEFBdEpHVUZnTXFqX3JOYXFCN3hhVzlNUUl6WlRrdGExQ0RNUzJ3NE9RU0ItWEoyMTNoa0F4RDhNRGw3b2FFNmpJdlFFT2ItYTNUUWZ6LV9CcGFwSzBtTEpDU1dsVlFudi1FZFVjdDY5bnItYUVWN1l5a2lvdE1QckdCSzZJMi03emJhRUc0c2FkYWNMRUloZm9BdEJyaU1FcmtPVzR0NS1uQ3E?oc=5"
+    "Posible alineación del Betis ante el Athletic: Pellegrini prepara cambios obligado por las bajas",
+    "Andalucía Información",
+    "2026-12-20T18:37",
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbG9rcERYelhuZGYwUm5ZWHdTQkxUMmhjQTdBZ0c3NzhBc0t4YjdlUVdxU0ZPRENzX1hxalI4Q0dVR2YxNkkzUTFQWk56WUJyY2UwUGlhMUMtN2N6SzJWS2NaU1FNNXVWV0tfRlRuSTgyNEhpenA0LUJQNkp2R2gwZlVhR2swejYwek9PZGMtM0RTNTlUYmZHQXpfOThRb19GcmI3Y0dNWUdnazRxZXVsRzJGZlNRaGVLUlU3UDNNX293WVNMV2hCM1BpMFVldHgwdi1BTlM5RldyS2Z5T3dpUXhXc2g0VjZTMWVCbW5ILW5DeDBzQUHSAfsBQVVfeXFMTmlEQ3p3a3NtOFRUR0g5MFRhTmdqRWpvQjhlQXN2QzJWaEFUWXBrZUJrSG1ubTNVdWxDdmpwTFF4bmhGeFV4ZDdidGFOZVFJaGFrZTdZUzN1RjlqT1pYZy1rNXExNUhqWnlMUGNFdGFnQTIxWDdIYnp4ZTlmX3BlekZBakF6bVk4WTZFbEwyRVpvOEwtQ1M2UHNJMnVDbFJJWHB4NlZXZE5"
    ],
    [
-    "Pellegrini alerta sobre el Athletic antes del Betis en San Mamés",
-    "Athletic Club Info",
-    "2026-12-20T14:06",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3dDc2VyamNFRVBfVTNaS3ZjVl9LeXB5aXJsbzBqNWtBSW5FRzlNR2JKbzdFb2ptSkc1S3p2NldyaVkyOW9fazVzekkwMC1pMFlPejlEbU5GOENiOHNYMUVzbnZkSk9nbld1aG9Fb0hfcm5IbG1lZkRmc2FkMkU5X210WU1BR3RNOUV3WDIycDB3UC1oZUxGak9YRkxFbk1mLUEzekQ3V0hoQQ?oc=5"
+    "Cinco grandes bajas y 22 citados en la convocatoria del Betis ante el Athletic",
+    "Diario de Sevilla",
+    "2026-12-20T18:09",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM2pXMlZHLUYzaU9XbGFkOXhNQlFYeE5wR2tBMHkxS3g2ejdqUHRRMzd0RUxkLXZMZXdRRktfMThieFp1blFPRUlQMkpOR25XNGhXamZySHRuYXd0REFPTzQ0WlA1Uk9YTWRPMzIyMWhRSU5maVZ4blFWa3Y5TTE0VjNFdk5xTFJzaktoS3hmV2JoY1FWcHBYOXVvM01GanVpa2JOWUhTa0hEMkE5N2JKVlc5TmNsR2gz?oc=5"
    ],
    [
-    "Pellegrini confirma la baja de Fornals y habla de Antony",
-    "Jornada Perfecta",
-    "2026-12-20T14:00",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeklqMTQ4Q19ETnBqYnZLZ09oaTNSWk5zaGh5SG12YU5KeTNSMjZ6eEdzUk4zSG9wSTVKUU9mckg5NFk0akRLS0dGVEVsd1NJMUZ5VmNUUjBCM2E1X0R3ZG5GcmRzSElVRFUyQWJPdkVzNVpOMHc0c1hIV0p1aFpUa1QtY2RzbXM?oc=5"
+    "Athletic Club vs Betis: pronóstico, cuotas y alineaciones posibles | LaLiga",
+    "Eurosport",
+    "2026-12-20T18:02",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTnRUby0zWDJIR0k5NGU5T3ZGZzdkU1dPb0xFWlhnUm9MMTJGWEMxMjRrMVo4bE93UVNXNENYWkh6RDBfQ0hlTjhkdlFMdUxvTTVISFVGa2hBSHNxVnpTcENaTjdYZTJsb05pdWM0OGJIZ0ZENVVfdExPM2FPaEt3Wkp5SWo4X0JSNnhDSTVuMFg0a08wZ2pBbUM1TjVpVU5ia2V4Q3dkYmRPbTZKdlBPbEJmRF9JVWo0Q3cwcmFrdGxOWlRvNkE?oc=5"
    ]
   ],
   "Ath Madrid": [
    [
-    "El último once del Atlético en 2026, con Arnau y sin '9'",
-    "Mundo Deportivo",
-    "2026-12-20T15:12",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFZ4VmoyMXhlNjRncFYySnE3dGc0dkRxX3NuYlFacy1RTmZFWndnTHVFWk0tSjF4RldPLWN0Q1pkaWZHcE9VLVpoSGRtczF3c3dhMHhHeWNFU1RLaWRqa3B6VE13U1VqYktVOWQ5cFI4WjFHQlA0QnY1TFBEYk90U2xCR0tqNHpPVFdHTEV6U1VxM1JWMVVsZXVKV0s5aGRVUEsxSTZmcHVEZ21UazhaWERn0gG_AUFVX3lxTE5rajEzYVprckstRHQ5dTNhVWVNMExXRkFWOU1icm1pa09Fdl8wZDM2MlVvdzBaMkdMX1NTaGdZWGdqRy1BYnp0M0phUlFtanQ0ZTkyR1I3ZTVKR3FRcERCZWhqbWhLS21zb1oxejBELWRGUVZkQUZETUpOQ1hyOHpCdms1MS0tUEFocjBEY3BiY1dLT1N2b2d6dEtzcUJIa04tbzFUdFJ2SzAyOURKUUFYb3pMclRtS21Lc2tzN01Z?oc=5"
+    "Parte médico oficial y tiempo de baja de Edu Expósito | Analítica Fantasy",
+    "Howl.link",
+    "2026-12-20T20:32",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA1RklzZno4YXJyamZQd1hRLUphV3ZldkJVUDgtM0x3eU1TQU96bVpyWmc1ZUVyM09XVE9z?oc=5"
    ],
    [
-    "Gorrotxategi tiene la nariz rota: alcance de la lesión y plazos",
-    "Betsuites",
-    "2026-12-20T13:12",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaEpiYml2MlRZdktSNW5xeDNhdmJJa0k2NE5fUGVZa3JZcWdQcjZHUjlnN3JVUV9MNmYxbTVDQmpLM3dKM0t2T2FBeEtJbE1vREV1YXZqalN6NktZVzNUZ1preVYtb1RidGNxQ1BRWFozTGFZMVJ4SHFyQ3J6Y0pWVTdB?oc=5"
+    "Carl Starfelt se lesiona de los isquiotibiales: difícil para el derbi",
+    "Tu Futbolero",
+    "2026-12-20T20:13",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdE1ZNTFNVE10TUdyN0RjUHRaTi14b01xME9DYThOX1ZVZVBDX0xhV0EzN3VLczZYbU9Wa2tmYnVDVDJHTkFQemFiQ2FIdmRhbTRGbUVmV08zVTQ4cjhvU1J4TVVudEZxNW1najRHdHlFdFNpNS1iTWhPVXBhT3BXUzNHcC1UeU93M1NjdkJFbExtU1lfNXJ3NGQ4QWptWTV5alNaWndteG0?oc=5"
    ],
    [
-    "Julián Alvarez, un regreso con el Atlético de Madrid aplazado para 2027",
-    "Esto es Atleti",
-    "2026-12-20T13:00",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMVpCNmVfOWZtU3BmeWh4S05HeVU0YWRIdE5yQzBVV1dNXzFPTHFaSHhUZTV5MUNXNFlXLUZEN3ZuV3c4SzhwbEdQUW1FUmRxdHV2X3liMnFLT0RLQnNmNTVDaDhfOGJyQ1NHZnRUTXpqc2lrVmNXNXJiWFctU2tfQlVKa3JDanZVdGJ3Y0pPc2tSenNIazhXX2xQSUhVV0RYVFVTemUzcGhCZmdzRzFXakNLNTFWZ9IBuwFBVV95cUxOME9DMlZCaFBMd0t2c1I0bnFGenBzNHZ3RXBYOWN4NmpTVV9sYldvZ2J5bElmTndBQ2hDb0N5VWNrOW9sWFhxZjhPYVFXd0hvWUc2bTVfRnJyNkxzTDJnWEhmWXVPY0lpSHpWcGNEcURtTTYwUWp2dnY0Sm1jQzZtVzNFR3JpRUtoTFdEMzExLXBMTDNIZG9ueDBlUHQwU1djdHJJaG5RRXkzcFJFZVlqa08wQ20yYkFaZ3Rr?oc=5"
+    "Rebbach, sancionado: baja en el Betis – Alavés | Analítica Fantasy",
+    "Howl.link",
+    "2026-12-20T20:05",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pLUFzNl85NV8xbW9QVGRLYWJyY0VsRXdIRXBzcHhCV05DQjJHZ1Y5cF9nMFZnYUc4aWEw?oc=5"
    ],
    [
-    "Celta - Atlético de Madrid: datos, bajas y claves en Balaídos",
-    "Betsuites",
-    "2026-12-20T12:53",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjMlVwbXdVZXFUSlozRlJVTXVaUjdYblA4d0JNM2lNTzN6VU0xRjlYZGM0aGtrR1V1TDlFSGRPdTI0djRDWWV6QjV1WjhZNkh1UE40cll1Y1h6U2VPQk0waVFrQ0trOGQ3bHhmeHVNcTU2UHFmWTlXYmpyVUxzQQ?oc=5"
+    "Starfelt sufre una lesión en los isquiotibiales derechos: difícil que llegue al derbi",
+    "MARCA",
+    "2026-12-20T20:03",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNnMtQkhGdUswSnc2cFg1c0VhZk9mc3RHNDlFcmE5Rkd6R1F2ZU8zblFScFJDRkY4Q0VGTFJmWF95ajg2bEJjMnJ3bzB1cUs3TWlqcGFqUnlQR00wMTdrVTB6SmZPSWkwWkZiZkhiOUVyZ0hMM2lma2xjUGZENmhKYjRSMnJ4alRBeGRjcER0RjJVWGhnOXdZdUt4MlF4aDlyb212TzZOSWhFOE10WlpzRXJUSU9QM2NK0gG4AUFVX3lxTE9JUnVGRjlzel9mY2YtZVlCWGpfQ1lXeVpBam85UDNLazJ4aDVRTDdyck9rZXhxUEJxSXM5aUdLNVh2ckY2bEVnMWFNdmlCSWFoZGw0RTRCaXZtUUMzc0FNWUVYT0FVNDB3Qjl1b2NOT1k0YVVhXzFFaGY1a2FJa0FiejdGVXZLWXFaVm0zNEMxT291T1BELXFwa3dORjBiSVc2Y2hHYkRYVG5qSWZBdF93Tk9nam5rZGE?oc=5"
    ],
    [
-    "TJ Shorts, lesionado: baja ante el Tenerife este domingo por un esguince y duda ante el Zalgiris",
-    "Mundo Deportivo",
-    "2026-12-20T12:18",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMnJkVWhHZUpnYTFqaFV3NGVWSzZRRmxXcGcySjd5QlZIemphbXFtdEg0X0ZOQjliU2NhblFjZk9QOEVNdWhpQ29rSzVDT1J4Ym5fdWlGMDljRW5Kal9jQk4yOWg0dTFSWXpveWVNeTIyMkZ6R29ESUJUX1Fsd2g0d3JSLTVrT3MxVXRMRkRYd2lyRE5mR2c2aTJUVGVEMTFzUHJ4QnBpZTdVbFNLWGlpNHk1TE1WSC0wejc5bk54bDJvVEZhaVZxbmlVd9IB2AFBVV95cUxNT0RaR1J0WmQ5NGxPaVhrV1lPYVlzYjVwdGlvWWNoRzZyc0t3ODM5aUlOSnZ6YmhOYVI0RGFpa3AxZWFrY0ZOb2tYN19YVy16SjhjV0VpcmR3eG9sdlJtQ28wQkpzYjY1c2ZVSXFSVURXZFZTSDFyeGNyMnJZUXpLbXZldE10U2hpMW5kRXRvZzZMZ1RaSkM1X0x0Q3g2RS1MRFJIS3dyR3NMaFNISXZ6Vy1pV3ZramRDZzNJNDZVOXdob09fdzR2SVNjd1gya05tVmh"
+    "Alineaciones confirmadas del Deportivo de A Coruña - Real Madrid de la jornada 17 de LaLiga",
+    "Howl.link",
+    "2026-12-20T19:43",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE04UEJPaWVSMUpyZDkyM1dnczE0V2szRU55cGpjRnk4eGplclI4WXZXNlUzTmxweHVkdktJ?oc=5"
    ],
    [
-    "El Atleti cierra el año en Balaídos con bajas importantes en el ataque",
-    "VAVEL.com",
-    "2026-12-20T12:03",
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZy14TDZXdFpiNTJsTXFTYWlEeDdwdDhWa2NwbXN3czA3aFBGYzBaU190SGJpa3AwMTJLZzVmZDd3TDY2LUtSYzU4RUlpN0JsYmRmWTFRREJqSHk0d1gtUTdSYTZ3dTFuM2ZubDJXNklQY212dGVDRFluazlSbnQybTdQME1KMm5DemNSU0tmd2FXbGNUeGc2enJsZGgxTUJmWGZ3cnlUVXE1V1VhaXJZSC1oVEgxM0Y2SURESlNwYXlKT1dNRjFDVnk1NG1Qd1NhQWhMOEpIN3B3UHpvUEE?oc=5"
+    "Giráldez, con el Celta al borde del descenso, piensa en el Dépor para redimirse: \"Inercia distinta\"",
+    "Metropolitano.gal",
+    "2026-12-20T19:37",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFdUdEJHcVBPcmtraTNWajk1Vy1kQVdBTXFRV3QzaTdWQm9VQjd4Z21UOVRLcWZObktaVlB5QXJHb296UnlQcXIzN3BPMFNRU1ZYbVVhT21JUkdKLVVSRjE0bjk2QnoyNEU3djBOb1BHcUR5c0VDWUxUNFRxVEo4NjdyS0FUb0RqMGdtc3EtU0x1bWxwckxrQ1U5MzJ5MGhDSEgwRDloWUcxUFh6dUNEVkw2ZjF4MU90SXI5QnQwQTBBVzZJa1RGetIBzgFBVV95cUxPNU0tMTE2WDVieTl5WHdwWGVEQ3N3UndzVnUzVXZuUmtXQWo1YjBTX2R2M2RScGZXdThXOFktSGJhQmh6eDh5bFFLZHFRT3JxaW1qXzdOX0RKRW5zRlpDbFQyNFphVW5QUlBudTF1Ukt4ZlBJeDNqX2NaN3ZfVm1Dd1dlREZ1YW1ncTFaLVVBYTlxRzlOTFZMclpZQlZ1MmtURnVpcjQtMlJSMXpQSHYwUjBLSy1MQkhoaVBSNEF5eV80aC1WTGlzeDZvOG4zdw?oc=5"
    ]
   ],
   "Betis": [
    [
-    "Athletic Club – Real Betis: alineaciones probables de la jornada 17 de LALIGA EA SPORTS",
-    "Radio Nervión",
-    "2026-12-20T15:07",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYWhQUl9USFUyZ0FUU0g2VC1hMTBwWGFsazYwSXZXYXJVYnFTcHcwMHRSX2JQbG9lVzdmUkg5QTJFSWFZczhDNVUwOGc2Zl9VdVA2RnFvZ1JJbGMyajJ6QTlIN2tBeFprWU1hSmY0VW9UQ0pLMHd1MTFYaE92WDFRT3lRQUdxUGdocnR1UnFtOTBuZF9PbUVaXzVjY1hFWWRaUHdFaHI1ckdEM0ZqV1JGN0hWV2lQMXgtTlNtb1V5MUcyaW8?oc=5"
+    "Abde, una baja sensible para visitar al Betis",
+    "Diario de Noticias de Álava",
+    "2026-12-20T20:47",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTlowR2tZS3liUEVNZjhQd0tHU2tEQV9ZNEhhbUJjUDZheG1ncDFRSlI2WlY5eWNvSUcxTG5jT1pOZ0JOc2kwNXBTUVhVQ29kYlV3M243a1luT2tSZmtZR19GMHJneHd0aDlGY3MwLURKMVpnajBGQzg1WVNuMC10TVYyZFE2V1VLdGV5TkRvVVFHSDJfNFE0VXc2Zi3SAaIBQVVfeXFMTUtLeDZpSXNTeTJVcnVSRDRNbGc2cmtkNjFnRFV4alBqRWh4ZTVrWGxpZG5CT1lRNkJ6dC02V0tJZDgxZ1FsRHNUXzBYYTFPTi1KVlhXT2FHYTlkY1FCVG9KMUFrSVJTRVlCdWhjVHBfeEZ3ZUtlNFdQT25XOFNYSnhiZ1RzMUpkanMtOVR4UFdJMVV4RE5kbXRpZE94QWkxYkdR?oc=5"
    ],
    [
-    "Lista de 22 futbolistas para cerrar el año en San Mamés",
-    "Muchodeporte",
-    "2026-12-20T14:58",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd2ZqOUNXSGphSWZJWEgwVFBDUllJU3VpR3NwRzFEY0lZdzd0VzR1TlFKLTZ6bUttNUlHZkh4b2Q3TnJadlhZZFg3VVQ4THQ1VS1xeHRlM1lzRklvSGNEVjJibEFHUG9HYmE4REE5azhSX1I1SW1YRlNzZldnSnU0MTFRWllOeUN3VFE3TDlyV3BGRlJ6MndOSXZHanA?oc=5"
+    "Rebbach, sancionado: baja en el Betis – Alavés | Analítica Fantasy",
+    "Howl.link",
+    "2026-12-20T20:05",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pLUFzNl85NV8xbW9QVGRLYWJyY0VsRXdIRXBzcHhCV05DQjJHZ1Y5cF9nMFZnYUc4aWEw?oc=5"
    ],
    [
-    "Álvaro Djaló y el Athletic: Terzic no cierra la puerta a su salida",
-    "Tu Futbolero",
-    "2026-12-20T14:40",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGVhYVN1MVBzY0oyQ0VRLUQwTEQwS0padkJNbmFXM1lmQ0lGT2ZxU21qX19LdU1MSHFWOTFZQWc2ZDI4ZXNWX3lTN3ZTU0t6Z1F4dmpjd051WmpuMEd5MHBFQzBYNkJUeUM1NEVCZlZKZU5ycHZTWVdVdmlwUktTNTh6MVA0VEVsVTFrMHlBNXRNSXNubF9ibHMtaTdNa25SU19vWC1Hc1U?oc=5"
+    "Athletic Club vs Betis: pronóstico, cuotas y alineaciones posibles | LaLiga",
+    "Mundo Deportivo",
+    "2026-12-20T19:35",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcDFwUjFDcjc1TGloMDdnRFR2YWRxUmtvbEZvVVFBQnpmRDFYQ05CVlpNa1hmalhycENYY3JKU0R6bVoyR2V5NUV5b0gyNC00TlV0b0lyY3EtTVdYZmlGX3RHUEFVeDNEcy1XZmUyNEp3TVpjVmZFX0xtV1ljcENqYjR3bm1YVkdxSExmTVJiZTJ6NG5FM1dhWm1yOUtNMDZfb2tlMmducDFyVXQ2TEZiMGctNVRQb2I2U2ltYWdYVEZXVXNtZUY4WFNZZGZWeUp5Z29vV1dB?oc=5"
    ],
    [
-    "Cinco ausencias en la convocatoria del Betis para visitar al Athletic",
-    "ABC",
-    "2026-12-20T14:20",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMGI4aWdmY3NUeXExczRwZ01obEVBTUk0WjE0TkdtZjdCWXFfN2VrMktlOGlYQjVnUWpWZDFvSWUyVUJPeTZienFTblBMckhxcDU0blJGR3RRQndIZzVCcWxaZlFVeG1TUnVpUUQ3dFo4WXNRTGsyOWpYeWhORm9JV1MxcUZWMFI4REtqSHNlNGh5RWhlQWlJb0prcmlLRjhUamlSYUdWUGt5WmNpNUpReDRLVlNkcGpaVFg4ZDZheURHQ1Bvd05QVlBEMFNabHYwQWR30gHYAUFVX3lxTE1rLVdLQmRIZjlIa05rN1RpUkVfZ0VPZmlMc0VVc1lfMEtNSFFVaUEyZVV3c2ZXenI2YmFNM2U3Z2JVcDVnQWdSekVEUndGOW9RN0VxUzZON3FHTTdweGZVUzYtTlMwSFRwZ1NPd3p2aU9jb3NuTFhSc0tlQ1pVX3hxV0ctSUZfUFVsaGhyUmpQa296eXNyTVJpajczWEZka1NGQ0hKZ290aGh6RlNVeVBJU3R2azN1VGhuZUw0SGZXX3VyT2VxYmdvdzJ"
+    "Pedro Bigas, lesión: duda para el Málaga – Elche | Analítica Fantasy",
+    "Howl.link",
+    "2026-12-20T19:35",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TTVVqdFFtd3JKMEhrS1hDNWIwZGc0XzZNUnhpdzFacVpFdmNiWmR3a1doUVl0bVdkV1dn?oc=5"
    ],
    [
-    "Junior Firpo vuelve a la lista del Betis y Fornals se queda fuera",
-    "FútbolFantasy",
-    "2026-12-20T14:11",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa0NmaXlVUGtwTV9uUzY5M1VhTTBCY0R4bDFraUJNVm1SaTNmUkJ0Sm9FRGtQVE8tclJQbWRDdjJBYlpCZXl4djV2ZFh4bVRncXdMamljOXFwdFhPSEpsd0o4OVdGbVRFOUNsSzE5TkxYYkZXM003VzZUMy1UZ2NoMGlCWUVGdXRDY1lnRGlzSHdFOHQwT081bzdQNUF5LUhXZ0VRcy1DbDZuelZMVmVJcjlRUE9JaUo5U0HSAb8BQVVfeXFMTXJRREtJX09WWTR3UG1UWl8xZThLS2ZJejdMWjRwOU13WUd0SVJURzZWMEtwVDQ1Y3JUMWpjVnl4ZktvcFE0ME9RZnI1bnR2em1KbkZjV2dSaXZwYVlzaGlGZWgyMHF5OXhVLWdjWENPS2JmUW9yMXBlZFh5cEpFMkhnZXBiLUxnWmlseWxxcWFVS0s3Q1J5cWo2dWt1bVJ6VHVEZENaTUpzYWZWbEx3a3FVSm1lcDJ3Yk9ldC1OckU?oc=5"
+    "Posible alineación del Betis ante el Athletic: Pellegrini prepara cambios obligado por las bajas",
+    "Andalucía Información",
+    "2026-12-20T18:37",
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbG9rcERYelhuZGYwUm5ZWHdTQkxUMmhjQTdBZ0c3NzhBc0t4YjdlUVdxU0ZPRENzX1hxalI4Q0dVR2YxNkkzUTFQWk56WUJyY2UwUGlhMUMtN2N6SzJWS2NaU1FNNXVWV0tfRlRuSTgyNEhpenA0LUJQNkp2R2gwZlVhR2swejYwek9PZGMtM0RTNTlUYmZHQXpfOThRb19GcmI3Y0dNWUdnazRxZXVsRzJGZlNRaGVLUlU3UDNNX293WVNMV2hCM1BpMFVldHgwdi1BTlM5RldyS2Z5T3dpUXhXc2g0VjZTMWVCbW5ILW5DeDBzQUHSAfsBQVVfeXFMTmlEQ3p3a3NtOFRUR0g5MFRhTmdqRWpvQjhlQXN2QzJWaEFUWXBrZUJrSG1ubTNVdWxDdmpwTFF4bmhGeFV4ZDdidGFOZVFJaGFrZTdZUzN1RjlqT1pYZy1rNXExNUhqWnlMUGNFdGFnQTIxWDdIYnp4ZTlmX3BlekZBakF6bVk4WTZFbEwyRVpvOEwtQ1M2UHNJMnVDbFJJWHB4NlZXZE5"
    ],
    [
-    "Athletic vs Real Betis: Pronóstico, Cuotas y Apuestas | LaLiga",
-    "Betsuites",
-    "2026-12-20T14:05",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxObjg3VU03TTIxZ3dqemhsc1ZuYzJla1FJQVdaNUhlclU1TnduQXJiX0x1Vkl5X1RJdzJEX05tb0E1cXFxU3FWeThLUWpiZEpIWEJ0RGE5V1Z2U1E1NlV3QmxVa2FtZXJfQmVyNU51eDhxUjVQQXNKakdVVlJKSnVIZk1CUEk2anZOS1I3ektURnVlQTho?oc=5"
+    "Cinco grandes bajas y 22 citados en la convocatoria del Betis ante el Athletic",
+    "Diario de Sevilla",
+    "2026-12-20T18:09",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM2pXMlZHLUYzaU9XbGFkOXhNQlFYeE5wR2tBMHkxS3g2ejdqUHRRMzd0RUxkLXZMZXdRRktfMThieFp1blFPRUlQMkpOR25XNGhXamZySHRuYXd0REFPTzQ0WlA1Uk9YTWRPMzIyMWhRSU5maVZ4blFWa3Y5TTE0VjNFdk5xTFJzaktoS3hmV2JoY1FWcHBYOXVvM01GanVpa2JOWUhTa0hEMkE5N2JKVlc5TmNsR2gz?oc=5"
    ]
   ],
   "Celta": [
    [
-    "¿Por qué no juega Julián Álvarez vs Celta de Vigo? El motivo de su baja",
-    "365Scores",
-    "2026-12-20T15:15",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUGtZMFh1Z3RCRERpb29mN1ZHaWt0SUV4MmFjTUZLRWplXzVPVGVncXFsUlpHa0hiQWpRMjZyaG1TcXhXZWUwQ3pOSExPbDZDMXRnT05tY1ZDdXl2Vl80SkkxZ2NOSjB2Y0k5N08zTE1seXQ3cG1BY19kZVVKWndpNA?oc=5"
+    "Giráldez, con el Celta al borde del descenso, piensa en el Dépor para redimirse: \"Inercia distinta\"",
+    "Metropolitano.gal",
+    "2026-12-20T19:37",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFdUdEJHcVBPcmtraTNWajk1Vy1kQVdBTXFRV3QzaTdWQm9VQjd4Z21UOVRLcWZObktaVlB5QXJHb296UnlQcXIzN3BPMFNRU1ZYbVVhT21JUkdKLVVSRjE0bjk2QnoyNEU3djBOb1BHcUR5c0VDWUxUNFRxVEo4NjdyS0FUb0RqMGdtc3EtU0x1bWxwckxrQ1U5MzJ5MGhDSEgwRDloWUcxUFh6dUNEVkw2ZjF4MU90SXI5QnQwQTBBVzZJa1RGetIBzgFBVV95cUxPNU0tMTE2WDVieTl5WHdwWGVEQ3N3UndzVnUzVXZuUmtXQWo1YjBTX2R2M2RScGZXdThXOFktSGJhQmh6eDh5bFFLZHFRT3JxaW1qXzdOX0RKRW5zRlpDbFQyNFphVW5QUlBudTF1Ukt4ZlBJeDNqX2NaN3ZfVm1Dd1dlREZ1YW1ncTFaLVVBYTlxRzlOTFZMclpZQlZ1MmtURnVpcjQtMlJSMXpQSHYwUjBLSy1MQkhoaVBSNEF5eV80aC1WTGlzeDZvOG4zdw?oc=5"
    ],
    [
-    "Posiciones de Celta de Vigo vs Atlético de Madrid: Estadísticas, horarios y dónde ver",
-    "Xpectro",
-    "2026-12-20T14:15",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0xURWxwSVFXVXh5OTlFWS0zQmhocUYxc2x6cHRBaU9veW9JLTFVNzdiOWV4TnFpUE1WdURJQXF6aUdqSHBGVlhDeVAzYjZEUk1LbHVXWDFCdXdmNUR2bmpESUtjQVE4cmM5aGRYTi1rQUNQdlRzdm4tQzJWMHpxT0Q5R01zckdMbkw4YTI4amhVdDUwQ3N3d2hycEFJYk9WVW5jS1dNZWp2QQ?oc=5"
+    "Alineaciones de Celta Vigo vs Atlético | LaLiga · 20 dic. 2026",
+    "YSscores",
+    "2026-12-20T19:16",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2pKWjk2OFhscUtnOFlZcE41UEFSVEt1LWRDVFdwR1lOVUMya2xMRDBuUlYweDVZeklPdUhwaFAzejhUQldybzlxVHAwaDNteHh5enJueWtuaDJwMGlSekRjckJpX1VsOXd6dXJPcVRFSGs4enp1dDhva2g2VTJYSUg1dEZBY21xU29F?oc=5"
    ],
    [
-    "Alineaciones de Atlético de Madrid vs Celta de Vigo: Estadísticas, horarios y dónde ver",
-    "Ruptura360",
-    "2026-12-20T14:15",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWhLR3d6bGJKbXc2OHhQanZhREF6NG1OZG1ZWTlRTG1xX0RHa09hWk1nSVNUNGlrbVFGREJSQ1BjSWZSY3g2Z0FpRFdzeVlubG02Y1Z1WWtqdVZTU0xpQWZhTzhpemxHMU41Tl9NYjVtNk43cWRia2szS3doYWlpUw?oc=5"
+    "Celta vs Atlético de Madrid: horario y dónde ver la Jornada 17 de LaLiga en México",
+    "Antena San Luis",
+    "2026-12-20T16:54",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM2x3dW1GQW5QYXk1M1VPa2dWUzVzaG54YXlVZF9uQmFacGFpOGk3VEIzaGFVX211b1l3QW1Kd1c3Z0dtZEhLY0ItbTVkZG9kamxKV003RDNnSTQ2R0NTeGtmOTJ5OE9UWktnS19IenVNLUN0M0RQUjd6RGhESmtsX0RiU1pIQQ?oc=5"
    ],
    [
-    "Celta de Vigo vs Atlético de Madrid, hoy por LaLiga: horario, formaciones y cómo ver en vivo",
-    "DSports",
-    "2026-12-20T13:31",
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTU9RTzd0R0xwNDN0WFhhTTJIVnV4aXhET3BLVTV3cGY0ZnZROENLQmxVQUR4WGN0VU1neC0wTWhQdUdENHIxRFllN2ZOUDF5b3pxMTRGeTIwRGNlRm1nYWhkVnZTa2dSNXpHb2pzdWJBYWlsbkNaUHo1Znp6RHg5d1hVb3Q1RS1sT3MwclJxN2NBNVdldE1DNjVFM3d5QTZ2RnJsSVdpdFV5a3EyUkk3M3FGTlJfZlBkTzRwenZDSGFNeGZhMzVfQUVNaFJjeXRrRWFnZlZUaHpSb3RDVEHSAeMBQVVfeXFMTThnUUFnbWtUOUFYUDZpTVhuVmpZNTd6NVMtTDZRenl3dUs1UEdXQ21vVTF4YU1yb1ZXOFYxTGNXVkZfYUJiQzVsc0FwMVE0UUh3X000aC1VcUh3SEdsVmtTSzg5U3Ric3VNVEdnSFI1UjMyaE5nUUxwUlJYSlZaY0RmZ2FucGhVdjhrMlhna2twODZaUDdaQlhlX2ZqN0xDWTJLa0wzejd2aWhiZEJNc2RGWmxvYWV3V0lxTE9qcTF"
+    "Noticias de Atlético de Madrid hoy: la visita a Celta, las bajas y el posible fichaje de Amad Diallo",
+    "Bolavip",
+    "2026-12-20T15:42",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdDUzV1NUMXpaQUdVaEpoeHlhbFp4V0gwY1hDUk1FNGFDdFNYbERKTWJ3U3VMVS1tYW5CZ2NKYklkc1ljS0ZFcHRNX2V6bjhnTEVpNk1pOUdxcktsa2ZyXy1nS1E3aVVlNFgyeTFDV2s1UnpOaW1kNHZZQ2NZbG40emtqaEJadUYtYTRLd0Fkd2pwVl9JUWVqTXFPOEw5Y1VpVzM1YU8tMzlpZGZVTDBQVGlBZ3ZpNmc1LTMyR3dsY3ZHRGvSAcgBQVVfeXFMT1R3aERyaXZTbDFmN2Zxc2JBRGZBb1pMdzhsVDVqZW1zZUZzOGlVdW8ydWl4VF9SMElDRER2bmdxdXpWVUZtVGgtZjVkbi16UHNvdzNsMGNiWEZaTk5USUhzcFUwLVgxd1Q1aUlaaUlsOXpraEhyYThwYktCbVh2c2k5WENtVlpaQWN6RFluUldaZ1FqSXgwUmQ4WnBNUjdKbFgwazNhU3VHck94LXhVU1UzdnQyNDNWMlk4VnRCaWJwakNhYUxYUlQ?oc=5"
    ],
    [
-    "Pronóstico Celta de Vigo - Atlético Madrid - LaLiga",
-    "SportyTrader",
-    "2026-12-20T13:13",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbHZHa3VBWV8wMnhncEZSOXpvTUhZVFYwY1F6Z1NVXzA4QzFQbERMNDdOQW1maEczd3BuZW9aQmlqR3V1SWZTbFNrU3RYZzdHU2hTc1JqRTl5d0xzMURpZEZtT2dzOWEyVmlMQ2NSR3U2cUhBbVlOVXpyMDd4b2hfR2VxQQ?oc=5"
+    "Dónde ver Celta de Vigo vs Atlético de Madrid: Hora y canal TV para Obed Vargas en LaLiga",
+    "MARCA",
+    "2026-12-20T15:33",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcnpxb1F0OUtNbXhaVWh5ZzFOOGlfMXR2THpGNkdPNTZ2MFVkdXNDLW1OQzFfUmx2UkpBd3VxRV9ORlNBeWhraTlPVkZaMGlMSjZwZ180eDI3YmF1cTFIN3NkbndCOG5qM0I5ckNKdVNPeWVidWw5YVpneVE3SGRyd2Y4THc1ak50Q1JGTnhkLXhfbl9udWpLRGw0UzhEeHlnT1RJRUF3cTJxMGNISWFvNjV4RTVrSGQ5VDllRHJ5a3luWHRZSndqMnZR0gHKAUFVX3lxTE9IVzRZUG5GNmtqUklfNlJiYjh1LXd1NHl0bnA2bkJHcHVndUpJSDJmeGd5YjhQOWtodmhST2V6WkdwQy13MnVrZXlsLXVVbEpjR2xLckc5Z2h6TnRiamtFZmNYclRWQmpyWkM2d00tTm00SnUtc3RVb2J3NWstdVY1bnJzaVhzSnl6RjYwYW0tVS1EWlBvT040MzcyeDM4a2JQZnBuNVQ5VWl3T0luOVpWYUlnbE9UaWdLbUp0TURTbzF1VVZxVnltVGc?oc=5"
    ],
    [
-    "Celta - Atlético de Madrid: datos, bajas y claves en Balaídos",
-    "Betsuites",
-    "2026-12-20T12:53",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjMlVwbXdVZXFUSlozRlJVTXVaUjdYblA4d0JNM2lNTzN6VU0xRjlYZGM0aGtrR1V1TDlFSGRPdTI0djRDWWV6QjV1WjhZNkh1UE40cll1Y1h6U2VPQk0waVFrQ0trOGQ3bHhmeHVNcTU2UHFmWTlXYmpyVUxzQQ?oc=5"
+    "Por qué no juega Julián Álvarez hoy en Atlético de Madrid vs. Celta de Vigo por La Liga",
+    "Bolavip Argentina",
+    "2026-12-20T15:23",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdm55MWxsTUNldHhHWFpRb25jQkNpVjJpVkVyWDRia0VvblQ0bWwzYmdEMm52TmNQVTA0WnNza2xua3VZZ2FRclNSNkdMSFAxbDBiOXlzVEd4QVdCZHotLW82S3NQVy1jblNneGo1V3ZXaHRkN0lJWk5MUWdXX1JwUDhBN3ZJRVB3WkNCRU1temVIVlZ6elJrRHhkU3NQVk5KRFVQQWk4T25iQkw3V2txMFBMX1l5eTBiZ1U2TGtyWnd6RkNSanVrSnZR0gHPAUFVX3lxTE1BWEFuTkRoWW9SQ0ZGNm40aHdPQjNENHNfamlGYko0OUtQLVhRR050RkViVTc3U3hDTkFpTVFrZUROZ3JwenFrWExXcVA4cVVqR3cya1FSajdld1pkdWdpdk84VmlFZkwxN3FJak5zMHBpVFJsYjR2YjJqYkdNbU1wMlB1ZzFnT2dlYTZLN1Y0U2poQ3ZVbUJXSHBFR2xBak1BaVE5MERWNmM4RjB1c2N5bTI2VU9XeTVTRm9YR0tuazZldk5qUURIRHdqbW5XUQ?oc=5"
    ]
   ],
   "Elche": [
    [
-    "TJ Shorts, baja de última hora para Valencia Basket contra la Laguna Tenerife",
-    "Superdeporte",
-    "2026-12-20T11:34",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR2QwdGRQVTg2bTZ4RGp5a205TGJvWjBCcTF0NkNhWEpSMnNMWWZCLVkzb0N6emI0MTRkSTBYU1dGVDVnSEZwUWFCb0FYOUxWRFpnRlBKTmtaam54RkFIc3prX2xLMm1VY0VOaG9xbzVfR1ZKTzhYTVRIRDk5WG81U3B6SDJERW5TTElxYk16dDVOMlFFaEZLQU5oYlTSAaIBQVVfeXFMTlpQN1hhSEphMjYyazk1UlpRal91XzBqWTh5cWppbElYbWwwaHNXV1d3RmVXdHVyYU5adGNUcmlrMXQ5UUxibm94LTVQX3FaVmVIYWdpX2RXdnEwQ2d0aVpEZmF2eE5VcFhSeVAtSVRVRG8tdmxRSTBnQUFub1FlUk9HcGNfZzJhYkR5MnJkVGdBTWU3RDBVd3dCUm5zaEZ1YzJB?oc=5"
+    "Primera baja para Cruz Azul: se incorpará al Puebla para el Clausura 2027",
+    "Vamos Azul",
+    "2026-12-20T20:53",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRnNmTHVxanVFclRxTjc4TTZrd1RwWHdSODg0SG4wRTZESzVBMVc0eEx1b0otV216S0JLYTdvWjB5WGdvYl9LeGRRVldyVU5JeUpIbG5wdWZTbzBkcDVyeVJuUm9iYnVScjNxSXpKdVpiUUpudzhPdjk2ZWpfRTdXNnRMR3IyMHhEWkpGWHlybVhTRVoyRzQ4MWlNMFdqU0ptX2hFUk1IeGRTbkh4Ql9qbkpjbExkS0FjTi1DMDlwSzRaQmtRMWtv?oc=5"
    ],
    [
-    "Pérez Llorca anuncia 10 millones en ayudas para modernizar los regadíos en la Comunitat",
+    "El Elche CF está en la lona y Coudet y Bragarnik tienen mucho trabajo por delante",
     "Alicante Plaza",
-    "2026-12-20T10:26",
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUzFfeVhQWkYxMmJkdEhlMm5IRnlfTno2dnRLWmt6aDFjUnZxdFJCOW4xN3lVaHM5VS1FSDB1M3A3anRLRkFHRUg0bmNzVVU1V1dkMlBHY0s4ejlsd3FWWXNwR3JZZXY0VEJFaGVhQ3FyM19WNFhNcGg0a0NhdE9wMWx1QXVvc2NFV1FzRkhHTWczanA3eVNPdVRvZXlSbmxnaE40ai1UWVkyQ2E3UkREeWJRVks4WjNsQlNqUEV5NnZCaTFYY205S3I4eTgzV1E3NTZUWjFsdGoxOHZSVWVGLQ?oc=5"
+    "2026-12-20T20:35",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNTNFM0xZMlMzbG9BMjRLUXVSeVdQWTJsS0VwSGVzdktIMTJRYlFWZVJZSWx0NWItNGNTd2lTcmN6eTZQc0VZUi1JZVZfQW0xQkJjc0Y0RDZQdk9FU1ZOSW9HemdaOWpMQ21PTFFfWlZWLXFWamtZZ2hmcmFwRFNiVlVqOUhQTFVEWVpieHl2bGF0THBFY19rMlppWHVCZ18zdTlTRWZ3S3hmSElPczRhRjZUUmpoX0otMkpGMGgtOG5aVmY1NXBMZlZmQTFEazFXY3Zn?oc=5"
    ],
    [
-    "LA PREVIA DEL ELCHE CF VS SEVILLA FC DE LALIGA 26/27",
-    "Sevilla FC",
-    "2026-12-20T09:44",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOExwMzhwcWEyX3htRFRBWkZtWFlvOWFUQXFJcWxaejRmN090SVltelNtUEN6Q09QczJDWE10NU56cjBCRmJCdGUwSUd4RTNaRUtEWkZXR01vUFh5Uk9HbnVxaGxfcUNnZnY4MFZXazlCNlZkc1JpcWFUOEF3YkY2cnZHbU96Z1FD?oc=5"
+    "Parte médico oficial y tiempo de baja de Edu Expósito | Analítica Fantasy",
+    "Howl.link",
+    "2026-12-20T20:32",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA1RklzZno4YXJyamZQd1hRLUphV3ZldkJVUDgtM0x3eU1TQU96bVpyWmc1ZUVyM09XVE9z?oc=5"
    ],
    [
-    "La previa de Martín Anselmi ante el Rayo Vallecano",
-    "Elche CF",
-    "2026-12-20T09:38",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMWZoLVl5LTM5NjVXaGJVYnFEYVZGajVlNFRiWmVxUE01bnUyelowVzhmYVo0MlJUaTR6UUYtaGxlbllFR19wN0FQM1hDR19iYzZFZ3oyMm5OOEJ6dzF2V1JZVXlwaU4xejNSOTNrXzdub0VEZm9YYXljcUFGV3hvcG83U2hRTWZBLUE?oc=5"
+    "Rebbach, sancionado: baja en el Betis – Alavés | Analítica Fantasy",
+    "Howl.link",
+    "2026-12-20T20:05",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pLUFzNl85NV8xbW9QVGRLYWJyY0VsRXdIRXBzcHhCV05DQjJHZ1Y5cF9nMFZnYUc4aWEw?oc=5"
    ],
    [
-    "Bragarnik cambia de entrenador en el Elche CF, pero no de credo futbolístico",
-    "Plaza Deportiva",
-    "2026-12-20T02:35",
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX1JhZEd6RGJ3dHVWSmxzcm5UbFRvTnc0SkJyd1pQUW1YTGVHQWhxaXphTWdzUzhlTkdxaTZDZU45TThueENyMVBESi1oazdjd3BiaUZTSmc0aDh2b3lkZXhvbG1hTy1MZlQ3RTBCU1pPaUxSeFBIRHNrR2dyOVdUYTVWeDFVN3laR21WUEg2bUplcUR5S0syeHJxM0FxcXhYNUF5VXk0N1Z5MjZVeW9tTjV2MnlqdVcwOV9jczZrMDF3OWxYR0RjeS04eVhWMHd4MUJPeA?oc=5"
+    "Bigas vuelve a lesionarse y Lomónaco debuta con el Elche en Liga",
+    "Jornada Perfecta",
+    "2026-12-20T19:50",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Oc2g3bXZ1dEExekR0dm12VnRpWV96ZXYtU3FnRGRUQUNiRUMtR2FSUk5zTlk4TENNUldaOWgyTlNWVFZrUFBEeVRpbGxucVZzVVZud3ExeHJMc19aXzJseHVGamNUT2l1cFI2SlFB?oc=5"
    ],
    [
-    "Alavés vs Elche: horario, canal y dónde ver EN VIVO el partido de LaLiga 2026",
-    "Te Caché!",
-    "2026-12-20T00:24",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXk4eUFuRmgteENtcEpxR0xvQVRFRjlFSFFvQ0hMYkNqT0hvSFlpcnIyUU1mYnFDS2hMdXNvWDY3QVd1ZThJQXIzWFd2S0txclZnNjBKY1hvWjQyOHRjNDktUFAybDdwN2thalljRnZNYXVxU21wS1pKcWlzZHRsaXoxVXk5SW11ZkdTd1kxVVR2LW1ST3hVMXJhOWhxRUFKVzFSXw?oc=5"
+    "Alineaciones confirmadas del Deportivo de A Coruña - Real Madrid de la jornada 17 de LaLiga",
+    "Howl.link",
+    "2026-12-20T19:43",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE04UEJPaWVSMUpyZDkyM1dnczE0V2szRU55cGpjRnk4eGplclI4WXZXNlUzTmxweHVkdktJ?oc=5"
    ]
   ],
   "Getafe": [
    [
-    "Carvajal y Djené se recuperan y vuelven a la convocatoria del Getafe",
+    "Las notas del Getafe CF 1-0 Levante UD: el VAR evita la portería a cero de Dela",
+    "Plaza Deportiva",
+    "2026-12-20T20:39",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbXZ6eGs5czdBbXNtdzQxRWYzNHhqZmtnRmdQUmpMaEhvc0FjRU51Smw4cmxTemdJajAzeWFnb3Bwak83X0NXbFNEUzduWm1uS29Ea05tcFpfSjhFNTZzNXgwRDJYTzJsX1BweS10WnRPbHJPZXRHWUlnOXNkR21BdTF0RWVsMzNPamZmdWJQYWFrb1BzZXlRaENiRDJ5S2JIMGc?oc=5"
+   ],
+   [
+    "El VAR vuelve a ensañarse con el Levante UD en los minutos finales con un penalti muy dudoso (1-0)",
+    "Plaza Deportiva",
+    "2026-12-20T20:29",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWkczNDNsazJHRUx1TTFxSFRBSW1RUkNQSUcyUXR2dmFROVVsQW5xbzY5VlFGYmtVeGhUTTdqXzhvMUxJcnhGMFFRNzhjN3UwNFJ6WUFpMFRvbkVENmNlbkwxcDdmQWlkd1VCZlNxU250VGNuenJIZ1FGZVRSLU80Ylhnci03YTM5d3N1a0lwYVVTWWgzdU5DeElSVDlsOTBJ?oc=5"
+   ],
+   [
+    "Carvajal, Djené y Terrats se recuperan y vuelven a la convocatoria del Getafe",
     "Jornada Perfecta",
-    "2026-12-20T14:00",
+    "2026-12-20T19:27",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbjVCZjJOSkF3WXZ3eERiRjMtVkZBSXBMWjg0TjNJemtOZlltUkNuazlYVmJxRU1ONGRsMzRBVm1UR1p0Tmd4ZDhKT0Z1Mkl6TUc4UmRDaDNNNzh3X0tiN1YyN2pyWUN1elhSa0NUc2hxTXkyNDlTWkJpUnpBRWhianJB?oc=5"
    ],
    [
-    "Bordalás se agarra ante el Levante al Coliseum donde el Getafe ha marcado todos sus goles de Liga",
-    "ElGOLdigital",
-    "2026-12-20T10:45",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxQV2tDS2xNOTFZeElKYzM4SGhBSTQxQUw0WXcwTWlKbTFKZHJIZVpzOW5ZbEwxMDhVcDZFcXNuSVNoWEJVMExtaVphOUJfanByQ25vSk5zdTRSMFphUXB4Y1ptV2dNZmRUR0d0a2FzckFpSWw1V3VDS3dTTVdLUXlJa1VBX0pGNmhmOF9DeG9VRDlYYnEzajMxSkYzdVAwZw?oc=5"
-   ],
-   [
-    "Getafe CF - Levante UD | pronósticos + mejores cuotas | 20.12.2026",
-    "Futbol24",
-    "2026-12-20T10:43",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOREtiTTMxQ2F6Uy1NZXlwdkU4eUYtTXlLUlRfVHZqSDgyM2ttWDlRVUVsR2NEaW5CMTRPT3k3eUxoNFZNWkNxMjVrektnT25qU3FnWmhrQkFlOHZEUUczZHRZRHBsb3hEamF3MmhJNGhSRlcwSEh6c0Rid3FKbENGNUJoRVJNQTdPWEgzdm90d3d0QXd4blA1ZzFpd2V4NTh0TTQw?oc=5"
-   ],
-   [
-    "Getafe CF - Levante UD: Batalla en el Coliseum antes de Navidad",
+    "Oficial: Este es el once del Levante UD contra el Getafe CF",
     "Levante-EMV",
-    "2026-12-20T06:02",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcHV3UENVcXpsYXBsX3BYbFBkaVNPR21TX1pza0hLZG9GemMxQzJIRlNMbHcyZTZBRkdmNV90dUU1UTRaRTFSMGh3NllaanBtNTB2a0lnc3RwMmNOQUo1cEJZNHN5YzUzRXF5YmVoYmJqcTVJbVFma2syVG02SVdWZWVPNXo2SVVQLUZqTEh0NjVmeW9XbUHSAZsBQVVfeXFMTldPd1MyZWItdUxDemtqOHVpS2FSeExFMkw4c1pxaUEtUnFOcmtkUmppUDB3WFBPU1NNUVl3c01tLV8tbmdtQVJYUVlGN2RBV0VkZ2ZTczlnYmZEcklnZWxPY2Q0RlI4QzVzMVpoeEtWLS1aX2RsVTdGczN4bmdlZ1pHRmRvTjRxeEQ2YnBaN0p5THFUYnkwRTd6dk0?oc=5"
+    "2026-12-20T18:04",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUZBVjlTVEpyQ1JtSlpGMWthZlItNUJhMnJpYjhWNi1YOEJQVFotVVFVWTdoSGRuT291eGRYRk53RWNvWnl1eXhQNEVPMTJMbzBrN0N6UENuZVVaamhIWUN4Wk1iR1RGb0xBRGk5akQxSWlFbER1b212cnl3NlNMMUhoOGt3SHVja19ncktnYWxTWmktQm9PcdIBngFBVV95cUxPU0NBdjRBS0w5WE4yQlF2Uzh5Q0MyQS1PMHBGRnl2amRMa1R2MmJhZ3FjZXYwNWFkOGJMcWZRMDU1VVIyd3hzX3VHUmVqTkJ1eFZGUDNtckdQTkduOEFJRlNJdlJ0NHpsaF9uc3JSVkJJZVVsdllTQ3FuUFR3MUZUNElrQzZINFFUNVZ5V1Q0THlhRFdTdS1yNFZnT3BtUQ?oc=5"
    ],
    [
-    "El Getafe recibe al Levante en un duelo por la permanencia",
-    "Madrid Actual",
-    "2026-12-19T17:57",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYzIwZVFoaUpJVnJmelJUVFM4WVU4Nmo4SE54YjYxdVE4bTl0VXZnZ1hWMW53VF9pMVFwRGs4U2RpenpJQzg3QV92dEpsUzM1S0dBODhwR2U1TmsyVkNoUmowbk1kaXJvckZtYjNyaFNFNndPdFVFMUpzcHJQTjU2c3lNV2t0RUVXdGxhaHh4Rkxlb2xNRS1BTExWYUhXNVpXOHZHYm5UYWFTaWZ4Y0xkN2taQ2hiX1BLTnZidzF4UQ?oc=5"
+    "El once del Levante UD para visitar El Coliseum",
+    "Plaza Deportiva",
+    "2026-12-20T17:22",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdUw3dHNBV0o0RGFpRU9LRXRWdEY4M3FYd2xCdlUyWmFPaF9ISGFBS2I5NFg1ZU9iM3c3TExrZXFYWHZ5OThTTm9OOE1DMUZreXhyZUpzVDNqNFV6Rkl4SVJUWnRYdy1KUzN2UUktMnlQdFQ4djdnYWF6dEJGQTZPX05BZWs2cjdYM05pbHd6anVVX2xnOEZxbjhzWXVRRVZzemJUYmVWQXhVU2JxS0wxVkJscw?oc=5"
    ],
    [
-    "La previa: Getafe CF-Levante UD",
-    "Levante UD | Web Oficial",
-    "2026-12-19T17:38",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE02Y3JsazNvV0ZHYUk2ckJYQUw4b19CUkxCWURVQzhYUGNVRWt4T0hYZnR3VUFDekFuLWk1WnU4bml4VF9xQjYyMFBldG1yRkJDODVfcElCZGhxOHNtMWxBNGh4ZjRidHlaTmtlS250NTlrS2c?oc=5"
+    "Alineaciones de Getafe CF vs Levante UD: Estadísticas, horarios y dónde ver",
+    "Ruptura360",
+    "2026-12-20T16:30",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZThXbGdZNktwbHdlZGI1S1d4TTJndGJCX0ZUeEc4TVNQWWpXbmkwTEtDN0ItYkFWM3AwQlpLWFhEOVE0dTVINFN3U3AybnQ3VDBTM18tLU9oSTZMci1ROFJLWVFJZVM5ZTFtTmxZMzVXODZjOVFpWHlsaTJ3QlVyVjdjV2s0Q1NkRURzeUVjd3cwdw?oc=5"
    ]
   ],
   "La Coruna": [
    [
-    "Huijsen ya tiene una fecha marcada para volver",
-    "Bernabéu Digital",
-    "2026-12-20T13:00",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHVwMVNfX21VTmh4SzR1NC1MSjlVemtNNGVaOGt4WkRwVTJpYkF3X0U5Y2Vuelk0R2J5ZWJXTDdzU05ha0lfakswT2xoWVZyNnAxN0U0Z3AyS1FTXy04UzZnWHBBVjd6bHN0VjR0SFE0anZldFB2SGVtQVNFc2J6eXNB?oc=5"
+    "Oficial: Mourinho sale con Camavinga, Diomande y Rüdiger de inicio en Riazor",
+    "Defensa Central",
+    "2026-12-20T19:44",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMVJROGpOZnFFYjZwNkYwWVpGcVRjaGVfbUZ1TGgxVDRTV1E5UHpnbTc0b2xxSV9ZRTZBdmo1bjNZUlZtY2RZS2d3eDN2czJKc1ZQUVl2SjlHLXczc3l4VXdPZ1NBTzJlWFZQUF9kU25BaEVpdFhzbmxCS3c2bGNkRlB1VTJJZlE0VEZpeDZBNFFSakNjSzZsdnY3eEpFV0NhSVU2VWZUMjluSmRIYVkwSTVucHhMS1F6ZXJXdFVUN1VLV2p1VmJDNFNPV1BRQQ?oc=5"
    ],
    [
-    "La convocatoria del Real Madrid y el árbitro ante el Deportivo",
-    "madridistaReal",
-    "2026-12-20T12:30",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVk9QcUpvcW9nRmlNNV9VTUhTMHBIZjJFZ0VPdEV5T3BwMnNkME84bVhQUkVZaGViV2JheFdVWDcxVF9oUFhXcEtkOFg1U0p4M1V4OTVjcWNGbUplcHJrS3dOaV9pbXcxZkd6RlhEbkFSMU02WHV2azRFaDRSZS1QQkt4OXNhNHlHTE9xTmlPb2xBakhL?oc=5"
+    "54 días de baja y solo duró 43 minutos en cancha: la enfermería no suelta a Yerry Mina",
+    "Claro Sports",
+    "2026-12-20T19:04",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE0talp1TmVPUmpLOExPRFZEUTNacDlMN04ydk1BTEVobTVKRzVlTkRlOGZoclc5elJodGdpOVVNZlRmM3dwVGQwUGN5dGQ5M1FCWUExeEZlRi1NSU16akp2c0o4aWZEclk4Z1cxNkw3ZkNLTVFYejZ3?oc=5"
    ],
    [
-    "Obligado a ganar: el Madrid se juega mucho en su última cita de 2026",
-    "Bernabéu Digital",
-    "2026-12-20T12:30",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRVEzLUU2eUpNTzFLNFJlMFNocHVpNzZaOUg4elJZaWVZWF9fdmptVFRsa1ZKUXV6YzA3cElOc1FxWnJhSjUzN0tQcktVQW1VbXR4MEZPNUJPb09STXlHbTdsNVFlOUtfd0Jjc0QzMjBTaGFqUGlRUnJZSjFBQ1BGbFZ3ZkpSZDREMTR0UjB3?oc=5"
+    "Posiciones de Real Madrid vs La Coruña: Estadísticas, horarios y dónde ver",
+    "Xpectro",
+    "2026-12-20T19:00",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcExzN2JBbVY3SEYtVFVVUjhyazlrUXVYTWRRdUVaZGR0R2RUN3hZOGhPUVA4ZjJKOWpfelgwYlVQaDN4bEdSb3llaTFZOGlra3VQVHpydUE3VmpkSURmMEthbFBUWGJrVEZncVFscjhOU3BuMWlWdDRVWkVIbGNsU1U4a0F6UVFfY2RqRW02MDUwQ2RBclZObHFNOA?oc=5"
    ],
    [
-    "Deportivo La Coruña vs Real Madrid en vivo: canales, streaming y horarios de LaLiga 2026/27 para México, Latinoamérica y USA",
-    "DAZN",
-    "2026-12-20T12:18",
-    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQamlyRnhjQWFHOTBOTTJXLU9oOTdDVVNaWXdhNWNxUXpET2dyX3hlZ013X3ZTVkxCV2RqNjl4YXVJbV8xUFEzSjJHc1laX0ROTndaLXFOVjg5SlUtWTBVV3RqM1kzWVZqQk5DTVJjakVCVXIyYkw5aERhaDhrYkluMEFHdWhQV0p6NnZwLUZQLW1lTlk3TVNlN2NXaFRfcE83QUtuYmxqaF9SSVktNndlX0JBM2xYeUl5YmhXT0x2b0NwSmxKaHVGWElGallXNFBvNXI5SzQzaWN0b2M?oc=5"
+    "Alineaciones de Deportivo La Coruña vs Real Madrid: Estadísticas, horarios y dónde ver",
+    "Ruptura360",
+    "2026-12-20T19:00",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE8ydTlpc3FleXFwb01mVk1RWUEwSnhXODVua2pKRi1CRGNRTG1qVW1NMjJlR0ZZeGZwdW1ZWW8zTk5uYmJZR1VzUFdqVnMyS3l0Z3Q4djB0NGJTS3JPb25IdGtYU2xmOEtUYk5qVWpMS1V3eEhTVXQ4UXpVOW8?oc=5"
    ],
    [
-    "Pronóstico Deportivo La Coruña Real Madrid - LaLiga 20/12/26",
-    "SportyTrader",
-    "2026-12-20T12:14",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSEc5eDE5X1dDeVJMTVppUDI1MWhxUUxqTWFZWlFXTHZpQnRzQ2RKRUMyRF80dHktbkpDNk5hWUFFZ1Y0ODVuNGtJYmk5b2xQRGFWRkJ2SHY2YWVZYTBGeTAtVEhJQnBhRnN5U0Z4SnpVT0ttM01Za0NuRjZEblJhcXBQTmNCVHl6V3pF?oc=5"
+    "Horario, canal y dónde ver hoy por TV el Deportivo de La Coruña - Real Madrid de LaLiga EA Sports: Primera división de fútbol",
+    "Mundo Deportivo",
+    "2026-12-20T18:56",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTVZHUWlLcXFEZ3hVZTZIb1g3NXp4Sm0tN05hU0lMSElyR0FOaV92RF9QMWg5a0NGcU05TzUtSXFYYlVDY1ZmX1RPRDJmeDBPUHd0NUZNRnJ2SldldHgwUHBzRXVSUkctLXJLUmFtTDQ5Zy1yLTlXXzZLLXZkanM1Znp6RWdqTEVwWWdoeER2b2dkOEdrZzVVN1p4N3k2d2J2bXpQQW9YY2ttSG55c3NlTk5wcjFmYTFPT2hYclJqTmQtaHNrNU5nelVEb3VabkhHVWtNS9IB4gFBVV95cUxQVnk3cFlhZ2VQV3BHTE5sNFp4NTVRNlc4Wk0yM1lNTnZCSWxMQ1FUczAzOFpCX3RqakFjcVY0V0tZXzN2RUc4UExjckwzREZkMHJsZldZdjgyb0NUSnMzUnMxYnJTNG5PRWpLNkJydVo2WlNCQW5MUU5USklTOUI2eHEteHBNOWhXazhjTW9Rb1dTcnZqLTRGWmtwYi1TdXpKS1RkYVAwOXlKRmxpZVlqOE5yREkxOHF3dnFsLUt1TlZtVHdpTFNvdkc"
    ],
    [
-    "El delantero francés quiere mantener su espectacular racha ante el Deportivo",
-    "Bernabéu Digital",
-    "2026-12-20T09:30",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3lhVXdYWFFvaHBoeGZSMjZFbDZ2czVGV3c5WlVhakhvNnBteGpMMnJ2cGc1UnZQQ0I0cm9QQ2FydWhIbW1id1I5REMxcXE4S1FTd2JsNGc1MmJwZlV2X1U2dVRudnVJdUJCeFB1SW9mbVpxLUFWMXZWWms4NkQxaGVUT0wxT0ZpSjQ4eWpzX0R3dFQzYU1FSWczU2d3LXdYY2FUT3JR?oc=5"
+    "Atlético de Madrid reacciona y gana 2-0 en Vigo",
+    "Diario El Salvador",
+    "2026-12-20T18:42",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMlRKWDJ0WS1jMW84WGV4V1BYRWZrQ3lLSkMyQzRpUGJ5aFhoYXdpWl8tMGpZcVVyRU5ra0I2cUJhOXZRckFaVU1aVXVwRDZNVS1BV0VMUWVKOEUwSjBxUWYydVp3aDNuSlhjRjhuR3lZcFRCYldqNDVRV2NzUUs1Sm1jMVNFbmxFZnIzMWJZcUEtU3VOY3V4ZFh3?oc=5"
    ]
   ],
   "Levante": [
    [
-    "Levante UD 3-1 Villarreal: crónica y goles de Primera RFEF",
-    "Las Futbolistas",
-    "2026-12-20T13:33",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMUN4eHJ3Yno3dHpxbkRqLUJkS3ZiWVloYk5yMjNGVFcyeGhzdGZnc0xHV1VqSjhZY3lzVXNPampidHI1SVAtQXhzaGNjSzB0WHV5b3AxZF9saElOcmpHTURPMjJoNGhuR3pWWEJUWFdWTGwyd1lVNG1VOXVtVFRnMk13eDN6SnRiSEpfSjlRbw?oc=5"
-   ],
-   [
-    "Getafe y Levante se miden en un duelo decisivo antes de acabar el año",
-    "NEKO Deportes",
-    "2026-12-20T12:14",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUtiM2JoT1dxNHNCeE1yOGZrTnE0dGtCamNWREsyZFhjMlE1d2hqRmlLbVM1bnQ2ckFIUEJvdlVlbl90RlpfRUFqcGJyZnM3QnRYdUNGcTBiT1VsZ0lYU0ZBRTljcVh3OXU0M2VqT09wZndteElydVQzRzNDdDh6dnBQNEYyRGZiRFMtbmRmaHBjLVpKUExGRlJvMA?oc=5"
-   ],
-   [
-    "Valencia Basket busca prolongar su racha triunfal ante un Cadí La Seu que se juega la Copa de la Reina",
+    "Otro esperpento arbitral deja al Levante UD en descenso por Navidad",
     "Levante-EMV",
-    "2026-12-20T12:00",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWVdpajJFNG5oQWRJNDFJU3dTdndCb2R5Sk1rUG9PTGpUY0lDVjM5UXZ6emozQjEwMFRJUk5lbnVNSXc5dXU2eGVyMF95LWRya0JzcF9hTUJLejUxNDdJVzhTenVhS1Q5NmljMERIa0R2QTR4ZDhOanlhd2I0SFRrN1VrdEtjVGtyWTlQRlg2X0h3Y2NiX3ljZ0d3MVg5MzNzU2FtLS10STZWUHdvSXhCTmtKbDFxWGFLS0MxZjFfa3VIQnRvamJNRS1HdFI0aXl20gHWAUFVX3lxTE1VUThXdnVJYnZqbGF2alg0cTRnbUVtV0ZSVXYwT0ZBUmExaDVTWFR0Q0g3NHUzTHVwRmNRQkN0X3VoM2sxR09PckFVZDRPeGNvdEpqd19Teng5LTdyWGdWcWZ5VUpLVDBpbk9meHItWi1NTkEyc3hpQl9TUDZpa3BBNVhZU0hyZThFVUxMblp0ODFKaFVmRjVjX19Jc3RpaGRPTWxCQUVjVGwxbGNybkdPeDI3NklMVDJuMEUyalNKUkxqMndjRXhaQ3pVUEF"
+    "2026-12-20T20:52",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTHFMMTVMSkdOTmZsS25lZFBPMnlJeWlhNjBXZGkyLU5pclNEUnRzNzlQX2pDXzVOOEJ1ZDVkaXB6bXVVZTNERlpIVVh3dnNOLUdnczIxM0g4YzdMUWdmVUxCa3pfaFkyU3dpeWx6TEs1azBvekZJaW50Qk5NZi0xVGZGZmQ2UHRJU3o0dEljeWNIVkUwOFRKQkJJS1NsWnVIcVhCTkIwTzYxOFVy0gGyAUFVX3lxTE5TbXMzcndobm9DYm94MUhtVkMyWWE4X0lzazctU0lvZ2tZMkExdEhvamNVSTQtVkxnY1IxVnZhT21aZ0ttcnFoYlVQQzJNdC1pcERjUFlUVWYwQXM0RlNFT0lxb0VPdUZzb2kydUdoelhzX09TeUdCX0xvMlNISVVRT3I4cHdpRnc5aWtDY1hObWtrSU1adk5vWjlodFFiTW56T2JRQ0hvdzRJTzhFSno3eUE?oc=5"
    ],
    [
-    "Getafe CF - Levante UD | pronósticos + mejores cuotas | 20.12.2026",
-    "Futbol24",
-    "2026-12-20T10:43",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOREtiTTMxQ2F6Uy1NZXlwdkU4eUYtTXlLUlRfVHZqSDgyM2ttWDlRVUVsR2NEaW5CMTRPT3k3eUxoNFZNWkNxMjVrektnT25qU3FnWmhrQkFlOHZEUUczZHRZRHBsb3hEamF3MmhJNGhSRlcwSEh6c0Rid3FKbENGNUJoRVJNQTdPWEgzdm90d3d0QXd4blA1ZzFpd2V4NTh0TTQw?oc=5"
+    "Las notas del Getafe CF 1-0 Levante UD: el VAR evita la portería a cero de Dela",
+    "Plaza Deportiva",
+    "2026-12-20T20:39",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbXZ6eGs5czdBbXNtdzQxRWYzNHhqZmtnRmdQUmpMaEhvc0FjRU51Smw4cmxTemdJajAzeWFnb3Bwak83X0NXbFNEUzduWm1uS29Ea05tcFpfSjhFNTZzNXgwRDJYTzJsX1BweS10WnRPbHJPZXRHWUlnOXNkR21BdTF0RWVsMzNPamZmdWJQYWFrb1BzZXlRaENiRDJ5S2JIMGc?oc=5"
    ],
    [
-    "El incrédulo dato de Robbie Ure tras su gol al Racing de Santander",
-    "Vamos Mi Sevilla",
-    "2026-12-20T09:35",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNazdpYW5QZUNDUFJXSk9hek5WdUljVHZHbUhLZ29VTUYxaGhNUmF4M1dlUWg0dmViMl9SMF90TGc2RTc3MS1qVGd5Nk81ZkxYZVRsRHVWZEE1VmxRWkRCRHFyY3hhTUxIcGJ5YWJoMXJMb0FHWmlac01wckVMaTNhY3R0d2d6WjIxc0U2dGx6SGgxWHlaaTFIQkFGVzRSRmljT2c?oc=5"
+    "El VAR vuelve a ensañarse con el Levante UD en los minutos finales con un penalti muy dudoso (1-0)",
+    "Plaza Deportiva",
+    "2026-12-20T20:29",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWkczNDNsazJHRUx1TTFxSFRBSW1RUkNQSUcyUXR2dmFROVVsQW5xbzY5VlFGYmtVeGhUTTdqXzhvMUxJcnhGMFFRNzhjN3UwNFJ6WUFpMFRvbkVENmNlbkwxcDdmQWlkd1VCZlNxU250VGNuenJIZ1FGZVRSLU80Ylhnci03YTM5d3N1a0lwYVVTWWgzdU5DeElSVDlsOTBJ?oc=5"
    ],
    [
-    "Getafe CF - Levante UD: Batalla en el Coliseum antes de Navidad",
+    "Valencia Basket alarga su buen momento ante Cadí La Seu (91-63)",
+    "Plaza Deportiva",
+    "2026-12-20T19:25",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVE1kMVVOUnBPV0F3elBkb3k1NnBnMnBZUVBOX1Z3NF9UemxYdWxyeWxhMzZ4c3JKYnRvcUNhdmhtZTZENWEzOUFmdmVydERiNWpkb0JrYm5pcGhJRHU1NmhhZEVnc2w1OGNtY2hzd1g0c3AzQUJOeXNocWtSUTlIWWViSTRCRGlHQnZoeXotSU1wVE1uem1jUjlfcnF3eUJrMWRQZElka0lXWUxkYkU4S3VQMksta1I3MUVSZ2lOeWk0cllWOGRN?oc=5"
+   ],
+   [
+    "El Atlético sonríe de nuevo a costa del Celta",
     "Levante-EMV",
-    "2026-12-20T06:02",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcHV3UENVcXpsYXBsX3BYbFBkaVNPR21TX1pza0hLZG9GemMxQzJIRlNMbHcyZTZBRkdmNV90dUU1UTRaRTFSMGh3NllaanBtNTB2a0lnc3RwMmNOQUo1cEJZNHN5YzUzRXF5YmVoYmJqcTVJbVFma2syVG02SVdWZWVPNXo2SVVQLUZqTEh0NjVmeW9XbUHSAZsBQVVfeXFMTldPd1MyZWItdUxDemtqOHVpS2FSeExFMkw4c1pxaUEtUnFOcmtkUmppUDB3WFBPU1NNUVl3c01tLV8tbmdtQVJYUVlGN2RBV0VkZ2ZTczlnYmZEcklnZWxPY2Q0RlI4QzVzMVpoeEtWLS1aX2RsVTdGczN4bmdlZ1pHRmRvTjRxeEQ2YnBaN0p5THFUYnkwRTd6dk0?oc=5"
+    "2026-12-20T18:14",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRlhwc2lSaUs1R2gwVnpobVNxUFZCaVY3XzhWV2VNdkNsWmRGMzE3bzlLVDhoWE5ueU9tQ1dVMi0xX0xFZ1pmdU85dko4WjVROWEwRE1pbjRwOGFYUXppUkdQYk9XNmNGSFIySmZ2dDBmSktFd3Nxa3FTd1M2ODV2ZktoUXlYWTZEOGNaV1VZVGFhLVZhNGJXbUxxTUoyekQw0gGmAUFVX3lxTE16Q1VEODAwaFhYdkVqZ1lwNm83SDZxVzRBZkxDNDM5dm5MOU5wenVYNWpwQUhDcFFnR2hyRFR6a1QtRTBsQm92dzhwdENyc3JFZEdLcHpaVk8xMVN5Yy14YldGUks5SVN6VzNTWmFTNjU4cE5CY2twd2FMRlFRMV9qUUpTdi1YNW1TTFBxel8wVF8tN3YxaTF1OXFCbll6OEFTaUxmdHc?oc=5"
+   ],
+   [
+    "Oficial: Este es el once del Levante UD contra el Getafe CF",
+    "Levante-EMV",
+    "2026-12-20T18:04",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUZBVjlTVEpyQ1JtSlpGMWthZlItNUJhMnJpYjhWNi1YOEJQVFotVVFVWTdoSGRuT291eGRYRk53RWNvWnl1eXhQNEVPMTJMbzBrN0N6UENuZVVaamhIWUN4Wk1iR1RGb0xBRGk5akQxSWlFbER1b212cnl3NlNMMUhoOGt3SHVja19ncktnYWxTWmktQm9PcdIBngFBVV95cUxPU0NBdjRBS0w5WE4yQlF2Uzh5Q0MyQS1PMHBGRnl2amRMa1R2MmJhZ3FjZXYwNWFkOGJMcWZRMDU1VVIyd3hzX3VHUmVqTkJ1eFZGUDNtckdQTkduOEFJRlNJdlJ0NHpsaF9uc3JSVkJJZVVsdllTQ3FuUFR3MUZUNElrQzZINFFUNVZ5V1Q0THlhRFdTdS1yNFZnT3BtUQ?oc=5"
    ]
   ],
   "Malaga": [
@@ -2107,92 +2094,92 @@
     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeHJuU3FXdGQ1aGw2TkpPMTN6ZU5JRFhldVZMNWZPeTBDRVB3aTF5S0otNFRLTm1JLU9kUFlFNjhVVHRrdk0wRkRDcHpUc2RkU0t4US0zeHdMU1htb09DdjhoRG9nbDItTFo0WFpEVER5alIyQVNKSFluZTJxMi1ocWNzeWs1bTFYV0JjWHJSdjRmdWlObmVsUkt4ZWNHTUUtc1cza1Y0dXR3U0kxaElVaVZoUFBQSjlRbFdxMEZBbS1tbHBEQllDYnNwanFFR29fZktzZTBHZjcwRzRFenpn0gHkAUFVX3lxTE5yNzI0Nnl4b21XdF9rUjN1a1dvNDFfSXZwcjJUS2Q1ZjFGLVdxLXRLbVNmLUVTU3hZU1dybjkxMFpkQl9SS0RhcVhlZTN3Q0VNSi1FWkloUVVtV3FaN3VleDdSZFZMb0hBV3d0X0Z4blowMXNaVEpBdEZjNFRGTm5KZEFid0hVYjlkaE5jMFdReGZxd1FBVFdRb0pON3VJSXZfUGNqc1g2X3RNaVlEMTgxcmRCZ0VkZmQxdFZSY3h"
    ],
    [
+    "CE Europa 1 - 0 Málaga CF (15/12): Resumen del partido",
+    "365Scores",
+    "2026-12-20T13:36",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcFFxT2lQQ1JiLUx4Mi1fT2pQQnV4M0dtc3J1YU5ybjVmRGp1SDV5d3VKMUtpUlZnZzhNVzdqTWE2S3FTSjA0cWNlZGxLcEl2dXFxWGowd055NDFVOHVNVGlqYnJLbG9hWGEtZTNsN1dRNXlOMFJHZjdZMnFfRU1Wdm1vUE5Vb09ubWhGREpoZDE2Q1E?oc=5"
+   ],
+   [
     "El Rayo Vallecano anuncia su última convocatoria del año ante el Málaga CF en LaLiga",
     "VAVEL.com",
     "2026-12-20T12:24",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeEt0bTJtQzJidHFqZW43UVd1ZUpnZEtpTEtTUUtCb2pSdUZlb0ZQdkx3bHRPTTdQdVJfMHFIMlZJTk1IeDdJYXhQVFpBeEtmU0ZNZng4a3dhbEU5ajFTS055QmNKYmotdmREa2gzdkhscjYwZ0JZRThZeHJ2bDJkblhDY3dLbExuUEw2NmZjbDd2ZnhwLTNmeWQxX0dwZ2IwUW05ODhEZnd1NnJmUnR3MnUtaWtlTVdu?oc=5"
-   ],
-   [
-    "Segunda jornada de preparación para el #AtletiMálaga",
-    "Málaga CF",
-    "2026-12-20T11:43",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM1N3TDRyNDF5U19hNHFPTTlwTHhGS2U5a250OWVYeUFaNmtJb1ZRLUNVNWw3UE1BQXdUU3RKQ091ZjdPbXZKa2tvdVhra3IwdUtuR29oX2ZrejIyb1VVaGp4c25LajBYRzN0LTZ0LUtMa25OcFRmRFNvenMtVkZGTThFVUY2WEJrVk1KVzd3?oc=5"
    ]
   ],
   "Real Madrid": [
    [
-    "Real Madrid condiciona el Bernabéu del Mundial 2030 a la final",
-    "Tu Futbolero",
-    "2026-12-20T14:59",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVUZ1UjFEbkpyMHZoMWdoTnpydHJHNFpERVJhb3lNdkgxNHZJZ2RQTmRUX0NvdElkSUNBTjVwZi1pa1RJZXY3djBLdDRkYms3WU1jWGJRbi1PMTI1UlRTNmNVNGpqRWFCaEI3SnZkT1VDcVBHTGpTOFdQc195MUlDWDhnMFp0MVF3Snk4Tm9JUFliUGNYaW1HajU1NGpYUnJHeTI3cm9WQWI?oc=5"
+    "Parte médico oficial y tiempo de baja de Edu Expósito | Analítica Fantasy",
+    "Howl.link",
+    "2026-12-20T20:32",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA1RklzZno4YXJyamZQd1hRLUphV3ZldkJVUDgtM0x3eU1TQU96bVpyWmc1ZUVyM09XVE9z?oc=5"
    ],
    [
-    "Aitana Bonmatí y Graham Hansen, bajas del Barça en Logroño",
-    "Tu Futbolero",
-    "2026-12-20T13:40",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTHpGaDRya2VxMFVNS2V3RUlueWMtbUdzUTVlLTVXNVNVV3V1UGZvQ0ZPTXR2ZnpXbnhxd3ZwMXNHWGlIMzRTSC0zWmNjbmdCems1RThONkhmTk5CSWtySEFuM0Z6XzFJcTZWR01PNnViSlpVMXppZGQyaEpvZGVjYmJRejRxX3FYR1lHXzZDV3U1aDhweTI5SmMxYzBwbGNWUFZRXw?oc=5"
+    "Rebbach, sancionado: baja en el Betis – Alavés | Analítica Fantasy",
+    "Howl.link",
+    "2026-12-20T20:05",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pLUFzNl85NV8xbW9QVGRLYWJyY0VsRXdIRXBzcHhCV05DQjJHZ1Y5cF9nMFZnYUc4aWEw?oc=5"
    ],
    [
-    "El Real Madrid toma una decisión radical con el futuro Rodrygo Goes",
-    "Fichajes.com",
-    "2026-12-20T12:55",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdVhYT016Mnljc3c1MzFadkdwLXlMMjdyNmFKWklLU2JUMzRpM2xBMXpfcHYwdl9RRlhqdVlLMHNKQktDZWNwQVFfTUxtWFkzYTJ3OHhlWVdkdDVNVlZFNjVmckExQnlOR192VG9zNGxVa0FaOGI5R1pnMWlFa3k4WFFTSEZxMEVELVRBRlhJZkZRQl8zMG1qS3NpSWVOWmJaa3luMWUxdTFmMUVsZ1M5SXZQTQ?oc=5"
+    "Alineaciones confirmadas del Deportivo de A Coruña - Real Madrid de la jornada 17 de LaLiga",
+    "Howl.link",
+    "2026-12-20T19:43",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE04UEJPaWVSMUpyZDkyM1dnczE0V2szRU55cGpjRnk4eGplclI4WXZXNlUzTmxweHVkdktJ?oc=5"
    ],
    [
-    "La convocatoria del Real Madrid y el árbitro ante el Deportivo",
-    "madridistaReal",
-    "2026-12-20T12:30",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVk9QcUpvcW9nRmlNNV9VTUhTMHBIZjJFZ0VPdEV5T3BwMnNkME84bVhQUkVZaGViV2JheFdVWDcxVF9oUFhXcEtkOFg1U0p4M1V4OTVjcWNGbUplcHJrS3dOaV9pbXcxZkd6RlhEbkFSMU02WHV2azRFaDRSZS1QQkt4OXNhNHlHTE9xTmlPb2xBakhL?oc=5"
+    "Pedro Bigas, lesión: duda para el Málaga – Elche | Analítica Fantasy",
+    "Howl.link",
+    "2026-12-20T19:35",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TTVVqdFFtd3JKMEhrS1hDNWIwZGc0XzZNUnhpdzFacVpFdmNiWmR3a1doUVl0bVdkV1dn?oc=5"
    ],
    [
-    "Previa Basket Zaragoza – Real Madrid: Seguir invicto como objetivo",
-    "madridistaReal",
-    "2026-12-20T12:22",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYmdCOHNaSWdwdEt4RGRTdFhudmNIMWNBaFIweUZzeHdWV3RJYXAxSVo2NUszUTdxRG11VWJSUnkzb0NsUHpHYTBRekNFOWgtdk8xZU83S3ByODhtdmNrWUdobWdUb1IzbU0wZjloUFBnVGdfRWdhVFI4bi1hTnhWcW95QmExeFNTQkQyZmI5bHVKZGlpWFE?oc=5"
+    "Los Lakers ganan en Denver sin Doncic, de baja por el golpe en el gemelo (106-114)",
+    "Solobasket",
+    "2026-12-20T19:11",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wVWxyLWlNTjhLR1BDa19oVExjdGhwLV9Hc0NPTFJIdUVWU2FFU3dZam9FUXIySHFjS0lZRm5NNWMwQnNMNEJIV29wUTJNWlMtQ2d0VmxxaERpSGVkTlNKX1ltbXB1LVl6Q1FjRnhRWnlWMmlZSWZCOQ?oc=5"
    ],
    [
-    "El Real Madrid ya está en La Coruña",
-    "Real Madrid CF | Web Oficial",
-    "2026-12-20T12:00",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEp4U01BcXozN3NIVlliNzhjVXprTXc4TlU0SmVCVXRWaHVOYkctazN3V0RESl9Fd2JZTzkySFlHRmpGLWhTN2xvd0NkUGFXYW5zSVlXWkdrdlJuOXB5RVJYNzI0QUVGRVFxclJrQXZaZldTNTZMU1lCWmIzcmRDcTVvaTg3ZE5mMjR4MEh6ekRMVkVFUnVaNlJIZ3RFdHp3RENCRmpnZnNGSkVPdVRLY3pkQWZ2NGtrLUlWaA?oc=5"
+    "Cuti Romero pide el cambio, ¿nueva lesión del argentino?",
+    "Jornada Perfecta",
+    "2026-12-20T18:30",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mbHpIN3VoSG9IbFBYRVZUa1Vzb3hWcC02QzZhZGRVc3F3U1RvNUZmUGUwLWxuTzZEaldvazhDaDJLcmktTEdvclZNNjVkSEV4MVJaMWttcXJzM1B2TVNfNUtzdmx1YjVUdk5ZRC1zS1hyeF90?oc=5"
    ]
   ],
   "Vallecano": [
    [
-    "El Rayo Vallecano - Málaga CF, en imágenes",
-    "La Opinión de Málaga",
-    "2026-12-20T14:50",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZmthNlRJZVluUnJwVU16LXBuNVR2NWJ5V1RmdnBzMUpsVHkwQWVHQ0NrQU1rcUd2dmJoUk5hY19IWGFPVUNlYnFCZndNQ2drYzcwTjFyYkliWTliNGg3N2dTMTVOYzFLRzQxem1lXzBmczQwYXpFZ1hKUDlYNFBnMXByYkZMLVZUa3l1R05fX18zdUtXbUR6dXNxd2wtZDJBRHdJbzRGVlo2QkpTNDNPYzFYcVpzQ3lP?oc=5"
-   ],
-   [
-    "Rayo Vallecano vs Málaga: hora y dónde ver hoy (20 dic, 14:00)",
-    "Tu Futbolero",
-    "2026-12-20T13:35",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZFlVUVVNSzVwTlhReE55VEtwdDJoaTZnSDROcjg5WF9lSlp0R3lDUkNnUkJJQUQzSThja2w2SElGMzJfTjk4WDhXakhuR05QdHJfSnhpWFlCbEFxSXljN2lwQ2pwUjlkXzBlNTZibXZ1NWZ6YWxiT3hYa3lIeURaS1RubUptMDBQeUpF?oc=5"
-   ],
-   [
-    "Carvajal y Djené se recuperan y vuelven a la convocatoria del Getafe",
+    "Parte médico oficial y tiempo de baja de Edu Expósito | Analítica Fantasy",
     "Howl.link",
-    "2026-12-20T13:33",
-    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE05bWk0emp0ODhWOXQ5WlVIZEhiYUk3Nm9FTXFTMkFtejdWYk5tU1Y3dXltVE44ZDEzdDhr?oc=5"
+    "2026-12-20T20:32",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA1RklzZno4YXJyamZQd1hRLUphV3ZldkJVUDgtM0x3eU1TQU96bVpyWmc1ZUVyM09XVE9z?oc=5"
    ],
    [
-    "El Rayo Vallecano anuncia su última convocatoria del año ante el Málaga CF en LaLiga",
-    "VAVEL.com",
-    "2026-12-20T12:24",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeEt0bTJtQzJidHFqZW43UVd1ZUpnZEtpTEtTUUtCb2pSdUZlb0ZQdkx3bHRPTTdQdVJfMHFIMlZJTk1IeDdJYXhQVFpBeEtmU0ZNZng4a3dhbEU5ajFTS055QmNKYmotdmREa2gzdkhscjYwZ0JZRThZeHJ2bDJkblhDY3dLbExuUEw2NmZjbDd2ZnhwLTNmeWQxX0dwZ2IwUW05ODhEZnd1NnJmUnR3MnUtaWtlTVdu?oc=5"
+    "Rebbach, sancionado: baja en el Betis – Alavés | Analítica Fantasy",
+    "Howl.link",
+    "2026-12-20T20:05",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pLUFzNl85NV8xbW9QVGRLYWJyY0VsRXdIRXBzcHhCV05DQjJHZ1Y5cF9nMFZnYUc4aWEw?oc=5"
    ],
    [
-    "En directo, Rayo Vallecano-Málaga CF",
-    "Málaga Hoy",
-    "2026-12-20T11:16",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcEtSWVo0dk9wR3lMMDdCWEtzR2RUUk43OE1qMXRYdURndlFneW42ZmlVSkVtcTQ0VmJsaUlYbE10aXBRNC1HZHRRWWRCWl9MaG1qSDJTOTg4QUx6T3pxV1hyeUNhZm9YekVaMEswRmg5VDFiRDRnRjJKTVFoM3FPMElVQkhnOWRxbk9GNmlXUQ?oc=5"
+    "Pedro Bigas, lesión: duda para el Málaga – Elche | Analítica Fantasy",
+    "Howl.link",
+    "2026-12-20T19:35",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TTVVqdFFtd3JKMEhrS1hDNWIwZGc0XzZNUnhpdzFacVpFdmNiWmR3a1doUVl0bVdkV1dn?oc=5"
    ],
    [
-    "La última convocatoria del año",
-    "Pasión por el Rayo",
-    "2026-12-20T11:14",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jOEwzTjVwQkFkbjl2QlhMSWFSTzVuZnV1TFU3VF9ELWZpaXNhMXZ0ZEdqNzBmNEtDMW5mbkxrT1VjcExhZDV0elJBNVB6aWpfN1A3RVY4WUI4RlRDcGJpVm9IdkxNRVBRUUlV?oc=5"
+    "\"No podemos acabar con todos metidos atrás\"",
+    "BeSoccer ES",
+    "2026-12-20T16:38",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMFF3eGNXbDhzVHhUQ3NHVU9qNGtJTm50T0l4Vmw0ZUl5dm9WUkkwUVZUREZVazJFaGN3UFBjekRCcWdkZ1d4UFJrbWZtSVBLLTR5OWg5WXN1eTM5em1rSzdVVVhHdHU4cnBQOFVUTjRFdy1BTGZYa2NJd2tobmMwckVtTUE?oc=5"
+   ],
+   [
+    "El Rayo amarga el estreno de Paco López",
+    "COPE",
+    "2026-12-20T16:14",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ1l0Tk9GaGRtNmFGbjRhTXVBZFhzbXlCQUFNZV9PSEpQSEY4QkFKMkxzR01ZeVNfUWxVYWd3QmU5RkUwUXRXdC1Hb0Jwc0ZLMWxDWHkwcE9iek1RSjFXZWNKS3E3MUdlMkhCckNaUVI2TWNDNjA0WGlWMG5hSFo0VG9EbGNoT29KZTNuWnJ3b2M5NG55RzhESU9FcG0wM2thYzE4THRLXzI3aEZ6VUhwZzdJT2NTRFVtT1FIbjk5VmN0NTQ0cmE2SjVpRmFKR19yQk5Z0gHYAUFVX3lxTFA4R0tzYjVEWmF4bWpTX20zWWx5ZUpyaTA2QlEwbkxHdkc5dkhXMXVTTUlXT1dqMEkxazljZS1QMDhScTNUWTFyNFppNjFVQWcwcHVYSEFqNVFSLVF2SmZCM1d1YV83OGduT3ROWXI0OWJqcGpoc1JrMTFNRHJraEl0Zzk1QllKSlZNb0xQcUxXU0E5ZUxIb2pkUjBWMG9uajdORHc0clJ3SE1BQ0lRNnhTaC15dndIYS1MclkxSS1yYnh5YzRZZ3dFRnl"
+   ],
+   [
+    "El Rayo remonta al Málaga en dos minutos y hunde al colista",
+    "Tu Futbolero",
+    "2026-12-20T16:11",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNWRpN1FQMFF1TlZnZThVaUtvelhBaEdlWEdEVllOUjVWaTRyemYteFFvdHF3RXJ3MnN0TGJQWmtMektfSjJESDMxSUhjUTZ0NEhETnZWR3NXSlVKQXdnSFBMbm1tRWNjNzhCVlRaQkxsT1dJNFYyRVdjRWtObGJBTFFDQ2J6OWdCMWRKc2RROTMxVWNsWmt5Mmk3bEF0aFlnT3pZUC1UNA?oc=5"
    ]
   ]
  },
@@ -2211,17 +2198,17 @@
   "Vallecano": "2026-12-20"
  },
  "news_ts": {
-  "Alaves": "2026-12-20T14:34+00:00",
-  "Ath Bilbao": "2026-12-20T14:34+00:00",
-  "Ath Madrid": "2026-12-20T14:34+00:00",
-  "Betis": "2026-12-20T14:34+00:00",
-  "Celta": "2026-12-20T14:34+00:00",
-  "Elche": "2026-12-20T14:34+00:00",
-  "Getafe": "2026-12-20T14:34+00:00",
-  "La Coruna": "2026-12-20T14:34+00:00",
-  "Levante": "2026-12-20T14:34+00:00",
-  "Malaga": "2026-12-20T14:34+00:00",
-  "Real Madrid": "2026-12-20T14:34+00:00",
-  "Vallecano": "2026-12-20T14:34+00:00"
+  "Alaves": "2026-12-20T20:06+00:00",
+  "Ath Bilbao": "2026-12-20T20:06+00:00",
+  "Ath Madrid": "2026-12-20T20:06+00:00",
+  "Betis": "2026-12-20T20:06+00:00",
+  "Celta": "2026-12-20T20:06+00:00",
+  "Elche": "2026-12-20T20:06+00:00",
+  "Getafe": "2026-12-20T20:06+00:00",
+  "La Coruna": "2026-12-20T20:06+00:00",
+  "Levante": "2026-12-20T20:06+00:00",
+  "Malaga": "2026-12-20T20:06+00:00",
+  "Real Madrid": "2026-12-20T20:06+00:00",
+  "Vallecano": "2026-12-20T20:06+00:00"
  }
 }
