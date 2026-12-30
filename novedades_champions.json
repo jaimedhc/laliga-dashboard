@@ -43,19 +43,6 @@
   ],
   "Barcelona": [
    [
-    "Joan García",
-    "POR",
-    "duda",
-    "Molestias con la máscara.",
-    true,
-    null,
-    17,
-    1458,
-    0,
-    0,
-    null
-   ],
-   [
     "De Jong",
     "MED",
     "lesionado",
@@ -84,8 +71,8 @@
    [
     "Christensen",
     "DEF",
-    "duda",
-    "Lesión muscular no definida.",
+    "lesionado",
+    "Lesión muscular no definida. Retorno estimado: Vuelta indefinida.",
     false,
     null,
     4,
@@ -159,19 +146,6 @@
     1052,
     7,
     4,
-    null
-   ],
-   [
-    "Hancko",
-    "DEF",
-    "duda",
-    "Molestias musculares.",
-    false,
-    null,
-    16,
-    1473,
-    1,
-    2,
     null
    ]
   ],
@@ -287,19 +261,6 @@
     null
    ],
    [
-    "Alysson",
-    "MED",
-    "duda",
-    "Unspecified injury - 75% chance of playing",
-    true,
-    75,
-    8,
-    663,
-    8,
-    2,
-    null
-   ],
-   [
     "Onana",
     "MED",
     "lesionado",
@@ -327,19 +288,6 @@
    ]
   ],
   "Liverpool": [
-   [
-    "Barcola",
-    "MED",
-    "duda",
-    "Unspecified injury - 75% chance of playing",
-    true,
-    75,
-    11,
-    897,
-    1,
-    5,
-    null
-   ],
    [
     "Ekitiké",
     "DEL",
@@ -377,6 +325,19 @@
     1260,
     0,
     0,
+    null
+   ],
+   [
+    "Munoz",
+    "MED",
+    "duda",
+    "Illness - 75% chance of playing",
+    true,
+    75,
+    9,
+    818,
+    3,
+    2,
     null
    ],
    [
@@ -475,42 +436,16 @@
     null
    ],
    [
-    "Dorgu",
-    "MED",
-    "duda",
-    "Knock - 75% chance of playing",
-    true,
-    75,
-    6,
-    534,
-    1,
-    2,
-    null
-   ],
-   [
     "Mount",
     "MED",
-    "duda",
-    "Unspecified injury - 75% chance of playing",
+    "lesionado",
+    "Unspecified injury - Unknown return date",
     true,
-    75,
+    0,
     5,
     511,
     0,
     1,
-    null
-   ],
-   [
-    "Zirkzee",
-    "DEL",
-    "duda",
-    "Illness - 75% chance of playing",
-    true,
-    75,
-    3,
-    348,
-    1,
-    0,
     null
    ],
    [
@@ -622,7 +557,7 @@
    "ka": 1
   },
   "Arsenal": {
-   "n": 17,
+   "n": 18,
    "g": 29,
    "mg": 7,
    "kg": 1,
@@ -654,8 +589,8 @@
    "ka": 1
   },
   "Manchester United": {
-   "n": 17,
-   "g": 22,
+   "n": 18,
+   "g": 23,
    "mg": 7,
    "kg": 1,
    "ma": 5,
