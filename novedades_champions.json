@@ -4,8 +4,8 @@
    [
     "Huijsen",
     "DEF",
-    "duda",
-    "Esguince en el ligamento lateral externo de la rodilla derecha.",
+    "lesionado",
+    "Esguince en el ligamento lateral externo de la rodilla derecha. Retorno estimado: Principios de Enero.",
     true,
     null,
     15,
@@ -17,8 +17,8 @@
    [
     "Trent",
     "DEF",
-    "duda",
-    "Sobrecarga muscular.",
+    "lesionado",
+    "Lesión en el sóleo izquierdo. Retorno estimado: Finales de Enero.",
     false,
     null,
     5,
@@ -43,8 +43,8 @@
    [
     "Rodrygo",
     "DEL",
-    "duda",
-    "Rotura del ligamento cruzado anterior y la rotura del menisco externo de la pierna derecha.",
+    "lesionado",
+    "Rotura del ligamento cruzado anterior y la rotura del menisco externo de la pierna derecha. Retorno estimado: Mediados de Enero.",
     false,
     null,
     0,
@@ -123,8 +123,8 @@
    [
     "Abdelkarim",
     "DEL",
-    "duda",
-    "Lesión muscular en el muslo.",
+    "lesionado",
+    "Lesión muscular en el muslo. Retorno estimado: Principios de Enero.",
     false,
     null,
     0,
@@ -205,8 +205,8 @@
    [
     "Buchanan",
     "MED",
-    "duda",
-    "Lesión en el bíceps femoral de su pierna derecha.",
+    "lesionado",
+    "Lesión en el bíceps femoral de su pierna derecha. Retorno estimado: Mediados de Enero.",
     false,
     null,
     10,
@@ -233,8 +233,8 @@
    [
     "Antony",
     "DEL",
-    "duda",
-    "Pinchazo en el isquio.",
+    "lesionado",
+    "Pinchazo en el isquio. Retorno estimado: Mediados de Enero.",
     true,
     null,
     10,
@@ -244,23 +244,36 @@
     null
    ],
    [
-    "Lo Celso",
+    "Ruibal",
     "MED",
     "duda",
-    "Lesión en la rodilla.",
-    true,
+    "Torcedura de tobillo.",
+    false,
     null,
-    1,
-    92,
+    2,
+    245,
     0,
-    1,
+    2,
+    null
+   ],
+   [
+    "Fidalgo",
+    "MED",
+    "duda",
+    "Molestias sin determinar.",
+    false,
+    null,
+    0,
+    106,
+    0,
+    0,
     null
    ],
    [
     "Ceballos",
     "MED",
-    "duda",
-    "Molestias musculares.",
+    "lesionado",
+    "Molestias musculares. Retorno estimado: Mediados de Enero.",
     false,
     null,
     2,
@@ -272,15 +285,28 @@
   ],
   "Arsenal": [
    [
-    "Saka",
+    "Lewis-Skelly",
     "MED",
     "duda",
-    "Thigh injury - 50% chance of playing",
-    true,
-    50,
-    7,
-    596,
+    "Unspecified injury - 75% chance of playing",
+    false,
+    75,
+    6,
+    501,
+    0,
+    0,
+    null
+   ],
+   [
+    "Hincapie",
+    "DEF",
+    "duda",
+    "Foot injury - 75% chance of playing",
+    false,
+    75,
     3,
+    464,
+    2,
     0,
     null
    ]
@@ -328,19 +354,6 @@
   ],
   "Liverpool": [
    [
-    "Barcola",
-    "MED",
-    "duda",
-    "Leg injury - 75% chance of playing",
-    true,
-    75,
-    12,
-    965,
-    1,
-    5,
-    null
-   ],
-   [
     "Ekitiké",
     "DEL",
     "lesionado",
@@ -367,19 +380,6 @@
     null
    ],
    [
-    "Munoz",
-    "MED",
-    "duda",
-    "Illness - 75% chance of playing",
-    true,
-    75,
-    9,
-    818,
-    3,
-    2,
-    null
-   ],
-   [
     "Virgil",
     "DEF",
     "duda",
@@ -403,19 +403,6 @@
     341,
     0,
     1,
-    null
-   ],
-   [
-    "Kerkez",
-    "DEF",
-    "duda",
-    "Illness - 75% chance of playing",
-    false,
-    75,
-    15,
-    1381,
-    0,
-    0,
     null
    ],
    [
@@ -501,6 +488,19 @@
     null
    ],
    [
+    "Tielemans",
+    "MED",
+    "duda",
+    "Knee injury - 75% chance of playing",
+    true,
+    75,
+    17,
+    1302,
+    2,
+    1,
+    null
+   ],
+   [
     "Mount",
     "MED",
     "lesionado",
@@ -553,19 +553,6 @@
     null
    ],
    [
-    "Martinez",
-    "DEF",
-    "duda",
-    "Unspecified injury - 75% chance of playing",
-    false,
-    75,
-    10,
-    791,
-    0,
-    0,
-    null
-   ],
-   [
     "Yoro",
     "DEF",
     "lesionado",
@@ -576,6 +563,32 @@
     630,
     0,
     0,
+    null
+   ],
+   [
+    "Heaven",
+    "DEF",
+    "duda",
+    "Illness - 75% chance of playing",
+    false,
+    75,
+    3,
+    352,
+    0,
+    0,
+    null
+   ],
+   [
+    "Shaw",
+    "DEF",
+    "duda",
+    "Illness - 75% chance of playing",
+    false,
+    75,
+    11,
+    965,
+    1,
+    1,
     null
    ]
   ]
@@ -598,8 +611,8 @@
    "ka": 1
   },
   "Atlético Madrid": {
-   "n": 18,
-   "g": 38,
+   "n": 19,
+   "g": 40,
    "mg": 8,
    "kg": 1,
    "ma": 6,
@@ -622,7 +635,7 @@
    "ka": 1
   },
   "Arsenal": {
-   "n": 18,
+   "n": 19,
    "g": 31,
    "mg": 7,
    "kg": 1,
@@ -638,7 +651,7 @@
    "ka": 1
   },
   "Liverpool": {
-   "n": 18,
+   "n": 19,
    "g": 28,
    "mg": 7,
    "kg": 1,
@@ -654,8 +667,8 @@
    "ka": 1
   },
   "Manchester United": {
-   "n": 18,
-   "g": 24,
+   "n": 19,
+   "g": 25,
    "mg": 8,
    "kg": 1,
    "ma": 5,
